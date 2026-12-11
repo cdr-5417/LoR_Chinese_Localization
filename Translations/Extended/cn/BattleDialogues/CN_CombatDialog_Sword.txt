@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Sword</GroupName>
+  <Character ID="kimsatgat">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">点亮灯笼，开辟前路。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">此地纵固若金汤……亦须攻破。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">一如往常。挥剑之时，切莫迟疑。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">同舟共济，自当合力相助。还会再见到他们的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">千虑一失……是我失察了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">刀折矢尽……也快无计可施了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……黑云压城，山雨欲来。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">落月照屋梁……抱歉了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">思虑过甚，难免百密一疏。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">何其愚蠢。谨慎过头反倒成毒。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">老马识途，自知该向何处去。</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="sword">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">纵是赴汤蹈火……也无暇顾忌了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">纵使命丧于此，也算死得其所。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">呆立不动者，注定败北。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">这桩差事，应当能轻松办妥。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">刀口舔血，不过家常便饭。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我也会知会锈链帮一声。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">既与他们同舟共济……自当出手相助。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">今日身子倒比往常疲惫……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">这也是我的疏失……</BattleDialog>
+      <BattleDialog ID="DEATH_1">不甘心……竟错失了这般良机……</BattleDialog>
+      <BattleDialog ID="DEATH_2">到头来，命丧刀刃之下的……竟是我自己。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">局面有些棘手了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">需得先顾好自己的性命。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">这一路坎坷，从未停歇。如今便好好安息吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">这家伙也是苦战至此，想来是筋疲力尽了吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">那般缩手缩脚，又怎能避开刀锋？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这点刀光剑影，你也该撑得住才是。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

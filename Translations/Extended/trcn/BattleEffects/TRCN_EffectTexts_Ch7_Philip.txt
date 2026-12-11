@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Philip_OverHit">
+      <Name>過熱</Name>
+      <Desc>混亂抗性變為「脆弱」，攻擊型骰子造成的傷害量增加3</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_AddBurn">
+      <Name>猛烈氣勢</Name>
+      <Desc>幕開始時獲得2層「強壯」，本幕施加的「燒傷」層數+2</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Philip_Baby_Died">
+      <Name>消逝之心</Name>
+      <Desc>所有骰子的威力減少{0}</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

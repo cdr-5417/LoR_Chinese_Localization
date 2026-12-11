@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703311">
+      <LocalizedName>弹开</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 下一幕对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 下一幕对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 下一幕获得1层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703312">
+      <LocalizedName>焖一会儿</LocalizedName>
+      <Ability>每次与本书页拼点胜利时，格蕾塔的“抵抗”减少1层</Ability>
+      <Behaviour ID="0">[拼点胜利] 下一幕对目标施加2层“流血”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 下一幕对目标施加2层“流血”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 下一幕对目标施加2层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703313">
+      <LocalizedName>击晕</LocalizedName>
+      <Ability>若目标持有“流血”，则这颗骰子的威力+2</Ability>
+      <Behaviour ID="1">[命中] 下一幕对目标施加3层“束缚”与3层“麻痹”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 下一幕对目标施加1层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703314">
+      <LocalizedName>调味</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“流血”和1层“易损”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加1层“流血”和1层“易损”</Behaviour>
+      <Behaviour ID="2">[命中] 对目标施加1层“流血”和1层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703315">
+      <LocalizedName>剁碎</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703316">
+      <LocalizedName>捣碎</LocalizedName>
+      <Ability>无法更改本书页的目标。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703317">
+      <LocalizedName>尝尝咸淡</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 恢复8点体力。若目标持有“流血”，则伤害量+10</Behaviour>
+      <Behaviour ID="3">[拼点胜利] 下一幕对目标施加2层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703318">
+      <LocalizedName>试吃</LocalizedName>
+      <Ability>以自身以外的所有角色为目标。若目标持有“流血”，则第一颗骰子的威力+2</Ability>
+      <Behaviour ID="0">[命中] 恢复10点体力。对未攻击本书页的随机敌方再次使用。</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 下一幕对目标施加2层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703319">
+      <LocalizedName>捕获</LocalizedName>
+      <Ability>[使用时] 取消目标的行动并将其变为肉块</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703310">
+      <LocalizedName>进食</LocalizedName>
+      <Ability>无法更改本书页的目标。</Ability>
+      <Behaviour ID="0">[命中] 恢复20点体力</Behaviour>
+    </BattleCardDesc>
+
+    <!--그레타 2차-->
+    <BattleCardDesc ID="707301">
+      <LocalizedName>当头猛击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707302">
+      <LocalizedName>甩尾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707303">
+      <LocalizedName>狩猎时间</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707304">
+      <LocalizedName>摆尾回旋踢</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707305">
+      <LocalizedName>抱摔压制</LocalizedName>
+    </BattleCardDesc>
+    
+  </cardDescList>
+</BattleCardDescRoot>

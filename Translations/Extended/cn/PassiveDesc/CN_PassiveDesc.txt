@@ -1,0 +1,1604 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<PassiveDesc ID="1">
+		<Name>斩击强化1</Name>
+		<Desc>有25%的概率使斩击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="2">
+		<Name>突刺强化1</Name>
+		<Desc>有25%的概率使突刺伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="3">
+		<Name>打击强化1</Name>
+		<Desc>有25%的概率使打击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="4">
+		<Name>斩击震荡1</Name>
+		<Desc>有25%的概率使斩击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="5">
+		<Name>突刺震荡1</Name>
+		<Desc>有25%的概率使突刺混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="6">
+		<Name>打击震荡1</Name>
+		<Desc>有25%的概率使打击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="7">
+		<Name>斩击精通1</Name>
+		<Desc>有10%的概率使斩击威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="8">
+		<Name>突刺精通1</Name>
+		<Desc>有10%的概率使突刺威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="9">
+		<Name>打击精通1</Name>
+		<Desc>有10%的概率使打击威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="10">
+		<Name>防御精通1</Name>
+		<Desc>有20%的概率使防御威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="11">
+		<Name>闪避精通1</Name>
+		<Desc>有20%的概率使闪避威力+1</Desc>
+	</PassiveDesc>
+  <PassiveDesc ID="12">
+    <Name>打击压制1</Name>
+    <Desc>使用打击拼点胜利时，有35%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="13">
+    <Name>突刺压制1</Name>
+    <Desc>使用突刺拼点胜利时，有35%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="14">
+    <Name>斩击压制1</Name>
+    <Desc>使用斩击拼点胜利时，有35%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  
+	<PassiveDesc ID="1001">
+		<Name>斩击强化2</Name>
+		<Desc>有30%的概率使斩击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1002">
+		<Name>突刺强化2</Name>
+		<Desc>有30%的概率使突刺伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1003">
+		<Name>打击强化2</Name>
+		<Desc>有30%的概率使打击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1004">
+		<Name>斩击震荡2</Name>
+		<Desc>有30%的概率使斩击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1005">
+		<Name>突刺震荡2</Name>
+		<Desc>有30%的概率使突刺混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1006">
+		<Name>打击震荡2</Name>
+		<Desc>有30%的概率使打击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1007">
+		<Name>斩击精通2</Name>
+		<Desc>有12%的概率使斩击威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1008">
+		<Name>突刺精通2</Name>
+		<Desc>有12%的概率使突刺威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1009">
+		<Name>打击精通2</Name>
+		<Desc>有12%的概率使打击威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1010">
+		<Name>防御精通2</Name>
+		<Desc>有24%的概率使防御威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="1011">
+		<Name>闪避精通2</Name>
+		<Desc>有24%的概率使闪避威力+1</Desc>
+	</PassiveDesc>
+  <PassiveDesc ID="1012">
+    <Name>打击压制2</Name>
+    <Desc>使用打击拼点胜利时，有45%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1013">
+    <Name>斩击压制2</Name>
+    <Desc>使用斩击拼点胜利时，有45%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1014">
+    <Name>突刺压制2</Name>
+    <Desc>使用突刺拼点胜利时，有45%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="2001">
+    <Name>斩击强化3</Name>
+    <Desc>有35%的概率使斩击伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2002">
+    <Name>突刺强化3</Name>
+    <Desc>有35%的概率使突刺伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2003">
+    <Name>打击强化3</Name>
+    <Desc>有35%的概率使打击伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2004">
+    <Name>斩击震荡3</Name>
+    <Desc>有35%的概率使斩击混乱伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2005">
+    <Name>突刺震荡3</Name>
+    <Desc>有35%的概率使突刺混乱伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2006">
+    <Name>打击震荡3</Name>
+    <Desc>有35%的概率使打击混乱伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2007">
+    <Name>斩击精通3</Name>
+    <Desc>有14%的概率使斩击威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2008">
+    <Name>突刺精通3</Name>
+    <Desc>有14%的概率使突刺威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2009">
+    <Name>打击精通3</Name>
+    <Desc>有14%的概率使打击威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2010">
+    <Name>防御精通3</Name>
+    <Desc>有28%的概率使防御威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2011">
+    <Name>闪避精通3</Name>
+    <Desc>有28%的概率使闪避威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2012">
+    <Name>打击压制3</Name>
+    <Desc>使用打击拼点胜利时，有60%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2013">
+    <Name>斩击压制3</Name>
+    <Desc>使用斩击拼点胜利时，有60%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="2014">
+    <Name>突刺压制3</Name>
+    <Desc>使用突刺拼点胜利时，有60%的概率对目标造成1点伤害</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="3007">
+    <Name>斩击精通</Name>
+    <Desc>斩击骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="3008">
+    <Name>突刺精通</Name>
+    <Desc>突刺骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="3009">
+    <Name>打击精通</Name>
+    <Desc>打击骰子的威力+1</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="10001">
+    <Name>速度</Name>
+    <Desc>速度骰子槽+1（不可叠加）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10002">
+    <Name>远程专用</Name>
+    <Desc>仅可使用远程战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10003">
+    <Name>远程</Name>
+    <Desc>可使用远程战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10004">
+    <Name>速度 2</Name>
+    <Desc>速度骰子槽+2（不可叠加）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10005">
+    <Name>殷红迷雾</Name>
+    <Desc>？？？</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10006">
+    <Name>？？？</Name>
+    <Desc>？？？</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10007">
+    <Name>？？？</Name>
+    <Desc>？？？</Desc>
+  </PassiveDesc>
+	<PassiveDesc ID="10008">
+		<Name>速度 3</Name>
+		<Desc>速度骰子槽+1，情感等级不低于3级时，额外增加1个速度骰子槽（不可叠加）</Desc>
+	</PassiveDesc>
+  
+  
+  <PassiveDesc ID="200004">
+		<Name>半吊子的勇气</Name>
+		<Desc>每有1名其他友方死亡，下一幕获得1层“强壮”</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200006">
+		<Name>润的预感</Name>
+		<Desc>有50%的概率使闪避骰子的最大值+3</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200005">
+		<Name>防御术</Name>
+    <Desc>有25%的概率使防守型骰子的最大值+3</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201001">
+		<Name>9阶收尾人的斩击</Name>
+		<Desc>有50%的概率使斩击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201002">
+		<Name>9阶收尾人的打击</Name>
+		<Desc>有50%的概率使打击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="201003">
+		<Name>9阶收尾人的突刺</Name>
+		<Desc>有50%的概率使突刺伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200007">
+		<Name>电击</Name>
+		<Desc>攻击命中时，有25%的概率在下一幕对目标施加1层“麻痹”（对同一目标每幕最多施加1次）</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="200010">
+		<Name>吊钩</Name>
+		<Desc>每击杀1名敌方，下一幕获得1层“强壮”</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210002">
+		<Name>现做现吃</Name>
+		<Desc>每击杀1名敌方，恢复自身体力上限10%的体力（单次最多12点）</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210001">
+		<Name>应急口粮</Name>
+		<Desc>幕开始时，恢复2点体力</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210003">
+		<Name>技艺</Name>
+		<Desc>攻击速度低于自身的敌人时，混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="210006">
+		<Name>火棍</Name>
+		<Desc>攻击命中时，有50%的概率对目标施加1层“烧伤”</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211005">
+		<Name>贯穿</Name>
+		<Desc>有50%的概率使突刺伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211007">
+		<Name>下劈</Name>
+		<Desc>有50%的概率使斩击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="211003">
+		<Name>撕裂伤口</Name>
+		<Desc>攻击处于“流血”状态的敌人时，伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221001">
+		<Name>呼吸</Name>
+		<Desc>拼点胜利时，恢复1点体力</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221002">
+		<Name>呼吸</Name>
+		<Desc>拼点胜利时，恢复1点体力</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220001">
+		<Name>冷静</Name>
+		<Desc>拼点胜利时，有25%的概率使该战斗书页下一颗骰子的最大值+3</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220002">
+		<Name>Zwei剑术1</Name>
+		<Desc>斩击伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221003">
+		<Name>Zwei剑术2</Name>
+		<Desc>斩击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220004">
+		<Name>您的盾牌</Name>
+		<Desc>防守型骰子的威力+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220003">
+		<Name>点到为止</Name>
+		<Desc>斩击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221004">
+		<Name>Zwei剑术3</Name>
+		<Desc>突刺伤害量+2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220006">
+		<Name>盈余</Name>
+		<Desc>幕结束时，若手牌为空，则恢复1点光芒，并抽取1张书页</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220005">
+		<Name>最好的选择</Name>
+		<Desc>每弃置1张书页，恢复3点体力</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220007">
+		<Name>越是这种时候！</Name>
+		<Desc>幕结束时，若手牌不超过3张，则下一幕获得1层“强壮”</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220008">
+		<Name>休息</Name>
+		<Desc>若本幕未使用书页，则幕结束时恢复1点光芒</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220010">
+		<Name>深呼吸</Name>
+		<Desc>幕开始时，有25%的概率恢复1点光芒</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="220009">
+		<Name>二段踢</Name>
+		<Desc>拼点胜利时，对目标造成1点伤害</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221005">
+		<Name>心窝打击</Name>
+		<Desc>打击伤害量+2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221007">
+		<Name>8阶收尾人的斩击术</Name>
+		<Desc>斩击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221009">
+		<Name>8阶收尾人的突刺术</Name>
+		<Desc>突刺混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221010">
+		<Name>7阶收尾人的斩击术</Name>
+		<Desc>斩击混乱伤害量+2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221012">
+		<Name>7阶收尾人的突刺术</Name>
+		<Desc>突刺混乱伤害量+2</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221013">
+		<Name>斧头帮之魂</Name>
+		<Desc>打击混乱伤害量+1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221014">
+		<Name>双斧</Name>
+		<Desc>斩击伤害量+2，突刺伤害量-1</Desc>
+	</PassiveDesc>
+	<PassiveDesc ID="221006">
+		<Name>要害打击</Name>
+		<Desc>打击伤害量+3</Desc>
+	</PassiveDesc>
+  <PassiveDesc ID="230001">
+    <Name>追悼</Name>
+    <Desc>每幕结束时，若有友方已死亡，则下一幕获得2层“强壮”</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="230004">
+    <Name>专注</Name>
+    <Desc>第1幕期间，威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230005">
+    <Name>乱射</Name>
+    <Desc>第1幕期间，威力+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230006">
+    <Name>狙击</Name>
+    <Desc>第1幕期间，攻击型骰子的威力+3</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="230007">
+    <Name>守护者</Name>
+    <Desc>舞台开始时，对随机3名友方施加2层“守护”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230107">
+    <Name>晨火</Name>
+    <Desc>攻击命中时，若目标处于“烧伤”状态，则对目标造成1-2点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230207">
+    <Name>烙印工坊的武器</Name>
+    <Desc>通过战斗书页施加“烧伤”时，施加层数+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230008">
+    <Name>孤独的收尾人</Name>
+    <Desc>幕结束时，若没有其他友方，则下一幕获得3层“强壮”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230009">
+    <Name>激情</Name>
+    <Desc>情感等级达到1级及以上时，所有骰子的威力+2</Desc>
+  </PassiveDesc>
+
+  <!-- Gaze Office-->
+  <PassiveDesc ID="230010">
+    <Name>滋啦滋啦</Name>
+    <Desc>舞台开始时，对随机3名敌方施加1层“麻痹”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230011">
+    <Name>呲啦呲啦</Name>
+    <Desc>攻击命中时，若目标处于“麻痹”状态，则对目标造成1-2点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230012">
+    <Name>不稳定充能</Name>
+    <Desc>幕结束时，有50%的概率在下一幕获得1层“强壮”</Desc>
+  </PassiveDesc>
+
+  <!-- Tomerry -->
+  <PassiveDesc ID="230016">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="231016">
+    <Name>爱的力量</Name>
+    <Desc>舞台胜利时，使死亡的镇民以50%的体力复活</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="232016">
+    <Name>最后的爱</Name>
+    <Desc>体力不高于50%时……</Desc>
+  </PassiveDesc>
+  
+  <!-- Kurokumo -->
+  <PassiveDesc ID="230018">
+    <Name>临战</Name>
+    <Desc>舞台开始时，额外抽取2张书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230118">
+    <Name>黑云刀</Name>
+    <Desc>斩击骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230019">
+    <Name>剜刺</Name>
+    <Desc>通过战斗书页施加“流血”时，施加层数+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230020">
+    <Name>深斩</Name>
+    <Desc>使用攻击型骰子拼点胜利时，下一幕对目标施加1层“流血”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="231001">
+    <Name>锐利一击</Name>
+    <Desc>斩击攻击命中时，下一幕对目标施加1层“流血”</Desc>
+  </PassiveDesc>
+
+  <!-- Bremen -->
+  <PassiveDesc ID="230021">
+    <Name>喵呜喵呜～</Name>
+    <Desc>舞台开始时，对随机2名友方施加1层“强壮”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230121">
+    <Name>即兴乱打</Name> 
+    <Desc>打击攻击命中时，下一幕对随机1名敌方施加1层“易损”（每幕限1次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230022">
+    <Name>叽……叽……？</Name>
+    <Desc>打击攻击命中时，对目标造成1-2点伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230023">
+    <Name>哼哼！！哼！！！</Name>
+    <Desc>舞台开始时，对随机2名敌方施加1层“虚弱”</Desc>
+  </PassiveDesc>
+  
+  <!-- 쐐기 -->
+  <PassiveDesc ID="230024">
+    <Name>不屈</Name> <!-- 오스카 -->
+    <Desc>受到足以致死的伤害时，获得持续至本幕结束的减伤效果：该次及本幕后续每次受到的伤害量-25（每个舞台限获得1次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230124">
+    <Name>楔子</Name> <!-- 쐐기 전원 -->
+    <Desc>突刺骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230025">
+    <Name>贯穿</Name> <!-- 파멜리 -->
+    <Desc>突刺伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230026">
+    <Name>贯穿搅击</Name> <!-- 파멜라 -->
+    <Desc>突刺混乱伤害量+1</Desc>
+  </PassiveDesc>
+
+  <!-- 필립 에고 용-->
+  <PassiveDesc ID="230028">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230128">
+    <Name>激情</Name>
+    <Desc>幕开始时，若未陷入混乱状态，则对全体敌方施加3层“烧伤”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="230228">
+    <Name>不稳定的自我之壳</Name>
+    <Desc>在“羽盾”与“炽烈之剑”两种状态间交替切换：处于“羽盾”状态时，受击会对攻击者施加“烧伤”；处于“炽烈之剑”状态时，攻击命中会对目标施加“烧伤”。定期使用“燃烧一击”。</Desc>
+  </PassiveDesc>
+  
+  <!--녹슨 사슬-->
+  <PassiveDesc ID="232001">
+    <Name>升华</Name>
+    <Desc>自身每有5层“流血”，威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="232002">
+    <Name>拧绞伤口</Name>
+    <Desc>攻击处于“流血”状态的敌人时，混乱伤害量+1</Desc>
+  </PassiveDesc>
+
+   <!--공방 소속 해결사-->
+  <PassiveDesc ID="233001">
+    <Name>连携</Name>
+    <Desc>幕结束时，若全体友方均存活，则下一幕获得1层“强壮”；若其他友方均已死亡，则下一幕对自身施加2层“虚弱”
+本被动能力仅在舞台开始时有其他友方的情况下生效。</Desc>
+  </PassiveDesc>
+
+  <!-- 시 협회 -->
+  <PassiveDesc ID="240001">
+    <Name>过呼吸/力竭</Name> <!-- 유진1 -->
+    <Desc>使用初始费用不低于4的书页时，恢复2点光芒
+1颗速度骰子无法使用</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240101">
+    <Name>硬接</Name> <!-- 유진2 -->
+    <Desc>受到单方面攻击时，使用1颗防御骰子（2-6）进行防御，每幕限1次（只防御此次单方面攻击，不会加入双方拼点）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240201">
+    <Name>力竭</Name> <!-- 유진3 -->
+    <Desc>将有1颗速度骰子无法使用</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240301">
+    <Name>死之眼/脱力</Name> <!-- 유진5 --> <!-- 사(죽을 사:死)의 눈 -->
+    <Desc>所有骰子的威力+4
+所有骰子的威力-3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240401">
+    <Name>脱力</Name> <!-- 유진4 -->
+    <Desc>所有骰子的威力-3</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="240002">
+    <Name>一击</Name> <!-- 발렌틴 -->
+    <Desc>使用仅有1颗骰子的书页时，拼点积累的情感翻倍，且这颗骰子的威力增加2。（反击骰子不计入骰子数量）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="240003">
+    <Name>呼吸</Name> <!-- 텐마 -->
+    <Desc>幕开始时，若光芒为0，则恢复1点光芒</Desc>
+  </PassiveDesc>
+
+<!-- 시 협회 공용 -->
+  <PassiveDesc ID="241001">
+    <Name>羁绊/极度疲劳</Name> <!-- Japanese '絆(きずな)' = 인연, 유대 --> 
+    <Desc>本舞台期间，每有1名其他友方死亡，后续每幕开始时获得1层“强壮”、1层“忍耐”（每幕最多各获得2层）
+初始体力减少75%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241101">
+    <Name>极度疲劳</Name>
+    <Desc>初始体力减少75%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241201">
+    <Name>极度疲劳</Name>
+    <Desc>初始体力减少50%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241301">
+    <Name>羁绊/极度疲劳</Name> <!-- Japanese '絆(きずな)' = 인연, 유대 --> 
+    <Desc>本舞台期间，每有1名其他友方死亡，后续每幕开始时获得1层“强壮”、1层“忍耐”（每幕最多各获得2层）
+初始体力减少25%</Desc>
+  </PassiveDesc>
+
+  <!-- puppet -->
+  <PassiveDesc ID="240004">
+    <Name>加速</Name> <!-- 빠른 인형 -->
+    <Desc>若速度不低于5，则混乱伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240005">
+    <Name>脑震荡</Name> <!-- 무거운 인형 -->
+    <Desc>打击攻击命中时，对目标造成2点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240006">
+    <Name>人偶之骨</Name> <!-- 인형 공용-->
+    <Desc>打击骰子的威力+1</Desc>
+  </PassiveDesc>
+
+  <!-- enemy only -->
+  <PassiveDesc ID="240008">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240108">
+    <Name>空中特技</Name>
+    <Desc>艾玛与诺亚合体时不会陷入混乱状态，且速度骰子数量+1。若混乱抗性降至0，幕结束时艾玛与诺亚分离</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240208">
+    <Name>孤独的演出</Name>
+    <Desc>若诺亚死亡，则伤害抗性变为“致命”</Desc>
+  </PassiveDesc>
+  <!-- 에마 (유저가 얻는 핵심 책장에서도 사용) -->
+  <PassiveDesc ID="240308">
+    <Name>高难度杂技</Name>
+    <Desc>使用初始费用不低于3的书页时，该战斗书页所有骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240408">
+    <Name>狮子拳</Name>
+    <Desc>打击骰子的威力+1</Desc>
+  </PassiveDesc>
+
+  <!-- 노아 -->
+  <PassiveDesc ID="240508">
+    <Name>骑上肩头</Name>
+    <Desc>幕结束时与艾玛合体</Desc>
+  </PassiveDesc>
+  
+  <!-- -->
+  <PassiveDesc ID="240015">
+    <Name>精神回收</Name> <!-- 안톤, 발레리 -->
+    <Desc>攻击命中时，恢复2点混乱抗性</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240016">
+    <Name>体力回收</Name> <!-- 라일라 -->
+    <Desc>攻击命中时，恢复2点体力</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="241002">
+    <Name>液化肉体</Name> <!-- 청소부 공용 -->
+    <Desc>防守型骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="241102">
+    <Name>尸体清扫</Name> <!-- 청소부 공용 2 -->
+    <Desc>本幕每有1名其他角色死亡，幕结束时恢复自身体力上限5%的体力（每名角色对应的恢复量最多12点）</Desc>
+  </PassiveDesc>
+	<PassiveDesc ID="241202">
+    <Name>尸体清扫</Name> <!-- 청소부 적 -->
+    <Desc>本幕每有1名其他角色死亡，幕结束时恢复自身体力上限20%的体力</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240018"> 
+    <Name>指令的加护</Name> <!-- 검지 수행자 --> 
+    <Desc>每幕使斩击、突刺、打击中的1种骰子威力+2</Desc> 
+  </PassiveDesc> 
+  <PassiveDesc ID="240118"> 
+    <Name>指令浏览</Name> <!-- 검지 수행자 2 --> 
+    <Desc>舞台开始时，额外抽取1张书页</Desc> 
+  </PassiveDesc>
+  
+  <PassiveDesc ID="240019"> 
+    <Name>量子跃迁</Name> <!-- 로즈 --> 
+    <Desc>若速度不低于4，则攻击命中时有10%的概率对目标造成13点伤害</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240020"> 
+    <Name>折射</Name> <!-- 센 --> 
+    <Desc>攻击命中时，有5%的概率对目标造成13点混乱伤害</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240021"> 
+    <Name>反作用</Name> <!-- 레스티 --> 
+    <Desc>若本幕未使用书页，则下一幕获得1层“强壮”、1层“忍耐”</Desc> 
+  </PassiveDesc>
+  <PassiveDesc ID="240022"> 
+    <Name>次元切割</Name> <!-- 워프 공용 --> 
+    <Desc>攻击命中时，有10%的概率对目标造成10点伤害</Desc> 
+  </PassiveDesc>
+
+  <PassiveDesc ID="240023">
+    <Name>烟气挥击</Name> <!-- 왕 -->
+    <Desc>若自身处于“烟气”状态，则自身每有1层“烟气”，攻击造成的混乱伤害量增加10%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240024">
+    <Name>烟气中毒</Name> <!-- 진 -->
+    <Desc>攻击命中时，若目标的“烟气”层数不少于8，则下一幕对目标施加2层“麻痹”（每幕对同一目标最多施加1次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240025">
+    <Name>烟气觉醒</Name> <!-- 미 -->
+    <Desc>若自身处于“烟气”状态，则受到单方面攻击时，使用1颗防御骰子（点数为1至自身“烟气”层数）进行防御，每幕限1次（只防御单方面攻击，不加入双方拼点）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240026">
+    <Name>团团烟雾</Name> <!-- 웃는 얼굴들 공용 -->
+    <Desc>自身的“烟气”效果将不再增加受到的伤害量，改为增加攻击造成的伤害量</Desc>
+  </PassiveDesc>
+
+
+  <!-- 불안정한 우는 아이 -->
+  <PassiveDesc ID="240027">
+    <Name>炽烈之剑</Name>
+    <Desc>攻击命中时，对目标施加1-2层“烧伤”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240127">
+    <Name>羽盾</Name>
+    <Desc>被攻击命中时，对攻击者施加1-2层“烧伤”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240227">
+    <Name>不稳定的激情</Name>
+    <Desc>若目标处于“烧伤”状态，则攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+  
+  <!-- 우는 아이 -->
+  <PassiveDesc ID="240028">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240128">
+    <Name>分离之心</Name> <!-- 합체 설명 -->
+    <Desc>体力降至0时分离。随后为所有司书恢复1点光芒和10点混乱抗性。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240228">
+    <Name>分离之心</Name> <!-- 분리 설명-->
+    <Desc>所有泣子的体力降至0时合体。随后为所有司书恢复1点光芒和10点混乱抗性。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240328">
+    <Name>不见之子</Name>
+    <Desc>敌方角色无法查看哭泣之子的部分战斗书页信息。陷入混乱状态时失去此能力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240428">
+    <Name>不闻之子</Name>
+    <Desc>敌方角色无法查看哭泣之子攻击的目标，也无法变更攻击目标。陷入混乱状态时失去此能力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240528">
+    <Name>不言之子</Name>
+    <Desc>幕开始时，随机使1名司书陷入“无法行动”状态。陷入混乱状态时失去此能力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="240628">
+    <Name>不稳定的心</Name>
+    <Desc>即便陷入混乱状态，也不会改变抗性。
+但其中1名泣子会使用带有“[拼点失败] 全体友方的抗性变为‘致命’”能力的骰子</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250001">
+    <Name>热血</Name>
+    <Desc>若情感等级不低于3级，则攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250002">
+    <Name>临战无退</Name> <!-- 로웰, 臨戰無退 -->
+    <Desc>情感等级每提升1级，获得1层“强壮”、1层“忍耐”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250003">
+    <Name>安如泰山</Name> <!-- 세실, 安如泰山  -->
+    <Desc>情感等级每提升1级，恢复自身体力上限15%的体力（单次最多20点）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250004">
+    <Name>安不忘危</Name> <!-- 메이, 安不忘危 -->
+    <Desc>情感等级每提升1级，若自身未处于混乱状态，则恢复混乱抗性上限25%的混乱抗性</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250005">
+    <Name>弹药补给</Name> <!-- 총 쓰는 엄지들 공용 -->
+    <Desc>近战书页的攻击型骰子每命中3次，将随机1张子弹书页加入手牌</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250006">
+    <Name>命令</Name> <!-- 칼로 -->
+    <Desc>幕开始时，对随机2名友方施加1层“守护”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250106">
+    <Name>底力</Name> <!-- 칼로 -->
+    <Desc>每第3颗攻击型骰子的威力+1；自第4幕起，改为所有攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250007">
+    <Name>硬气</Name> <!-- 보리스 -->
+    <Desc>受到的伤害量减少1，受到的混乱伤害量减少1。（包含效果造成的伤害）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250008">
+    <Name>初弹强化</Name> <!-- 카트리엘 -->
+    <Desc>远程书页的第1颗攻击型骰子威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250009">
+    <Name>追加补给</Name> <!-- 데니스 -->
+    <Desc>每当累计销毁3张子弹书页时，在本幕结束时将1张随机子弹书页加入手牌</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250010">
+    <Name>紧急复苏</Name>
+    <Desc>受到足以致死的伤害时，免受该次伤害，消耗全部“充能”；每消耗1层“充能”，恢复5点体力。（每个舞台限1次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250011">
+    <Name>力场</Name>
+    <Desc>通过战斗书页消耗“充能”时，下一幕获得1层“守护”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250012">
+    <Name>阴郁的技艺</Name>
+    <Desc>拼点胜利时，对目标造成1-2点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250110">
+    <Name>充能高涨1</Name> <!-- 지팡이 공용1 -->
+    <Desc>幕开始时，若情感等级不低于2级，且上一幕通过战斗书页获得过“充能”，则获得1层“忍耐”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250210">
+    <Name>充能高涨2</Name> <!-- 지팡이 공용2-->
+    <Desc>幕开始时，若情感等级不低于2级，且上一幕通过战斗书页消耗过“充能”，则获得1层“强壮”</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250013">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250113">
+    <Name>苍蓝残响</Name>
+    <Desc>不会受到远程战斗书页攻击造成的伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250014">
+    <Name>内燃机</Name>
+    <Desc>通过战斗书页获得“烟气”时，获得层数+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250114">
+    <Name>血肉齿轮</Name>
+    <Desc>战斗书页的第1颗攻击型骰子造成的伤害量增加2-3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250214">
+    <Name>思想齿轮</Name>
+    <Desc>闪避骰子的威力+1</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="150015">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150115">
+    <Name>食指代行者</Name>
+    <Desc>从第2幕起，无视条件进入“解禁”状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150016">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150116">
+    <Name>食指代行者</Name>
+    <Desc>从第2幕起，无视条件进入“解禁”状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150017">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150117">
+    <Name>食指代行者</Name>
+    <Desc>从第2幕起，无视条件进入“解禁”状态。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250115">
+    <Name>解禁</Name> <!-- 解禁 -->
+    <Desc>一个舞台内使用至少6张不同的战斗书页时，进入所有骰子威力增加1的“解禁”状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250015"> <!-- 에스더 -->
+    <Name>激流</Name> <!-- 激流 -->
+    <Desc>每使用4张不同的书页，抽取1张书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250016"> <!-- 휴버트 -->
+    <Name>强压</Name> <!-- 強壓 -->
+    <Desc>与防守型骰子拼点时，目标的防守型骰子威力-1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250017"> <!-- 글로리아 -->
+    <Name>娴熟</Name> <!-- 熟閑 -->
+    <Desc>幕开始时，若情感等级不低于2级，则本幕手牌中随机1张费用不低于1的战斗书页费用-1</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250018"> <!-- 춘 -->
+    <Name>火光冲天</Name> <!-- 火光衝天 -->
+    <Desc>幕开始时，随机选择手牌中的2张战斗书页，在本幕获得以下能力：使用本书页进行战斗时，通过战斗书页效果施加的“烧伤”层数翻倍</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250020"> <!-- 샤오 -->
+    <Name>燎原之火</Name> <!-- 燎原之火 -->
+    <Desc>近战攻击命中敌方时，对目标施加1层“烧伤”
+若该目标在2幕内陷入混乱状态，则对其他全体敌方施加“烧伤”，施加层数等同于该目标“烧伤”层数的一半（向下取整）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250021"> <!-- 미리스 -->
+    <Name>抱火卧薪</Name> <!-- 抱火臥薪 -->
+    <Desc>若目标在本幕被自身的近战攻击命中过，则本幕结束时，目标将在受到“烧伤”伤害的同时，额外受到等于该次“烧伤”伤害量一半的混乱伤害</Desc>
+  </PassiveDesc>
+
+  <!-- 적 붉은 안개 전용-->
+  <PassiveDesc ID="250022">
+    <Name>卡莉</Name>
+    <Desc>每幕额外恢复1点光芒，并额外抽取1张书页。
+体力不高于350时，恢复混乱抗性并展现E.G.O。在此之前，体力不会降至350以下。（每次接待限1次）
+“E.G.O展现”状态解除后，3幕后再次展现E.G.O。
+舞台开始时，若在本次接待中已展现过E.G.O，则在当前舞台第2幕展现E.G.O。</Desc>
+  </PassiveDesc>
+  <!-- 아군 붉은 안개 전용 -->
+  <PassiveDesc ID="250122">
+    <Name>传奇</Name>
+    <Desc>仅限Gebura装备。可使用固有E.G.O。
+情感等级不低于4级时，向手中添加“E.G.O展现”书页。（每个舞台限1次）</Desc>
+  </PassiveDesc>
+  
+  <!-- 적/아군 붉은 안개 공용-->
+  <PassiveDesc ID="250222">
+    <Name>反击</Name>
+    <Desc>战斗开始时，添加1颗反击骰子（斩击，4-8）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250322">
+    <Name>最强</Name>
+    <Desc>将自身所有点数最低的速度骰子的点数变为“最大”。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250422">
+    <Name>殷红迷雾</Name>
+    <Desc>所有骰子的威力增加2。
+可使用“大切断-横”。
+每幕随机使1种属性的抗性变为“一般”，其余属性的抗性变为“耐性”。
+每击杀1名敌方，获得1层可提升所有骰子威力的“殷红迷雾”。
+若一幕内通过攻击造成的伤害不足40点，则受到相当于最大混乱抗性40%的混乱伤害。
+陷入混乱状态时解除“E.G.O展现”状态。</Desc>
+  </PassiveDesc>
+
+  <!-- 비나 조율자 -->
+  <PassiveDesc ID="10010">
+    <Name>Binah</Name>
+    <Desc>无法更改战斗书页与核心书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10011">
+    <Name>不完整的调律者</Name>
+    <Desc>幕开始时抽取书页，直至手牌数量达到4张</Desc>
+  </PassiveDesc>
+
+<!-- 기존 게부라 패시브 정보 바꿔치기-->
+  <PassiveDesc ID="250522">
+    <Name>殷红迷雾</Name>
+    <Desc>可装备殷红迷雾的书页</Desc>
+  </PassiveDesc>
+
+  <!-- R사 -->
+  <PassiveDesc ID="250123">
+    <Name>RRR套装</Name>
+    <Desc>“充能”层数上限提升至20层</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251001">
+    <Name>Rabbit手术</Name> <!-- 토끼팀 + 묘 -->
+    <Desc>本舞台期间，每累计损失等于自身体力上限30%的体力，后续每幕开始时额外获得1层“迅捷”（每幕最多3层）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251002">
+    <Name>Rhino手术</Name> <!-- 코뿔소팀 + 막심 -->
+    <Desc>本舞台期间，每累计损失等于自身体力上限30%的体力，后续每幕开始时额外获得1层“忍耐”（每幕最多2层）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251003">
+    <Name>Reindeer手术</Name> <!-- 순록팀 + 루돌프 -->
+    <Desc>本舞台期间，每累计损失等于自身体力上限30%的体力，后续每幕开始时额外获得1层“强壮”（每幕最多2层）</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250023">
+    <Name>指挥</Name> <!-- 니콜라이 -->
+    <Desc>幕开始时，若自身的“充能”层数不少于11，则对全体友方施加1层“强壮”、1层“忍耐”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250223">
+    <Name>善后</Name> <!-- 니콜라이2 -->
+    <Desc>使用战斗书页时，幕结束时对目标施加“标记”。持有“标记”的角色受到的攻击伤害量和混乱伤害量增加50%。“标记”同时只能存在于1名敌人身上。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="251101">
+    <Name>刺激压缩肌力</Name> <!-- 토끼팀 + 묘 -->
+    <Desc>幕开始时，若自身的“充能”层数不少于11，则获得1层“迅捷”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251102">
+    <Name>生物充能同步外皮</Name> <!-- 코뿔소팀 + 막심 -->
+    <Desc>幕开始时，若自身的“充能”层数不少于11，则获得2层“守护”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="251103">
+    <Name>脑波充能集束角</Name> <!-- 순록팀 + 루돌프 -->
+    <Desc>幕开始时，若自身的“充能”层数不少于11，则本幕攻击造成的混乱伤害量增加2</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250024">
+    <Name>缪的技艺</Name> <!-- 묘 -->
+    <Desc>使用战斗书页时，若目标的速度低于自身，则该战斗书页所有骰子的威力增加（速度每相差2点，威力+1，最多+5）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250025">
+    <Name>极限冲撞</Name> <!-- 막심 -->
+    <Desc>幕开始时，若自身的“充能”层数不少于20，则本幕攻击造成的伤害量和混乱伤害量增加50%，受到攻击造成的伤害量和混乱伤害量减少30%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250026">
+    <Name>生还</Name> <!-- 루돌프 -->
+    <Desc>本舞台期间，每次从混乱状态恢复后，每幕开始时额外获得1层“强壮”、1层“忍耐”（每幕最多各5层）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="251201">
+    <Name>充裕弹药</Name>
+    <Desc>初始类型为“远程”的战斗书页将不会销毁</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="250027">
+    <Name>概率变动者</Name>
+    <Desc>骰子投掷出最小值时，取消该次结果并重新投掷，每颗骰子限1次</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250127">
+    <Name>架势切换</Name>
+    <Desc>拥有斩击、突刺、打击、防御4种架势，可分别设置书页组。舞台开始时随机选择架势，可消耗光芒切换架势。</Desc>
+  </PassiveDesc>
+  
+  <!-- enemy only -->
+  <PassiveDesc ID="250227">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中。每幕恢复全部光芒。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250327">
+    <Name>次元行者</Name>
+    <Desc>体力不高于350时，强制结束舞台并移至其他楼层。在此之前，体力不会降至350以下。（每次接待限1次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250427">
+    <Name>架势切换</Name>
+    <Desc>定期切换为斩击、突刺、打击、防御中的1种架势。切换架势的该幕中，对应属性的威力增加1。</Desc>
+  </PassiveDesc>
+
+  <!-- 샤오 -->
+  <PassiveDesc ID="150036">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150136">
+    <Name>邵</Name>
+    <Desc>体力不高于100时，陷入无法战斗状态。</Desc>
+  </PassiveDesc>
+  <!-- 미리스 -->
+  <PassiveDesc ID="150037">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  
+  <!-- 샤오 2차 -->
+  <PassiveDesc ID="150038">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150138">
+    <Name>龙生九子</Name>
+    <Desc>所有骰子的威力+1。
+幕开始时，对全体敌方施加2层“烧伤”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150238">
+    <Name>蒲牢</Name>
+    <Desc>发动“蒲牢”能力时，所有角色不受威力影响。
+“蒲牢”在第1幕发动，之后每2幕发动1次。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150338">
+    <Name>逆鳞</Name>
+    <Desc>每幕使用“逆鳞”战斗书页：拼点失败时会受到混乱伤害，但在下一幕获得“强壮”。
+即便从混乱状态恢复或舞台结束，也不会完全恢复混乱抗性。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="250036">
+    <Name>龙生九子</Name>
+    <Desc>幕结束时情感等级不低于2，展现E.G.O。
+“E.G.O展现”状态下，幕结束时情感等级不低于4，E.G.O得到强化。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250136">
+    <Name>龙生九子</Name>
+    <Desc>攻击型骰子的威力+1。获得“蚣蝮”被动能力。
+幕结束时，若情感等级不低于4级，则E.G.O得到强化。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250236">
+    <Name>龙生九子</Name>
+    <Desc>所有骰子的威力+1。获得“蚣蝮”被动能力。
+幕开始时，对全体敌方施加2层“烧伤”。
+可使用固有E.G.O。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250336">
+    <Name>蚣蝮</Name>
+    <Desc>被施加异常状态时，施加层数减半（向下取整，最低1层）；免受“烧伤”伤害。</Desc>
+  </PassiveDesc>
+
+  <!-- left hand, right hand -->
+  <PassiveDesc ID="150039">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="150139">
+    <Name>手</Name>
+    <Desc>不会陷入混乱，也不会因体力耗尽被摧毁。幕开始时，若体力不高于30，则无法行动。若rnfmabj不在场，则自身被摧毁。</Desc>
+  </PassiveDesc>
+
+  <!-- yan enemy  -->
+  <PassiveDesc ID="150051">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150151">
+    <Name>rnfmabj</Name>
+    <Desc>自身体力不低于301且所有“手”的体力不高于30时，与其他“手”合体。
+自身体力不高于300且处于与其他“手”合体的状态时，在幕结束时与“手”分离。分离时解除所有异常状态，并完全恢复混乱抗性。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="150251">
+    <Name>扭曲之剑</Name>
+    <Desc>处于与“手”合体状态，或自身体力不高于300时，定期使用群体攻击书页。
+舞台持续较久时，也会使用群体攻击书页。</Desc>
+  </PassiveDesc>
+  
+  <!-- yan player -->
+  <PassiveDesc ID="250051">
+    <Name>rnfmabj</Name>
+    <Desc>若自身持有的崩溃异想体书页比觉醒异想体书页多出至少1张，则所有骰子的威力+1，若多出至少2张，则额外使攻击型骰子的伤害量和混乱伤害量+1。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="250151">
+    <Name>传令员</Name> <!-- 傳令 -->
+    <Desc>每幕获得1张可指定其他友方为目标的特殊书页。
+每幕随机决定1张特殊书页；情感等级不低于3时，可改为从2张中选择1张。
+
+（各特殊书页分别具有“施加强壮”“施加守护及混乱守护”“抽取书页”“恢复光芒”能力。）</Desc>
+  </PassiveDesc>
+
+  <!-- 사도 -->
+  <PassiveDesc ID="300001">
+    <Name>使徒</Name>
+    <Desc>此角色无法操纵，也不会死亡。体力降至1点时陷入“无法行动”状态，直至白夜的“同化”解除。
+若场上没有同化为白夜的友方，则恢复为司书。</Desc>
+  </PassiveDesc>
+
+  <!-- hana -->
+  <PassiveDesc ID="260001">
+    <Name>四卦</Name>
+    <Desc>获得4种在1幕期间强化自身的“四卦”特殊书页。每张书页每幕只能使用1次，使用后必须先使用其余全部“四卦”书页才能再次使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260002">
+    <Name>하나为人人</Name> <!-- 미리내 --> <!-- Please translate '하나' as 'Hana' rather than 'One'. -->
+    <Desc>通过战斗书页对自身施加“强壮”、“忍耐”、“守护”或“混乱守护”时，对随机1名其他友方施加相同效果</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260003">
+    <Name>人人为하나</Name> <!-- 해롤드 --> <!-- Please translate '하나' as 'Hana' rather than 'One'. -->
+    <Desc>若上一幕受到过攻击伤害，则本幕将受到伤害最多的属性抗性变为“耐性”。（伤害抗性和混乱抗性分别计算）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="260004">
+    <Name>十二收尾人</Name> <!-- 올리비에 -->
+    <Desc>所有骰子的最小值+2，情感等级不低于3级时，额外使所有骰子的最大值+1。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="160004">
+    <Name>决斗</Name>
+    <Desc>免疫“无法行动”状态，敌方的体力上限和混乱抗性上限提升。</Desc>
+  </PassiveDesc>
+  
+  <!-- 검은 침묵 -->
+  <PassiveDesc ID="10012">
+    <Name>罗兰</Name>
+    <Desc>无法更改战斗书页与核心书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="10013">
+    <Name>漆黑噤默</Name>
+    <Desc>舞台开始时，额外抽取2张书页；每使用3张战斗书页，第3张书页所有骰子的威力+2</Desc>
+  </PassiveDesc>
+
+  <!-- Seven Association -->
+  <PassiveDesc ID="243001">
+    <Name>弱点掌握</Name>
+    <Desc>以对方抗性为“脆弱”或“致命”的属性进行攻击时，伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="243101">
+    <Name>情报掌握</Name>
+    <Desc>幕结束时，随机选择1名敌方，在其“耐性”或“一般”抗性中随机选择1项，于下一幕将该抗性变为“一般”（只选择伤害抗性或混乱抗性中的1项）。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="243201">
+    <Name>弱点看破</Name>
+    <Desc>幕结束时，若对方的“易损”层数不少于5，且自身最后一次攻击的属性对应其“脆弱”伤害抗性，则将该属性的伤害抗性变为“致命”。</Desc>
+  </PassiveDesc>
+
+  <!--검계-->
+  <PassiveDesc ID="243003">
+    <Name>本国剑术</Name>
+    <Desc>斩击骰子的威力+2</Desc>
+  </PassiveDesc>
+  
+  <!--매우 강한 1급 해결사-->
+  <PassiveDesc ID="243005">
+    <Name>刻划伤口</Name>
+    <Desc>每幕使用的第1张战斗书页中的攻击型骰子获得以下能力：[命中] 对目标施加2层“流血”</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="243105">
+    <Name>抗揍</Name>
+    <Desc>幕开始时，若情感等级不低于1级，则获得1层“混乱守护”、1层“守护”；情感等级不低于3级时，改为各获得2层；不低于5级时，改为各获得3层。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="243205">
+    <Name>撕裂伤口</Name>
+    <Desc>攻击处于“流血”状态的敌人时，伤害量+3</Desc>
+  </PassiveDesc>
+
+  <!-- 잔향악단 사서 -->
+  <PassiveDesc ID="260005">
+    <Name>共鸣</Name>
+    <Desc>使用近战战斗书页时，若自身速度与目标“震颤”层数之差不超过1，则该书页所有骰子的威力增加2。
+舞台开始时抽取2张书页。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260006">
+    <Name>过热</Name>
+    <Desc>若自身处于“烧伤”状态，则攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260007">
+    <Name>烟气精通</Name>
+    <Desc>使用具有“烟气”能力的战斗书页时，该战斗书页所有骰子的威力+1</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260008">
+    <Name>料理正式开始</Name>
+    <Desc>使用近战战斗书页攻击时，若目标处于“流血”状态，则攻击型骰子的威力增加1-2</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="260009">
+    <Name>咴咴～！汪汪！咯！</Name> 
+    <Desc>近战书页攻击命中时，在以下能力中随机触发1项本幕尚未触发过的能力：
+- 下一幕对目标施加1层“虚弱”
+- 下一幕对目标施加1层“麻痹”
+- 对目标造成2点混乱伤害
+- 恢复2点混乱抗性</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260010">
+    <Name>华丽演出</Name>
+    <Desc>使用包含至少3种骰子属性的战斗书页时，该战斗书页所有骰子的威力+1，伤害量+1（反击骰子不计入属性种类）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260011">
+    <Name>毅力</Name>
+    <Desc>受到足以致死的伤害时，免受该次伤害，恢复100点体力，并于幕结束时恢复全部混乱抗性。（每次接待限1次）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260012">
+    <Name>人偶线</Name>
+    <Desc>舞台开始时，添加具有“[出牌时立即触发] [指定友方] 施加‘人偶师之线’”能力的书页。
+持有“人偶师之线”的角色体力不会降至1以下，幕开始时随机获得1层“强壮”或“忍耐”。
+持有“人偶师之线”的角色体力降至1，或不存在持有此被动能力的友方时，幕结束时移除“人偶师之线”。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="260013">
+    <Name>血魔</Name>
+    <Desc>攻击命中时，恢复2点体力
+若本幕恢复的体力不低于3点，则下一幕获得1层“强壮”。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="260014">
+    <Name>契约</Name>
+    <Desc>舞台开始时，将“未署名的契约书”加入全体友方角色手中。
+持有契约书时，若满足契约书上记载的条件，则获得契约效果，契约书随即销毁。可以与其他友方角色交换契约书。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170001">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170002">
+    <Name>反击</Name>
+    <Desc>战斗开始时，添加2颗反击骰子（斩击，4-8）。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170003">
+    <Name>怨恨</Name>
+    <Desc>攻击命中时恢复5点混乱抗性，拼点失败时减少8点混乱抗性</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170004">
+    <Name>漆黑噤默</Name>
+    <Desc>第3颗速度骰子上装备的书页的所有骰子威力+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170005">
+    <Name>速度 3</Name>
+    <Desc>速度骰子槽+1，情感等级不低于3级时，额外增加1个速度骰子槽</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170006">
+    <Name>认知阻碍面具</Name>
+    <Desc>点数最低的1颗速度骰子无法被指定为目标</Desc>
+  </PassiveDesc>
+
+
+  <!--검은침묵 2페이즈 패시브-->
+  <PassiveDesc ID="170101">
+    <Name>亡者孵化</Name>
+    <Desc>“烟气副产物”死亡时，下一幕消耗50点体力召唤1只“烟气副产物”（每只限1次）。若自身剩余体力不高于300，则不再召唤。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170102">
+    <Name>浓烈烟气操控</Name>
+    <Desc>攻击时，若目标处于“浓烈烟气”状态，则伤害量+2
+受击时，若目标处于“浓烈烟气”状态，则伤害量-2</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="170103">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  
+  <!-- 검은침묵 3페이즈 롤랑, 안젤리카 공용 -->
+  <PassiveDesc ID="170201">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170202">
+    <Name>灵魂缔结</Name>
+    <Desc>速度骰子槽+2。每2幕获得持续3幕的“灵魂连结”。持有“灵魂连结”时，额外使速度骰子槽+3。
+若罗兰与安吉丽卡均陷入混乱状态，则获得“灵魂连结”的周期延后1幕。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170200">
+    <Name>灵魂连结</Name>
+    <Desc>持有“灵魂连结”期间，若“灵魂连结”层数降至0，则从下一幕起2幕期间，伤害抗性变为“一般”、混乱抗性变为“致命”，并获得3层“麻痹”。
+否则在“灵魂连结”消失时恢复体力与混乱抗性，并调整为当前体力较高一方的数值。</Desc>
+  </PassiveDesc>
+  <!-- 검은침묵 3페이즈 -->
+  <PassiveDesc ID="170203">
+    <Name>委托目标</Name>
+    <Desc>持有“灵魂连结”时，前3颗速度骰子指定当前体力最低的司书为目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170204">
+    <Name>印记</Name>
+    <Desc>未持有“灵魂连结”时，指定带有“印记”效果的司书为目标。攻击该目标时，攻击型骰子的威力+3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170205">
+    <Name>离别</Name>
+    <Desc>若安吉丽卡死亡，则获得“狂乱”效果，并变更所使用的战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170211">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170212">
+    <Name>委托目标</Name>
+    <Desc>持有“灵魂连结”时，前3颗速度骰子指定当前体力最低的司书为目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170213">
+    <Name>印记</Name>
+    <Desc>在“灵魂连结”维持的第3幕中，对最后投掷骰子的目标施加“印记”效果</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170214">
+    <Name>离别</Name>
+    <Desc>若罗兰死亡，则获得“丧失”效果，并变更所使用的战斗书页</Desc>
+  </PassiveDesc>
+  
+  <!-- 검은침묵 4페이즈 -->
+  <PassiveDesc ID="170301">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。受到的异常状态伤害量减半。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170302">
+    <Name>图书馆的记忆</Name>
+    <Desc>本阶段期间，每幕获得1项特殊的被动能力。体力不会降至40%以下。幕结束时若体力不高于40%，则进入下一阶段。进入下一阶段时，恢复全部混乱抗性。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170303">
+    <Name>疤痕</Name>
+    <Desc>每幕减少受到的特定属性伤害。有20%的概率免受该属性的伤害。摧毁罗兰召唤的武器即可无视此效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170304">
+    <Name>血</Name>
+    <Desc>本幕防守型骰子的威力增加1-2。防守型骰子拼点失败时，受到3-6点混乱伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170305">
+    <Name>眼神</Name>
+    <Desc>本幕获得1层“强壮”。此效果每触发1次，后续获得的“强壮”便额外增加1层。攻击型骰子未能造成伤害时，受到3-6点混乱伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170306">
+    <Name>好奇心</Name>
+    <Desc>本幕攻击命中时，将目标手中随机2张书页送回牌堆。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170307">
+    <Name>亲吻</Name>
+    <Desc>指定持有“束缚”的司书为目标。本幕每次拼点胜利时，对目标施加“冰之碎片”。幕结束时，“冰之碎片”不少于3层的角色下一幕无法行动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170311">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170312">
+    <Name>散落的记忆碎片</Name>
+    <Desc>阶段开始时，召唤4个拥有不同能力的“昔日残像”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170320">
+    <Name>铭刻的怨恨</Name>
+    <Desc>幕结束时若仍留在场上，则会插入地面。第5幕使用书页时，地面每插有1把武器，便重复投掷该书页的最后一颗骰子1次。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170330">
+    <Name>昔日残像</Name>
+    <Desc>速度骰子槽+1。不会因情感等级提升而增加速度骰子槽。每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170331">
+    <Name>悸动</Name>
+    <Desc>速度骰子槽-1。命中时，下一幕对全体友方施加1层“强壮”。幕结束时，若未使用攻击型骰子造成伤害，则受到混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170332">
+    <Name>热望</Name>
+    <Desc>最大体力增加15%。速度增加1-2。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170333">
+    <Name>汹涌的搏动</Name>
+    <Desc>此角色将在接下来的第3幕结束时死亡。死亡前，每幕获得2层“强壮”、2层“忍耐”、3层“迅捷”和4层“守护”。所有混乱伤害抗性变为“抵抗”。最大体力减少50%。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170334">
+    <Name>学习</Name>
+    <Desc>所有速度骰子均使用“学习”战斗书页。此角色攻击命中时，下一幕对目标施加使书页费用随机变化的“谎言”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="170335">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+
+
+<!--뒤틀린 잔향악단 하층 일렁임-->
+  <PassiveDesc ID="1400001">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁自身所有战斗书页，并将本幕要使用的书页加入手牌，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+
+
+  <!--뒤틀린 잔향악단 중층 공용-->
+  <PassiveDesc ID="1405000">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。不会因情感等级提升而增加速度骰子槽。</Desc>
+  </PassiveDesc>
+ 
+  <!--뒤틀린 잔향악단 중층 오스왈드-->
+  <PassiveDesc ID="1405011">
+    <Name>SHOWTIME~</Name>
+    <Desc>幕结束时，所有司书受到2-4点混乱伤害。指定当前混乱抗性最低的目标为攻击目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405012">
+    <Name>这种程度轻松搞定！</Name>
+    <Desc>1幕之内，体力的减少量不超过最大体力的50%。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405013">
+    <Name>再见啦……！</Name>
+    <Desc>友方死亡时，受到50点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405014">
+    <Name>演出落幕</Name>
+    <Desc>死亡时，下一幕将所有司书的混乱抗性恢复至最大值，并使所有司书的异常状态层数减半。</Desc>
+  </PassiveDesc>
+  <!--뒤틀린 잔향악단 중층 오스왈드 인어씨-->
+  <PassiveDesc ID="1405021">
+    <Name>和大家一起演出好开心……！</Name>
+    <Desc>死亡时，奥斯瓦尔德受到70点混乱伤害（即便奥斯瓦尔德已从战斗中消失，此效果依然生效）</Desc>
+  </PassiveDesc>
+  <!--뒤틀린 잔향악단 중층 오스왈드 칼날씨-->
+  <PassiveDesc ID="1405031">
+    <Name>和大家一起演出好开心……！</Name>
+    <Desc>死亡时，奥斯瓦尔德受到70点混乱伤害（即便奥斯瓦尔德已从战斗中消失，此效果依然生效）</Desc>
+  </PassiveDesc>
+  <!--뒤틀린 잔향악단 중층 오스왈드 토끼씨-->
+  <PassiveDesc ID="1405041">
+    <Name>和大家一起演出好开心……！</Name>
+    <Desc>死亡时，奥斯瓦尔德受到70点混乱伤害（即便奥斯瓦尔德已从战斗中消失，此效果依然生效）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1405042">
+    <Name>融合</Name>
+    <Desc>若由“红线”效果生成，则最大体力增加（融合角色数×20），并获得融合司书的被动能力。</Desc>
+  </PassiveDesc>
+
+  <!--뒤틀린 잔향악단 중층 재헌-->
+  <PassiveDesc ID="1407011">
+    <Name>交缠之线</Name>
+    <Desc>全体友方的骰子投掷出最小值时，取消该次结果并重新投掷，每颗骰子限1次。幕开始时，随机1名司书获得2层“束缚”。使用“拘束之线”的幕开始时，移除所有“人偶线”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1407012">
+    <Name>解放的肉体</Name>
+    <Desc>死亡时，本舞台期间所有司书在幕开始时获得1-3层“迅捷”，且所有骰子的威力增加1。</Desc>
+  </PassiveDesc>
+
+  <!--뒤틀린 잔향악단 중층 타냐-->
+  <PassiveDesc ID="1406011">
+    <Name>狂烈沙暴</Name>
+    <Desc>幕结束时，所有司书受到3-5点伤害。为在宪的攻击型骰子添加“[命中] 对目标施加1层‘流血’”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1406012">
+    <Name>呼啸的沙暴</Name>
+    <Desc>死亡时，本舞台期间所有司书造成的伤害量+3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1406013">
+    <Name>沸腾的战意</Name>
+    <Desc>幕结束时，若不存在其他友方，则本舞台期间获得1层“强壮”、1层“忍耐”，且速度骰子数量+2</Desc>
+  </PassiveDesc>
+  
+  <!-- 최종전 머눈발 -->
+  <PassiveDesc ID="180001">
+    <Name>调律者</Name>
+    <Desc/>
+  </PassiveDesc>
+  <PassiveDesc ID="180002">
+    <Name>爪牙</Name>
+    <Desc/>
+  </PassiveDesc>
+
+  <!-- special geburah -->
+  <PassiveDesc ID="180104">
+    <Name>技艺</Name> <!-- equal to 묘의 기량 -->
+    <Desc>使用战斗书页时，若目标的速度低于自身，则该战斗书页所有骰子的威力增加（速度每相差2点，威力+1，最多+5）</Desc>
+  </PassiveDesc>
+  
+  <!-- special binah -->
+  <PassiveDesc ID="180005">
+    <Name>调律者</Name>
+    <Desc>幕开始时抽取书页，直至手牌数量达到5张</Desc>
+  </PassiveDesc>
+  
+
+  <!-- 최종전 전용 검은 침묵-->
+  <PassiveDesc ID="10112">
+    <Name>疲劳</Name>
+    <Desc>初始体力减少25%</Desc>
+  </PassiveDesc>
+
+  <!-- 밤의 송곳 -->
+  <PassiveDesc ID="252001">
+    <Name>慈悲</Name>
+    <Desc>若攻击目标的体力不高于体力上限的10%，则攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="252002">
+    <Name>锥刺</Name>
+    <Desc>突刺骰子的威力+2，打击骰子和斩击骰子的威力-2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="252003">
+    <Name>破绽瞄准</Name>
+    <Desc>使用近战战斗书页时，若目标的速度比自身低至少3点，则摧毁目标的1颗防御骰子</Desc>
+  </PassiveDesc>
+
+  <!-- 정사무소 -->
+  <PassiveDesc ID="234001">
+    <Name>发底牌</Name>
+    <Desc>幕结束时，若本幕弃置过书页，则下一幕抽取1张书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="234002">
+    <Name>单张控牌</Name>
+    <Desc>幕结束时，若本幕弃置过书页，则恢复1点光芒</Desc>
+  </PassiveDesc>
+
+  <!-- 우제트 -->
+  <PassiveDesc ID="253001">
+    <Name>海市蜃楼</Name>
+    <Desc>幕结束时，恢复本幕受到的混乱伤害量一半的混乱抗性。（至少恢复1点，处于混乱状态时不恢复）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="253002">
+    <Name>鹰眼</Name>
+    <Desc>幕结束时，对本幕受到伤害最多的友方施加2层“守护”。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="253003">
+    <Name>沙尘暴</Name>
+    <Desc>若本幕受到过单方面攻击，则下一幕获得1层“守护”、1层“混乱守护”。</Desc>
+  </PassiveDesc>
+
+  <!-- 미래생명-->
+  <PassiveDesc ID="254001">
+    <Name>保险赔付</Name>
+    <Desc>本幕每受到1次单方面攻击，恢复1点光芒</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="254002">
+    <Name>同意条款</Name>
+    <Desc>幕结束时，移除自身下一幕生效的“虚弱”、“解除武装”、“束缚”中的1种状态（移除该状态全部层数）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="254003">
+    <Name>人寿保险</Name>
+    <Desc>不可继承。幕结束时若剩余体力不高于最大体力的30%，则向手中添加“人寿保险”书页（每舞台1次）</Desc>
+  </PassiveDesc>
+
+  
+  
+
+  <!--공방소속-->
+  <PassiveDesc ID="255001">
+    <Name>烟气过量</Name>
+    <Desc>幕结束时，若自身的“烟气”层数不少于8，则下一幕获得1层“强壮”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="255002">
+    <Name>过剩供给</Name>
+    <Desc>若自身的“烟气”层数不少于10，则伤害量增加3</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="255003">
+    <Name>临场修理</Name>
+    <Desc>处于混乱状态时，解除混乱状态，并恢复全部混乱抗性。（每个舞台限1次）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="255004">
+    <Name>癫狂</Name>
+    <Desc>每幕随机获得以下状态中的1种：
+- 2层“强壮”
+- 2层“迅捷”
+- 2层“忍耐”
+- 5层“易损”
+</Desc>
+  </PassiveDesc>
+  
+  <!-- 베이야드 -->
+  <PassiveDesc ID="256001">
+    <Name>突击架势</Name>
+    <Desc>幕开始时，获得3层“易损”、1层“强壮”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256002">
+    <Name>聚气</Name>
+    <Desc>幕结束时，若本幕未使用战斗书页，则恢复1点光芒，并抽取1张书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256003">
+    <Name>准备架势</Name>
+    <Desc>幕开始时，若上一幕处于无法行动状态，则本幕获得1层“强壮”、2层“守护”、2层“混乱守护”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="256004">
+    <Name>一点突破预备</Name>
+    <Desc>每3幕使用“一点突破”战斗书页。（敌方专用）</Desc>
+  </PassiveDesc>
+
+  <!-- 노아 -->
+  <PassiveDesc ID="240010">
+    <Name>空中特技</Name>
+    <Desc>远程攻击伤害量+1</Desc>
+  </PassiveDesc>
+  
+</PassiveDescRoot>

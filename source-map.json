@@ -1,0 +1,91 @@
+{
+  "releaseArchiveSHA256": "be3235f693804e32595e84a9e8f20f33f5d6a99a430cf79fc38feb5ec2ea5a00",
+  "modules": {
+    "LorTextOverrideTest": [
+      "src/StoryOverrideLoader.cs",
+      "src/StoryIdentity.cs",
+      "src/StoryPresentationMetadata.cs",
+      "src/StoryTextPresentation.cs",
+      "src/ReadableTextPanels.cs",
+      "src/LatinWordWrap.cs",
+      "src/ModFramework.cs",
+      "src/ModOptionUi.cs",
+      "src/OptionUiLocalization.cs",
+      "src/ChineseLocale.cs",
+      "src/TranslationFiles.cs",
+      "src/TranslationInventoryValidator.cs",
+      "src/ExtendedTranslations.cs",
+      "src/LoadedTypeLookup.cs",
+      "src/LocalizedViewRefresh.cs",
+      "src/CompactPassiveText.cs",
+      "src/ChineseDiceText.cs",
+      "src/NativeDiceRangeText.cs",
+      "src/ChineseKeywordLayout.cs",
+      "src/ChineseSelfAbilityLayout.cs",
+      "src/ChineseStaticFontRouter.cs",
+      "src/RoutedMaterialStyle.cs",
+      "src/CardSpriteCache.cs",
+      "src/TmpSubMeshRaycastFix.cs",
+      "src/CustomizeArrowHitArea.cs",
+      "src/TmpMaskingMaterialCleanup.cs",
+      "src/AbnormalityTextAnimationFix.cs",
+      "src/ManualResistanceLayout.cs",
+      "src/ManualAttackIconLayout.cs",
+      "src/LowResolutionText.cs",
+      "src/HoverCardReadability.cs",
+      "src/UiOperationProfiler.cs",
+      "src/TmpMaterialCacheDiagnostics.cs",
+      "src/ModCompatibility.cs",
+      "src/EnhancedCardProviders.cs",
+      "src/AggroUiCompatibility.cs",
+      "src/GiftTextLayout.cs",
+      "src/KeywordTranslationCompatibility.cs",
+      "src/EnhancedCardTextColumns.cs",
+      "src/PassiveViewportMargins.cs",
+      "src/PassiveCostCompatibility.cs",
+      "src/ChineseFontRoles.cs"
+    ],
+    "LorNativeFallbackMaterialBridge": [
+      "src/NativeFallbackMaterialBridge.cs",
+      "src/LoadedTypeLookup.cs",
+      "src/ChineseLocale.cs",
+      "src/ChineseFontRoles.cs"
+    ],
+    "LorOriginalFontFallbackBridge": [
+      "src/OriginalFontFallbackBridge.cs",
+      "src/ChineseLocale.cs",
+      "src/LoadedTypeLookup.cs",
+      "src/ChineseFontRoles.cs"
+    ],
+    "LorStoryLanguageComparison": [
+      "src/StoryLanguageComparison.cs",
+      "src/StoryIdentity.cs",
+      "src/OptionUiLocalization.cs",
+      "src/LoadedTypeLookup.cs",
+      "src/ChineseLocale.cs"
+    ],
+    "LorCreatureDialogPrefabCompatibility": [
+      "src/CreatureDialogPrefabCompatibility.cs"
+    ],
+    "LorLanguageLayerRefreshCompatibility": [
+      "src/LanguageLayerRefreshCompatibility.cs"
+    ],
+    "LorOptionBattleUnlockCompatibility": [
+      "src/OptionBattleUnlockCompatibility.cs"
+    ],
+    "LorStandaloneBootstrap": [
+      "src/StandaloneBootstrap.cs"
+    ]
+  },
+  "publishedAssemblySHA256": {
+    "Assemblies/LorStandaloneBootstrap.dll": "8371cf6355bdcf94088f448cf9e22e41f72ec1ebc8df9bbea088cb543d8b0247",
+    "Runtime/LorCreatureDialogPrefabCompatibility.dll": "00d81021587161b18ecbb3a3d544d8a9514375894b1ec46fa110114fc438a144",
+    "Runtime/LorLanguageLayerRefreshCompatibility.dll": "d18b7cd51bd393d3e87df2652b8615a2089235b3fccf9c9694537f720c583f3f",
+    "Runtime/LorNativeFallbackMaterialBridge.dll": "4c2cd23373e29d4ca8db25998487a3fb2df201ba57439986f3b532dc72e77bef",
+    "Runtime/LorOptionBattleUnlockCompatibility.dll": "5d376b52c14fab6139b797dbe8516631161d52f8532b1f4b3236bca167a03aac",
+    "Runtime/LorOriginalFontFallbackBridge.dll": "a5829938cfe6cf5867071da8dbf48532c69c1b8e427ef3cab3723e593cb6dcb3",
+    "Runtime/LorStoryLanguageComparison.dll": "e94982047c1211a548b4ee132845e72a00c4eb272361dcdd804fe65e655a54fc",
+    "Runtime/LorTextOverrideTest.dll": "3a3856df3c160f8614f2697bf54e1bfdfcb7e0c9b09d958fbb1ebb34978cae55"
+  },
+  "verification": "Runtime source snapshot for review. Source matches build inputs where available; not a standalone reproducible build. Stock game assemblies and binary font assets omitted."
+}

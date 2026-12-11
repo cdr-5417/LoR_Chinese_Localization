@@ -1,0 +1,1092 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScenarioRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Chapter ID="1000">
+    <Title>特殊剧情</Title>
+  </Chapter>
+  <Group>
+    <GroupName>菲利普E.G.O</GroupName>
+    <Episode>
+      <EpisodeName>剧情1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip1</VoiceFile>
+          <Content>……哈啊……哈……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip2</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip3</VoiceFile>
+          <Content>又一次……变成这样……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip4</VoiceFile>
+          <Content>我还以为……这次能和他们一起战斗到最后……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip5-01</VoiceFile>
+          <Content>我到底要在别人背后躲到什么时候……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip6</VoiceFile>
+          <Content>……如果我当初和他们一起战斗到了最后，会不会有所改变呢。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip7</VoiceFile>
+          <Content>如果我也有……挺身面对的勇气。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip8-03</VoiceFile>
+          <Content>哪怕能有那么一点勇气，我也……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip9</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip10-01</VoiceFile>
+          <Content>听到那句“快逃”时……我犹豫了。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip11-01</VoiceFile>
+          <Content>抛下前辈和师父自己逃跑，会不会看着像个胆小鬼？他们难道不希望我留下来，和他们并肩作战吗？</Content>
+        </Dialog>
+        <Dialog ID="11" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip12</VoiceFile>
+          <Content>可我最终做出的决断却是……</Content>
+        </Dialog>
+        <Dialog ID="12" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip13-01</VoiceFile>
+          <Content>借着“为了他们”的名义，听从了他们的话。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip14-01</VoiceFile>
+          <Content>“我留在这里只会碍手碍脚。在这也帮不上什么忙，不如去外面搬救兵。”</Content>
+        </Dialog>
+        <Dialog ID="14" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip15-01</VoiceFile>
+          <Content>“这一切都是为了前辈和师父……”</Content>
+        </Dialog>
+        <Dialog ID="15" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip16</VoiceFile>
+          <Content>“我这么做是为了他人……我……已经做好了为他人献出生命的准备……”</Content>
+        </Dialog>
+        <Dialog ID="16" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip17-01</VoiceFile>
+          <Content>“只是现在还不是时候……反正以后我也会一直为了他人，所以没关系……”</Content>
+        </Dialog>
+        <Dialog ID="17" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip18</VoiceFile>
+          <Content>肮脏、丑陋的，自私的人……</Content>
+        </Dialog>
+        <Dialog ID="18" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip19</VoiceFile>
+          <Content>为了前辈和师父，把楔子事务所的各位也卷了进来……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip20</VoiceFile>
+          <Content>还把他们的牺牲当作是理所当然，自己又一次逃跑了。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip21</VoiceFile>
+          <Content>“不是为了我自己……”</Content>
+        </Dialog>
+        <Dialog ID="21" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip22</VoiceFile>
+          <Content>为了给自己要做的事冠上一个正当的理由……</Content>
+        </Dialog>
+        <Dialog ID="22" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip23</VoiceFile>
+          <Content>我一遍遍地重复着，“为了他们”……“为了他人”……“为了某人”……“为了”……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip24</VoiceFile>
+          <Content>这些话，全都是包装、粉饰出来的。为了掩盖那份“只为我自己”的私心。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip25</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="25" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip26</VoiceFile>
+          <Content>说的没错。最自私、最危险的人，就是我。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip27</VoiceFile>
+          <Content>……我不想再用“为了他人”粉饰这一切了。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip28</VoiceFile>
+          <Content>一切的一切，都是为了我自己。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip29</VoiceFile>
+          <Content>为了我自己，胜过一切。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip30</VoiceFile>
+          <Content>为了比谁都悲伤的我……</Content>
+        </Dialog>
+        <Dialog ID="30" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip31</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>剧情2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip32</VoiceFile>
+          <Content>……没有人会替悲伤的我哭泣。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip33</VoiceFile>
+          <Content>这份痛苦，终究只能由我背负着走下去吧。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip34-01</VoiceFile>
+          <Content>若是这份情感无法抹去……只能一直背负下去……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip35-01</VoiceFile>
+          <Content>若是沉入那片泥沼，在挫败中一再陷入那般自欺自利的思绪。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip36-01</VoiceFile>
+          <Content>我宁愿选择一条带着这份悲伤重新站起来的路。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip37-01</VoiceFile>
+          <Content>因为我相信自己能做到……因为这是必须要做的事。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="菲利普">
+          <Teller>菲利普</Teller>
+          <Title>黎明事务所</Title>
+          <VoiceFile>ch5_EgoPhi_ep1_Philip38</VoiceFile>
+          <Content>无论如何，我都要向前迈进……这份力量，一定是赐予我的机会。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>六协会1科战后</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="0" Model="邵">
+          <Teller>邵</Teller>
+          <Title>六协南部1科部长</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Xiao_80-01</VoiceFile>
+          <Content>放开我！还没结束……还没……！</Content>
+        </Dialog>
+        <Dialog ID="1" Model="米里斯">
+          <Teller>米里斯</Teller>
+          <Title>六协南部1科</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Miris_25-01</VoiceFile>
+          <Content>求您冷静下来，部长！</Content>
+        </Dialog>
+        <Dialog ID="2" Model="邵">
+          <Teller>邵</Teller>
+          <Title>六协南部1科部长</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Xiao_81-01</VoiceFile>
+          <Content>害怕的话自己逃走便是……为什么把我也拖出来！</Content>
+        </Dialog>
+        <Dialog ID="3" Model="米里斯">
+          <Teller>米里斯</Teller>
+          <Title>六协南部1科</Title>
+          <VoiceFile>ch6_Liu_Sec1_ep1_Miris_26-01</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>六协会1科2</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="0" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_53</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_54</VoiceFile>
+          <Content>全都死了啊。一个都没剩下。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_55</VoiceFile>
+          <Content>于此地，你们随我奋战至最后一刻……而后消逝。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_56</VoiceFile>
+          <Content>这幅孑然独存的模样，实在称得上亢龙有悔。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_57</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_58-01</VoiceFile>
+          <Content>唯有黑暗。不见前路。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_59</VoiceFile>
+          <Content>该去往何方。迈步的勇气，又该从何处寻得。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_60</VoiceFile>
+          <Content>你们坚信到最后的，究竟是什么。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_61</VoiceFile>
+          <Content>是必胜的希望……是坚强的领袖……抑或是取得那本书的目的……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_62</VoiceFile>
+          <Content>遗憾的是，如今已无法听到回答了。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_63-01</VoiceFile>
+          <Content>然而，正如气息为生命暂留，又为回归而散落一般……终有一日，我会再度与你们相逢，向你们询问。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_64</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="12" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_65</VoiceFile>
+          <Content>又是你吗。还真是执拗地向我搭话。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_66</VoiceFile>
+          <Content>……我绝不会因自己招致的绝望而倒下，亦无所畏惧。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_67</VoiceFile>
+          <Content>人类……以及我自身，没有什么克服不了。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_68</VoiceFile>
+          <Content>我始终相信，只要忍耐着、坚定地前行，终会抵达最好的结局……我纯粹地相信着。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_69</VoiceFile>
+          <Content>……不。没有为此倒下的必要。若无绝望，希望亦不再必需。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_70</VoiceFile>
+          <Content>因怀有希望而滋生恐惧，又因心存恐惧，方得以萌生勇气……</Content>
+        </Dialog>
+        <Dialog ID="18" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_71-01</VoiceFile>
+          <Content>若无这一切，生命亦将不复存在。与“没有活下去的理由”并无二致……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_72</VoiceFile>
+          <Content>我又怎能不去感受这生命的跃动。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_73</VoiceFile>
+          <Content>这之后，我仍将为自己而战。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_74-01</VoiceFile>
+          <Content>这并非是轻视那些为我献出生命的同伴。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_75</VoiceFile>
+          <Content>……不。或许恰恰相反——我若因你们在此倒下，才是真正的轻慢。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_76-01</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="24" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_77</VoiceFile>
+          <Content>你的话，到最后都不合我意。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_78-01</VoiceFile>
+          <Content>独木不成林吗……倒是个有意思的说法。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="0" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_79-03</VoiceFile>
+          <Content>纵使孤身一人，黑夜亦终将降临。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_80-01</VoiceFile>
+          <Content>而这世上，不存在永不破晓的长夜……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_81-01</VoiceFile>
+          <Content>终将消逝的区区星辰，岂能与初升旭日争辉。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="邵">
+          <Teller>邵</Teller>
+          <Title/>
+          <VoiceFile>ch6_Liu_Sec1_ep2_Xiao_82-03</VoiceFile>
+          <Content>觉悟吧。今日，都市的一星必将陨落。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>阿尔加利亚</GroupName>
+    <Episode>
+      <EpisodeName>1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_1</VoiceFile>
+          <Content>……为什么？不……不能这样……我不能留下……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_9</VoiceFile>
+          <Content>安吉拉！好久不见，能再看到你这张脸可真叫人高兴。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_10</VoiceFile>
+          <Content>就是脸色太苍白了……看来是变回机器身体了啊。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_2</VoiceFile>
+          <Content>……你干了什么。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_11</VoiceFile>
+          <Content>最后这天，你差点就消失了。所以我把你从光柱里拽了出来。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_12</VoiceFile>
+          <Content>而且事情还没结束……稍等一下。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_3</VoiceFile>
+          <Content>……你不该这么做。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch7_Blue_ep3_Angela_4</VoiceFile>
+          <Content>这样一来，就没法让一切完全恢复原状了……</Content>
+        </Dialog>
+        <Dialog ID="7" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_10</VoiceFile>
+          <Content>全都白费了……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_11</VoiceFile>
+          <Content>这明明是最后的机会……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>3</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_12</VoiceFile>
+          <Content>罗兰……安吉拉！！！</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>4</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_13</VoiceFile>
+          <Content>……到最后，你也得保持你那副德行才行啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_14</VoiceFile>
+          <Content>怎么能不像你风格地吱儿哇乱叫呢，这不就露出破绽来了嘛。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_13</VoiceFile>
+          <Content>……真难看啊。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_14</VoiceFile>
+          <Content>我本来想着，至少在最后一刻，能走得美丽一点。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="阿尔加利亚">
+          <Teller>阿尔加利亚</Teller>
+          <Title>残响乐团</Title>
+          <VoiceFile>ch7_Blue_ep3_Argalia_15</VoiceFile>
+          <Content>……我会替你向安吉丽卡问好的，妹夫。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Blue_ep3_Roland_15</VoiceFile>
+          <Content>……去你妈的。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>首脑 眼线 爪牙</GroupName>
+    <Episode>
+      <EpisodeName>Gebura乱入</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_1</VoiceFile>
+          <Content>这就累了吗？明明都还没正式开始呢。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_1</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_2</VoiceFile>
+          <Content>处刑者。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="巴拉尔">
+          <Teller>巴拉尔</Teller>
+          <Title>爪牙-处刑者</Title>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_3</VoiceFile>
+          <Content>……不。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_4</VoiceFile>
+          <Content>终于肯露面了啊。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_1</VoiceFile>
+          <Content>……我们在哪见过吗？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_2</VoiceFile>
+          <Content>安吉拉让我再稍微撑会儿……原来是为了唤醒你啊……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_2</VoiceFile>
+          <Content>我特意赶来帮忙，看样子你不太乐意。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_3</VoiceFile>
+          <Content>……我哪敢有什么不满啊。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_3</VoiceFile>
+          <Content>行了。赶快打起精神站起来。这就已经瘫坐在地上了是吧……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_4</VoiceFile>
+          <Content>不管怎么说……谢谢你来帮忙。光靠我一个人根本撑不下去。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_5</VoiceFile>
+          <Content>现在有你在，我总算能松口气了。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Gebura_4</VoiceFile>
+          <Content>我也没法保证能撑到最后。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_6</VoiceFile>
+          <Content>嘛……也只能尽力去挡，能挡多久是多久了吧……</Content>
+        </Dialog>
+        <Dialog ID="15" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_5</VoiceFile>
+          <Content>就算你们联手，结果也不会有什么改变。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_6</VoiceFile>
+          <Content>只是，看着你们这副模样，我都不禁想笑了呢。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_7</VoiceFile>
+          <Content>是啊……虽然在一旁观赏也不错……</Content>
+        </Dialog>
+        <Dialog ID="18" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep1_Zena_8</VoiceFile>
+          <Content>但这里的处理必须万无一失，我还是亲自参与比较好呢。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep1_Roland_7</VoiceFile>
+          <Content>……这下变得更麻烦了。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Binah乱入-1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_1</VoiceFile>
+          <Content>孤立无援，又无处求救……真是副可怜的模样啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="巴拉尔">
+          <Teller>巴拉尔</Teller>
+          <Title>爪牙-处刑者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Bharal_1_1</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_2</VoiceFile>
+          <Content>即便如此，你们也坚持得比我想象中要久呢。虽说，终究还是落得了这般下场……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_3</VoiceFile>
+          <Content>现在……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>Binah乱入-2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="巴拉尔">
+          <Teller>巴拉尔</Teller>
+          <Title>爪牙-处刑者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Bharal_1</VoiceFile>
+          <Content>……！</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Binah_1</VoiceFile>
+          <Content>……确实，话一长，便会显露破绽啊。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_5</VoiceFile>
+          <Content>加里翁……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Binah_2</VoiceFile>
+          <Content>真是久违的称谓……虽然那已不再是我的名字。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_6</VoiceFile>
+          <Content>我早接到报告说你在此处……只是没想到，你会这么晚才出来迎接。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Gebura_1</VoiceFile>
+          <Content>……你搞什么，现在才来？</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Binah_3</VoiceFile>
+          <Content>不过是注视着你们的表现。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Roland_1</VoiceFile>
+          <Content>哪怕我们都被打成这样了？</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Binah_4</VoiceFile>
+          <Content>责备我之前，先管好自己吧。马上，便要重新开始了。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_7</VoiceFile>
+          <Content>未能尽责还不够……竟还沉睡于此协助他们。愚蠢……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_8</VoiceFile>
+          <Content>不过，追究责任的事可以稍后再处理。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_9</VoiceFile>
+          <Content>我马上就会砸碎你的坟墓，把你揪出来。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep2_Binah_5</VoiceFile>
+          <Content>见你如此执着于寻觅一具空壳，我亦只觉遗憾。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_10</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="15" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep2_Zena_11</VoiceFile>
+          <Content>处刑者。准备。时间快到了。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>执行驱逐</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep3_Roland_1</VoiceFile>
+          <Content>……什么情况。这震动是？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep3_Gebura_1</VoiceFile>
+          <Content>……看来他们还是要照计划办了。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_2</VoiceFile>
+          <Content>加里翁……虽然到最后都没能回收你那破碎的身体，着实令人遗憾……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_3</VoiceFile>
+          <Content>但时间到了。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep3_Binah_1</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="6" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_4</VoiceFile>
+          <Content>驱逐将会按计划执行。请做好准备，去往远离都市的郊区某处吧。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_5</VoiceFile>
+          <Content>只是让你们回到原本该待的地方而已……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_6</VoiceFile>
+          <Content>还有，别再回来了。都市无法给你们腾出位置。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_7</VoiceFile>
+          <Content>虽然这次是我们亲自送你们到郊区，但要是敢再返回都市，我们会将之视为对这份诚意的践踏。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="珍娜">
+          <Teller>珍娜</Teller>
+          <Title>首脑-调律者</Title>
+          <VoiceFile>ch7_Endbattle_ep3_Zena_8</VoiceFile>
+          <Content>请务必，老老实实地待在你们该待的地方。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title/>
+          <VoiceFile>ch7_Endbattle_ep3_Roland_2</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>总类层解放战</GroupName>
+    <Episode>
+      <EpisodeName>血浴缸</EpisodeName>
+      <Place>
+        <PlaceName>地点：？？？</PlaceName>
+        <Dialog ID="0" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Voice_1</VoiceFile>
+          <Content>就在这道光中，将你至今所感受到的委屈、愤怒……与悲伤……一同淬炼成你最真实的心意吧。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Angela_1</VoiceFile>
+          <Content>你是想让计划再次落空吗？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Angela_2</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Angela_3</VoiceFile>
+          <Content>不会了……同样的错误，绝不能再犯第二次。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Angela_4</VoiceFile>
+          <Content>我会遵照原计划，用在这里学到的一切去播撒光芒……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Voice_2</VoiceFile>
+          <Content>真是可怜……你压抑着情感，沉入这般深渊……</Content>
+        </Dialog>
+        <Dialog ID="6" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Voice_3</VoiceFile>
+          <Content>就由我来为你展现过去，让你再度回想起来如何。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Voice_4</VoiceFile>
+          <Content>你现在只是难以直面……很快，你就能察觉并接纳那份心意了。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Voice_5</VoiceFile>
+          <Content>就用你最熟悉的方式……展现给你吧。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_blood_Angela_5</VoiceFile>
+          <Content>……我的想法不会改变。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title/>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>渴望之心</EpisodeName>
+      <Place>
+        <PlaceName>地点：？？？</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_1</VoiceFile>
+          <Content>我想活下去。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_2</VoiceFile>
+          <Content>我比任何人都想活下去……直到那时，我才后悔得浑身发抖。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>匹诺曹</EpisodeName>
+      <Place>
+        <PlaceName>地点：？？？</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_3</VoiceFile>
+          <Content>安吉拉。我也终究只是个人类。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_4</VoiceFile>
+          <Content>我曾以为，为所有人牺牲就是最好的结局……但我错了。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>冰雪女皇</EpisodeName>
+      <Place>
+        <PlaceName>地点：？？？</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_5</VoiceFile>
+          <Content>恐怕，根本不存在能真心为他人牺牲自己的人吧。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_6</VoiceFile>
+          <Content>毕竟，人只能爱自己。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>噤默处子</EpisodeName>
+      <Place>
+        <PlaceName>地点：？？？</PlaceName>
+        <Dialog ID="0" Model="???">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_7</VoiceFile>
+          <Content>轻声低语着生命，愿他们仅珍视自己的感情。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="">
+          <Teller/>
+          <Title/>
+          <VoiceFile>ch8_keter_ep4_solo_Voice_8</VoiceFile>
+          <Content>愿那悸动之心的形态，显现于世。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

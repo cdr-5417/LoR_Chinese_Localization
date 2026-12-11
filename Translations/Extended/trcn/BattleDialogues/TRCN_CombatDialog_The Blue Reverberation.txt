@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>BlueReverberation1</GroupName>
+  <Character ID="Argalia_nomal">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">距離華麗的帷幕升起……還有些早嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">舞臺在呼喚我們呢，自當欣然赴約。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">就別互相勉強了吧。你們也好，我也好，現在都還無法企及……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">下次再會吧。很快我們就會再見的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">似乎是找到了正確答案……可果實還不夠甘甜。</BattleDialog>
+      <BattleDialog ID="DEATH_1">……等它再成熟些，我會再來的。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不過是回到了該去的地方。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你能幫上忙，艾琳肯定也會很高興吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">是啊……正因你尚不完整，才會如此輕易地破碎吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">既然無可奈何，也就沒必要放在心上了吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">果然……還不夠完整啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還是太脆弱了啊。真可憐……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">你們當真以為，自己已經做好邀請我的準備了嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">真遺憾，我本來還挺期待的呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">那微弱的喘息究竟能維繫到幾時……我還真有些好奇呢。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Argalia_MeetGebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">什麼……？哈哈……我還在想那位殷紅迷霧到底跑去哪兒了呢……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">要是讓外頭的人知道你在這種地方當侍從，怕是會笑掉大牙吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">一場空餘遺憾的戰鬥啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">還是挺有意思的……但離我所期望的還差得遠呢。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不過是回到了該去的地方。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你能幫上忙，艾琳肯定也會很高興吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">是啊……正因你尚不完整，才會如此輕易地破碎吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">既然無可奈何，也就沒必要放在心上了吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">果然……還不夠完整啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還是太脆弱了啊。真可憐……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">你們當真以為，自己已經做好邀請我的準備了嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">真遺憾，我本來還挺期待的呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">那微弱的喘息究竟能維繫到幾時……我還真有些好奇呢。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">我期待的可不是這樣的殷紅迷霧。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Argalia_MeetRoland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我還在想你發瘋之後跑去哪了……原來躲在這兒啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">來聊聊我們那時候沒說完的話吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這些書，我就收下了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">等你們做好萬全的準備……我們再會吧。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不過是回到了該去的地方。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你能幫上忙，艾琳肯定也會很高興吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">是啊……正因你尚不完整，才會如此輕易地破碎吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">既然無可奈何，也就沒必要放在心上了吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">果然……還不夠完整啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還是太脆弱了啊。真可憐……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">你們當真以為，自己已經做好邀請我的準備了嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">真遺憾，我本來還挺期待的呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">那微弱的喘息究竟能維繫到幾時……我還真有些好奇呢。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">哈哈……還是那麼可悲啊。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura_MeetArgalia">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……戰鬥之中，無須閒談。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">閉嘴。你我都該先達成目的。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……一場不夠盡興的戰鬥啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不甘心……但也只能認了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">就算有人不幸犧牲，我們也不能停下腳步。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你們也不想讓那傢伙的犧牲白費吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">別害怕，要相信我們能贏。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">我們沒有理由會輸。都給我沉住氣。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">哈……膽小鬼。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Roland_MeetArgalia">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">那可不嘛，藍色瘋子先生。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我跟你應該沒什麼好聊的吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">總有種活兒幹了一半沒收尾的感覺……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">該死……不能就這麼結束……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……先冷靜下來吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">大家別慌。</BattleDialog> 
+      <BattleDialog ID="COLLEAGUE_DEATH_2">連他們的份也一起幹完就行了吧……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">什麼？……這就溜了？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gears">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">遵從齒輪的……指引……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">如何行動……還請指示……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">請指引我該走的路……！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">踏上既定的前路……定能迎來勝利……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">敞開頭顱，傾聽那聲音吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">已做好出戰準備……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">因您總是指引我走向正途……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">戰鬥結束……即刻返回……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">果然……您是我們不可或缺的存在……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">為何……要將我指引至此……</BattleDialog>
+      <BattleDialog ID="DEATH_1">接下來該如何是好……請照亮前路吧……</BattleDialog>
+      <BattleDialog ID="DEATH_2">為什麼……聽不見聲音……眼前一片昏暗……</BattleDialog>
+      <BattleDialog ID="DEATH_3">……難道齒輪的判斷……也會……出錯嗎……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">齒輪會……安穩地指引我們……有什麼好擔心的呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這也是那位大人的……意志……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">那位的齒輪，是生鏽了嗎……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">明智的……選擇……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">請看……選擇……絕不會……出錯……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">唯有這轉動……守護著我……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">至少……它為我指引前路期間……我能保住性命……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

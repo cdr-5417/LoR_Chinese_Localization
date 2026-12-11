@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Bayyard</GroupName>
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這裡應該就是圖書館了……大家小心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">迅速出擊！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">野性之息，誰能阻擋！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">除非對手強過我，否則我絕不低頭！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">哈哈哈！還不賴嘛。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">往後……還有誰能帶領他們……</BattleDialog>
+      <BattleDialog ID="DEATH_1">何時該向強者低頭，總得心裡有數……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">別被敵人的氣勢壓倒！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">最要緊的，是絕不退縮。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">信念堅定，一往無前。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哈哈！虧那傢伙說得那麼嚇人……結果也不過如此嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">不到最後一刻絕不能掉以輕心，聽明白了嗎！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">還是沒能擋下我啊！</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="Bayyard">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">敵人數量不多！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我打頭陣，收拾掉他們！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">圖書館……果然名不虛傳，不是個好對付的地方。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">不過，類似的麻煩我也處理過不少了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">應該沒問題。做好準備！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">好，我們回去吧！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這種程度可壓不垮我！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">回去路上喝一杯怎麼樣？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">話說回來，這次拿到的是什麼書？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">記載著情報的書啊……希望能派上用場。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……承認自己的弱小，也同樣重要。</BattleDialog>
+      <BattleDialog ID="DEATH_1">該死……是我實力不足……</BattleDialog>
+      <BattleDialog ID="DEATH_2">請不用管我……</BattleDialog>
+      <BattleDialog ID="DEATH_3">沒想到會是這樣的結局……</BattleDialog>
+      <BattleDialog ID="DEATH_4">我已經盡力了……沒什麼可後悔的。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">絕不後退！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">怎麼會落到這般田地。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">情況不妙啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">……可即便如此，也不能在這裡放棄。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">還沒結束呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哈哈！感覺不錯！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">看來，這次的委託也沒想象中那麼難嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">乘勢進攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">結果還是倒下了啊！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">破綻一目瞭然！</BattleDialog>
+    </Type>
+  </Character>
+  
+</BattleDialogRoot>

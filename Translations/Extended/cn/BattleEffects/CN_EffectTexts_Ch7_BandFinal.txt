@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+        
+    <!-- 엘레나 뒤틀림 -->
+    <BattleEffectText ID="ForbidRecovery">
+      <Name>无法恢复</Name>
+      <Desc>{0}幕期间，无法恢复体力和混乱抗性。</Desc>
+    </BattleEffectText>
+
+    <!-- 아르갈리아 뒤틀림 -->
+    <BattleEffectText ID="ArgaliaUpsurge">
+      <Name>高潮</Name>
+      <Desc>幕开始时获得“强壮”和“忍耐”各{0}层</Desc>
+    </BattleEffectText>
+
+    <!-- 플루토 뒤틀림 -->
+    <BattleEffectText ID="PlutoUnfairProtect">
+      <Name>不当的契约：守护</Name>
+      <Desc>持有“不当的契约：守护”</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairAtk">
+      <Name>不当的契约：攻击</Name>
+      <Desc>持有“不当的契约：攻击”</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairLight">
+      <Name>不当的契约：光</Name>
+      <Desc>持有“不当的契约：光”</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_eileen_Keyword">
+      <Name>艾琳专用战斗书页</Name>
+      <Desc>仅可装备在艾琳之页上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_oswald_Keyword">
+      <Name>奥斯瓦尔德专用战斗书页</Name>
+      <Desc>仅可装备在奥斯瓦尔德之页上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_greta_Keyword">
+      <Name>格蕾塔专用战斗书页</Name>
+      <Desc>仅可装备在格蕾塔之页上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_bremen_Keyword">
+      <Name>不来梅专用战斗书页</Name>
+      <Desc>仅可装备在不来梅之页上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_jaeheon_Keyword">
+      <Name>在宪专用战斗书页</Name>
+      <Desc>仅可装备在在宪之页上</Desc>
+    </BattleEffectText>
+    
+  </effectTextList>  
+</BattleEffectTextRoot>

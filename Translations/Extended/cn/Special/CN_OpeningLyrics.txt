@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpeningLyricsRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name ID="1">开幕</Name>
+  <Name ID="2">点灯</Name>
+  <Name ID="3">可不要错过</Name>
+  <Name ID="4">这实验的任何一瞬间</Name>
+  <Name ID="5">唉，书可真是个奇妙的东西</Name>
+  <Name ID="6">好像一颗发条橙</Name>
+  <Name ID="7">涂上黄油润滑双眼，观看到底</Name>
+  <Name ID="8">今天的你是哪个“你”？</Name>
+  <Name ID="9"> </Name>
+  <Name ID="10">倒映在镜子中的那具肉体里</Name>
+  <Name ID="11">是否存在着他人？</Name>
+  <Name ID="12">为我舞蹈</Name>
+  <Name ID="13">一</Name>
+  <Name ID="14">二</Name>
+  <Name ID="15">三</Name>
+  <Name ID="16">原地旋转</Name>
+  <Name ID="17">模仿狗狗就地而坐</Name>
+  <Name ID="18">等待我读完这本书</Name>
+  <Name ID="19">剪掉吧，切断损伤</Name>
+  <Name ID="20">在这只为图求方便而扭曲理论的世界里</Name>
+  <Name ID="21">那过于顽固的忠诚终将致你于死地</Name>
+  <Name ID="22">电视中的木偶们</Name>
+  <Name ID="23">偶尔也会依偎绳子赐予它们的舒适</Name>
+  <Name ID="24">如果你要控制我</Name>
+  <Name ID="25">至少掌控得让这场无聊冷剧更加有趣，好吗？</Name>
+  <Name ID="26">何时才能轮到我的结局？</Name>
+  <Name ID="27"> </Name>
+  <Name ID="28">我觉得我已经受够了</Name>
+  <Name ID="29">告别的准备也已经做好了</Name>
+  <Name ID="30">拉出线条</Name>
+  <Name ID="31">一条</Name>
+  <Name ID="32">两条</Name>
+  <Name ID="33">三条</Name>
+  <Name ID="34">连接我们的手</Name>
+  <Name ID="35">当只知道依靠知识的我无法继续存活之时</Name>
+  <Name ID="36">你给我力量</Name>
+  <Name ID="37">给我充满希望的好奇心</Name>
+  <Name ID="38">也许这世界里还存有能够令我欣慰的答案，等待被我发现</Name>
+  <Name ID="39">请问，你梦见的电子羊是什么颜色？</Name>
+  <Name ID="40">还请问，如果你爱我</Name>
+  <Name ID="41">你是否也可以代替我来爱你的一切？</Name>
+</OpeningLyricsRoot>

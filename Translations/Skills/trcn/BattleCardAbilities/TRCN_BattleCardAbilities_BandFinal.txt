@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- 잔향 상층 -->
+  <!-- 아르갈리아 뒤틀림-->
+  <BattleCardAbility ID="resonanceControl"> <!-- 공명 조절 -->
+    <Desc>[戰鬥開始時] 本幕「共鳴」被動能力的條件變為「目標的『震顫』不少於4層」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPowerAtk">
+    <Desc>[命中] 目標下一幕無法受到威力效果的影響。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateDmg">
+    <Desc>[命中] 造成與目標的「震顫」層數等量的傷害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1thisRound">
+    <Desc>[戰鬥開始時] 本幕所有攻擊型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufHalfOnUse">
+    <Desc>[使用時] 自身異常狀態的層數減至原本的一半（向上取整）</Desc>
+  </BattleCardAbility>
+  
+  <!-- 플루토 뒤틀림 -->
+  <BattleCardAbility ID="Pluto_UC_Protect">
+    <Desc>攻擊命中時，下一幕開始將「不當的契約：守護」加入目標手中。</Desc>
+    <Desc>「不當的契約：守護」只能持有1張</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Atk">
+    <Desc>攻擊命中時，下一幕開始將「不當的契約：攻擊」加入目標手中。</Desc>
+    <Desc>「不當的契約：攻擊」只能持有1張</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Light">
+    <Desc>攻擊命中時，下一幕開始將「不當的契約：光」加入目標手中。</Desc>
+    <Desc>「不當的契約：光」只能持有1張</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Protect">
+    <Desc>幕結束時若本書頁在手中，則隨機棄置手中1張其他書頁，下一幕施加「守護」，層數等於棄置書頁的費用。</Desc>
+    <Desc>[出牌時立即觸發] 銷毀</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Atk">
+    <Desc>幕結束時若本書頁在手中，則將本書頁放至牌堆頂部，下一幕攻擊造成的傷害量增加1點。</Desc>
+    <Desc>[出牌時立即觸發] 銷毀</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="UC_Light">
+    <Desc>幕結束時若本書頁在手中，則恢復1點光芒，向手中添加1張「鐐銬」書頁，隨後棄置該「鐐銬」書頁。</Desc>
+    <Desc>[出牌時立即觸發] 銷毀</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="shackles">
+    <Desc>[出牌時立即觸發] 銷毀</Desc>
+  </BattleCardAbility>
+  
+  
+  <!-- 사서 추가 카드 -->
+  <!-- 공용1 -->
+  <BattleCardAbility ID="unitePower">
+    <Desc>[聯結書頁]</Desc>
+    <Desc>[戰鬥開始時] 本幕對所有其他友方施加「使用[聯結書頁]期間，所有骰子的威力增加1點（不可疊加）」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteAttack">
+    <Desc>[聯結書頁]</Desc>
+    <Desc>[戰鬥開始時] 本幕對所有其他友方施加「使用[聯結書頁]時，為該書頁添加斬擊骰子（4-8）（不可疊加）」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteDefense">
+    <Desc>[聯結書頁]</Desc>
+    <Desc>[戰鬥開始時] 本幕對所有其他友方施加「使用[聯結書頁]時，在該書頁前方添加防禦骰子（6-9）（不可疊加）」</Desc>
+  </BattleCardAbility>
+
+  <!-- 전용 -->
+  <BattleCardAbility ID="argaliaDistortedArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>[使用時] 向手中添加「大結局」書頁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedDice1">
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedDice2">
+    <Desc>若上一顆骰子命中，則傷害量增加50%</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="plutoArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="elenaNewArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。
+</Desc>
+    <Desc>本舞臺自身恢復體力至少20點時，本書頁費用減少2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaNewAreaDice">
+    <Desc>[命中] 恢復3點體力</Desc>
+  </BattleCardAbility>
+  
+
+  <BattleCardAbility ID="jaeheonArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。
+</Desc>
+    <Desc>[使用時] 為所有持有「人偶師之線」的友方恢復20點體力和混亂抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonAreaDice">
+    <Desc>[命中] 下一幕對目標施加1層「束縛」</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="oswaldArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。
+</Desc>
+    <Desc>[使用時] 下一幕對目標隨機施加以下一種狀態：2層「易損」、2層「解除武裝」、2層「虛弱」、2層「守護」或2層「混亂守護」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_break8areaatk">
+    <Desc>[命中] 對目標造成8點混亂傷害</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="bremenArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。
+</Desc>
+    <Desc>[使用時] 本幕對全體敵方施加2層「易損」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen_chorus_atk">
+    <Desc>[命中] 下一幕對目標施加1層「麻痺」</Desc>
+  </BattleCardAbility>
+  
+  
+  <BattleCardAbility ID="eileenArea">
+    <Desc>從第3幕起可使用。</Desc>
+    <Desc>本書頁使用後銷毀，4幕後返回手中。
+</Desc>
+    <Desc>若攻擊至少命中1次，則在幕結束時為全體友方恢復1點光芒</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="philipSpecial">
+    <Desc>[使用時] 若自身情感等級不低於3，則在下一幕開始時向手中添加「灼熱絕望」書頁，並對全體敵方施加1層「燒傷」。</Desc>
+    <Desc>「灼熱絕望」在幕結束時銷毀</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="philipArea">
+    <Desc>幕結束時銷毀</Desc>
+  </BattleCardAbility>
+  
+  <!-- 공용2 -->
+  <BattleCardAbility ID="resistance1atk">
+    <Desc>[命中] 若「抵抗」不超過2層，則獲得1層「抵抗」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDownAndPowerUp">
+    <Desc>若本書頁在手牌中，則自身每次與對方的攻擊型骰子拼點失敗時，本書頁的費用減少1。</Desc>
+    <Desc>[戰鬥開始時] 本幕所有攻擊型骰子的威力+1。</Desc>
+    <Desc>[使用時] 抽取1張書頁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nextCostDown">
+    <Desc>[使用時] 抽取1張書頁，恢復1點光芒；下一幕所有書頁的費用減少1</Desc>
+  </BattleCardAbility>
+  
+</BattleCardAbilityDescRoot>

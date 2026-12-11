@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Stray Dogs</GroupName>
+  <Character ID="Gyeong-mi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">别磨磨蹭蹭一个个上来送死，都给我一起上！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">之前派来的那帮家伙，事情都没办妥就栽了？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">来吧，看老子怎么招呼你们！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这么轻松就搞到手了？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">沃尔特那混球也太没用了，连这种货色都搞不定。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">这他妈是在做梦吧……老子怎么可能会输！！！</BattleDialog>
+      <BattleDialog ID="DEATH_1">那帮狗杂种肯定耍了阴招……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">叫你在前头瞎显摆，这下被揍成这副熊样了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">居然栽在那帮软脚虾手里，有够惨的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">死个把人算什么，谁在乎。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">控制力道？老子可没怎么试过。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">去死！给你们全宰了，一个不留！！！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">把这家伙的脑袋砸个稀巴烂，兴许能让我痛快点。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Zulu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">先来的那帮家伙，被收拾得挺惨啊？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">对付你们这种杂碎，根本不费吹灰之力。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">要是现在就怂了，趁早滚到后面待着去。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">果然就是帮没用的废物。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">时间有点紧……但这些高级情报，那几位大人应该会满意的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我跑进这鬼地方来，可不是为了这么窝囊地死掉……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">必须把他们全废了……我可不想就这么完蛋！！！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">又死了一个……心里不太好受啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">虽说早就看惯这些杂碎被撕成碎片了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">要是只有这点半吊子的觉悟，当初就不该来。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">谁叫你挡了我的道呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好歹也让我尽点兴啊……一帮无聊的杂碎。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">有什么办法。我不想死，就只能送别人去死。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Dino">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">真要跟那帮杂碎打吗？有够累的……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哈啊……可怜啊。没能收拾掉对方，反倒全死绝了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">乱躲的话，骨头可是会错位的，给我老实待着。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">没想到这地方这么不堪一击……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">你是说……这本书里写着些什么，对吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">真不该小看了这帮杂碎……</BattleDialog>
+      <BattleDialog ID="DEATH_1">不甘心……我不甘心啊！！！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">是啊，该死的总会死，能活的总能活吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">有人死了？我本来不想闹到这一步的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">可怜的混蛋……就这么死在这种地方。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">飞得还挺远嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">知道自己弱，就该识相点往后缩啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">一群软脚虾。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

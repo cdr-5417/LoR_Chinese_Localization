@@ -1,0 +1,2937 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScenarioRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Chapter ID="1">
+    <Title>第1章节-传闻-“走在路上    两只手在口袋里摸索”</Title>
+  </Chapter>
+  <Group>
+    <GroupName>序章</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela1</VoiceFile>
+          <Content>现在还是没法离开这里……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela2</VoiceFile>
+          <Content>直到最后，我也没能获得自由啊……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela3</VoiceFile>
+          <Content>是在说，不该去奢望不合身份的梦吗……？</Content>
+        </Dialog>
+        <Dialog ID="3" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland1</VoiceFile>
+          <Content>该死……堇紫泪滴……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland2</VoiceFile>
+          <Content>居然是这么办事的……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland3</VoiceFile>
+          <Content>到底怎么回事？这些烟又是什么。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland4</VoiceFile>
+          <Content>哈啊……也只能信了……</Content>
+        </Dialog>
+        <Dialog ID="7" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela4</VoiceFile>
+          <Content>……我只说一次。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela5</VoiceFile>
+          <Content>我非常讨厌拐弯抹角的说话方式。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela6</VoiceFile>
+          <Content>所以别废话，只回答我的问题。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela7</VoiceFile>
+          <Content>当然，也不准提问。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela8</VoiceFile>
+          <Content>你从哪里来的，有什么目的，又是怎么进来的？</Content>
+        </Dialog>
+        <Dialog ID="12" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland5</VoiceFile>
+          <Content>搞什么，你谁啊……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland6</VoiceFile>
+          <Content>哎哟……恶心得想吐，胃里直翻腾。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland7</VoiceFile>
+          <Content>唔啊啊啊啊！！！我的腿！！！</Content>
+        </Dialog>
+        <Dialog ID="15" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela9</VoiceFile>
+          <Content>我警告过你，而你无视了。我再问一次。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela10</VoiceFile>
+          <Content>你从哪里来的，有什么目的……以及怎么进来的？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland8</VoiceFile>
+          <Content>……我就是走在大街上，回过神来就在这儿了。不知道怎么进来的。该死，右腿一直在冒血啊……我压根就没想要来这种莫名其妙的地方。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland9</VoiceFile>
+          <Content>我下午1点左右随便起了个床，在13区后巷那一带漫无目的地走着……想着出都出来了，能有个目的地也挺好，就打算顺便去趟那个叫“火腿嘭嘭”的店，听说他们这周在卖特制三明治。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland10</VoiceFile>
+          <Content>总之，手头开销很大……又接不到活儿……就算是一人事务所，我也总得想办法混口饭……</Content>
+        </Dialog>
+        <Dialog ID="20" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland11</VoiceFile>
+          <Content>呃啊啊啊啊啊！！！！！</Content>
+        </Dialog>
+        <Dialog ID="21" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela11</VoiceFile>
+          <Content>说太多了。下次就是剩下的左臂和左腿。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela12</VoiceFile>
+          <Content>既没有目的，也不知道是怎么进来的……你到底是谁？</Content>
+        </Dialog>
+        <Dialog ID="23" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland12</VoiceFile>
+          <Content>就是个普通的底层收尾人。这到底是什么地方？你又是谁。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland13</VoiceFile>
+          <Content>呃呃呃呃唔！！！本来一次切一条，突然切两条不耍赖吗……</Content>
+        </Dialog>
+        <Dialog ID="25" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela13</VoiceFile>
+          <Content>提问的是我。名字？</Content>
+        </Dialog>
+        <Dialog ID="26" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_roland14</VoiceFile>
+          <Content>罗兰……</Content>
+        </Dialog>
+        <Dialog ID="27" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela14</VoiceFile>
+          <Content>很好，这里是图书馆。而且还未开始接待来宾。但你却突然冒了出来。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela15</VoiceFile>
+          <Content>为了把这里设计成未经邀请的客人绝对无法进入，我可是费尽了心思。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol1_ep1_roland15</VoiceFile>
+          <Content>……该死，手脚可是我吃饭的本钱。我现在可没钱，也没东西能抵押了去换新的啊……</Content>
+        </Dialog>
+        <Dialog ID="30" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol1_ep1_angela16</VoiceFile>
+          <Content>昏过去了。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela1</VoiceFile>
+          <Content>起来。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland1</VoiceFile>
+          <Content>呃！……我的腿！我的胳膊！！</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland2</VoiceFile>
+          <Content>……啥呀，这不都好好长着吗？</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela2</VoiceFile>
+          <Content>这样你就能重新甩着手臂走路了。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela3</VoiceFile>
+          <Content>为了让它比原先的身体更好用，我进行了一些重构。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela4</VoiceFile>
+          <Content>虽说是你擅闯在先，但你的手脚是我单方面夺走的……这就算是我的赔礼。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela4_1</VoiceFile>
+          <Content>毕竟我富有耐心，也足够体贴。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland3</VoiceFile>
+          <Content>耐心个屁……我是不是还得说声谢谢啊？</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland4</VoiceFile>
+          <Content>还有那啥……刚才的警告，总该不作数了吧？</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela5</VoiceFile>
+          <Content>是的，在你昏迷期间，我也思考了几件事。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela6</VoiceFile>
+          <Content>结论就是，你需要在这里协助我。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland5</VoiceFile>
+          <Content>哈？现在的帮派都流行这么搞绑架了吗，还是说这儿是哪片翼？</Content>
+        </Dialog>
+        <Dialog ID="12" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland6</VoiceFile>
+          <Content>听说他们到处抓人去做奇点实验。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland7</VoiceFile>
+          <Content>我认识个人，就是被那种实验害了，变得能穿梭什么次元了……</Content>
+        </Dialog>
+        <Dialog ID="14" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland8</VoiceFile>
+          <Content>哈……这就是我的命啊。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela7</VoiceFile>
+          <Content>这里是图书馆。虽然不知道你说的帮派是什么……但至少这里不是翼。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>不速之客</Title>
+          <VoiceFile>ch1_prol2_ep1_roland9</VoiceFile>
+          <Content>无所谓了。反正不管是什么，我都得被关在这儿压榨对吧？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela8</VoiceFile>
+          <Content>没错，让你活下来的理由有两个。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela9</VoiceFile>
+          <Content>第一，需要分析你是如何在未受邀请的情况下进入此地的。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela9_1</VoiceFile>
+          <Content>连你是怎么进来的都不知道，就放你离开或留你性命，对图书馆而言是巨大的安全隐患。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela10</VoiceFile>
+          <Content>嘛，虽然你现在的身体，未经我的允许已经无法离开了。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela11</VoiceFile>
+          <Content>第二，这之后我会收集都市相关的书籍，寻找一本唯一的、绝对的书。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela12</VoiceFile>
+          <Content>你只需要在这件事上协助我。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela13</VoiceFile>
+          <Content>既然你是生活在都市里的人类……我很期待你能提供各类帮助。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland10</VoiceFile>
+          <Content>……我就知道迟早有天会这样。神不知鬼不觉地消失，等被发现的时候已经成了肉块之类的……</Content>
+        </Dialog>
+        <Dialog ID="25" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland11</VoiceFile>
+          <Content>我还笑话过那些家伙既不小心又没运气……轮到自己了才发现，这跟小不小心完全没关系啊。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela14</VoiceFile>
+          <Content>不必担心性命。未经我的允许，你在这里死不了。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland12</VoiceFile>
+          <Content>该死，原来是疯子研究所那一挂的啊。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland13</VoiceFile>
+          <Content>是不是要把玉米和发条塞进肚子里，活生生做成那种会从嘴里往外吐爆米花的爆米花机人啊？</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland14</VoiceFile>
+          <Content>真是倒霉里的倒血霉了……还不如干脆给我个痛快……</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela15</VoiceFile>
+          <Content>你再像这样乱吠，我就照你说的，把你做成那种爆米花机人。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch1_prol2_ep1_angela16</VoiceFile>
+          <Content>对毫无意义的废话逐一做出反应这种蠢事，我已经重复太久太久了。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland15</VoiceFile>
+          <Content>对不起……</Content>
+        </Dialog>
+        <Dialog ID="33" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol2_ep1_angela17</VoiceFile>
+          <Content>正式自我介绍一下。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol2_ep1_angela18</VoiceFile>
+          <Content>我叫安吉拉。是这座图书馆的馆长兼司书。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol2_ep1_roland16</VoiceFile>
+          <Content>安吉……拉……是个好名字呢。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节3</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland1</VoiceFile>
+          <Content>所以，我具体该干些啥呢？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela1</VoiceFile>
+          <Content>接待那些受邀前来图书馆的客人即可。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela2</VoiceFile>
+          <Content>我会发出精心撰写的邀请函，而你只需接待那些应邀前来的客人。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela3</VoiceFile>
+          <Content>你在都市生活过，还当过收尾人……应该能更熟练地应对那些形形色色的来宾吧。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland2</VoiceFile>
+          <Content>嘛，只是个过气9阶收尾人就是了……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland3</VoiceFile>
+          <Content>“接待”具体是指什么？是要我当个捧场的，或者当服务员之类的吗？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela4</VoiceFile>
+          <Content>就是字面意思，应对那些到访的来宾。当然，是物理层面的应对。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela5</VoiceFile>
+          <Content>图书馆会给予来宾试炼，而书籍会在此过程中展开。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela6</VoiceFile>
+          <Content>通过试炼的宾客，便有资格获得书。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela7</VoiceFile>
+          <Content>就算你在接待过程中死去，那也只是暂时的……图书馆闭馆后你自会复活，不用担心。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela8</VoiceFile>
+          <Content>在这里，未经我的允许，你无法长眠。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland4</VoiceFile>
+          <Content>你是不是对收尾人抱有什么幻想啊？而且还是9阶的？我可不是那种多才多艺的收尾人啊。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela9</VoiceFile>
+          <Content>那与我无关。手册已经准备好了，你自己想办法。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland5</VoiceFile>
+          <Content>……读了一下大概懂了。所以这邀请函要怎么送出去？</Content>
+        </Dialog>
+        <Dialog ID="14" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela10</VoiceFile>
+          <Content>展开邀请函，登记你打算用来款待来宾的书籍即可。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland6</VoiceFile>
+          <Content>然后呢？</Content>
+        </Dialog>
+        <Dialog ID="16" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela11</VoiceFile>
+          <Content>邀请函就会以最自然的方式，送至需要那些书籍的客人手中。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland7</VoiceFile>
+          <Content>就这么稀里糊涂地送出去了？</Content>
+        </Dialog>
+        <Dialog ID="18" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela12</VoiceFile>
+          <Content>邀请函和这座图书馆一样，是我倾注了大量心血的作品。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela13</VoiceFile>
+          <Content>是了，把它想成罗盘就能更好地理解了。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland8</VoiceFile>
+          <Content>指方向的那个罗盘？</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela14</VoiceFile>
+          <Content>没错。邀请函会指引我，找到那本我唯一想要的书。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela15</VoiceFile>
+          <Content>此外，根据书籍的不同，邀请函有时会变为红色。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela16</VoiceFile>
+          <Content>红色的邀请函，会昭示那些能让故事继续推进的客人。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela17</VoiceFile>
+          <Content>若是背离了红色邀请函的意图，此处的一切便会停滞。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland9</VoiceFile>
+          <Content>就算收到了邀请函，也不能保证对方一定会来吧？</Content>
+        </Dialog>
+        <Dialog ID="26" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela18</VoiceFile>
+          <Content>一定会来。它就是这么设计的。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela19</VoiceFile>
+          <Content>而且来宾们会凭自己的意志接收邀请函，踏入图书馆。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland10</VoiceFile>
+          <Content>以都市的标准来说，这方式还挺体面、挺公平的。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland11</VoiceFile>
+          <Content>大多数人都是受别人左右，连同不同意都没人问，就丢了性命。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland12</VoiceFile>
+          <Content>总之……拿到书之后又会怎么样？</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela20</VoiceFile>
+          <Content>图书馆是蕴藏着宏大可能性的空间。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela21</VoiceFile>
+          <Content>即便是我，也无法估量图书馆无限的空间与力量。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela22</VoiceFile>
+          <Content>所以我会通过搜集书，来填充并完善这座图书馆。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_prol3_ep1_angela23</VoiceFile>
+          <Content>直至获得那本书。那本能让我与这座图书馆得以圆满的……唯一完美的书。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_prol3_ep1_roland13</VoiceFile>
+          <Content>完美的书啊……肯定和我所知道的书不是同一个概念吧。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节4</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Prol_ep4_roland1</VoiceFile>
+          <Content>这里的书，和我认知里的概念不太一样啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Prol_ep4_angela1</VoiceFile>
+          <Content>图书馆的书很特别，因为它们是由人化成的。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Prol_ep4_angela2</VoiceFile>
+          <Content>这些书会呈现出你想看到的事物。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Prol_ep4_angela3</VoiceFile>
+          <Content>虽然仅限于作为其原型的人类所知的情报……正因如此，即便是同一本书，其价值也会千差万别。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Prol_ep4_roland2</VoiceFile>
+          <Content>这浓浓的钱味儿，难怪会招来各式各样的虫子啊。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>耗子</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：后巷某处</PlaceName>
+        <Dialog ID="0" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit1</VoiceFile>
+          <Content>喂！别磨叽了赶紧割！谁知道Zwei那帮家伙什么时候会来！</Content>
+        </Dialog>
+        <Dialog ID="1" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny1</VoiceFile>
+          <Content>我已经在拼命割了啊！</Content>
+        </Dialog>
+        <Dialog ID="2" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny2</VoiceFile>
+          <Content>这小子身体里的东西莫名其妙地粘在一块儿，压根没法完整扯下来啊。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny3</VoiceFile>
+          <Content>这种身体改造手术，我听都没听过……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi1</VoiceFile>
+          <Content>内脏的状态怎么看都不对劲，说真的……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit2</VoiceFile>
+          <Content>……妈的！脚步声越来越近了。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit3</VoiceFile>
+          <Content>别想着要切完整了，直接硬扯下来装进去！！</Content>
+        </Dialog>
+        <Dialog ID="7" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit4</VoiceFile>
+          <Content>再拖下去我们就该脑袋搬家了。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny4</VoiceFile>
+          <Content>身体里怎么会有这种东西……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit5</VoiceFile>
+          <Content>管它是什么先装进去再说！来不及了！</Content>
+        </Dialog>
+        <Dialog ID="10" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi2</VoiceFile>
+          <Content>差不多了！</Content>
+        </Dialog>
+        <Dialog ID="11" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit6</VoiceFile>
+          <Content>撤！</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：后巷据点</PlaceName>
+        <Dialog ID="12" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny5</VoiceFile>
+          <Content>呼……好险啊。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi3</VoiceFile>
+          <Content>胆子挺肥啊，皮特。居然敢在Zwei的地盘上干这种事……</Content>
+        </Dialog>
+        <Dialog ID="14" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit7</VoiceFile>
+          <Content>我们能干的也只剩这种活儿了。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit8</VoiceFile>
+          <Content>说什么都得往上爬，无论如何……</Content>
+        </Dialog>
+        <Dialog ID="16" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit9</VoiceFile>
+          <Content>你知道的吧？我的梦想。总有一天，我要成为后巷“手指”的一员。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi4</VoiceFile>
+          <Content>现在这年头，像你这样有梦想的家伙可不多了。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi5</VoiceFile>
+          <Content>先把咱们刚扫来的内脏出手吧。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi6</VoiceFile>
+          <Content>得先把上贡给“弃犬”的钱凑齐才行。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit10</VoiceFile>
+          <Content>是啊……这钱能给我们争取到加入这个帮派的机会……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit11</VoiceFile>
+          <Content>来吧，看看这趟的收获。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit12</VoiceFile>
+          <Content>……喂！他妈玩我呢？你们真好好割了吗？！</Content>
+        </Dialog>
+        <Dialog ID="23" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny6</VoiceFile>
+          <Content>我刚才不就说了嘛，里头根本就没有正常的内脏。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit13</VoiceFile>
+          <Content>我还以为是被脑啡肽之类的药泡过的内脏……</Content>
+        </Dialog>
+        <Dialog ID="25" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit14</VoiceFile>
+          <Content>这简直像是早就被谁从里头炸开了啊。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi7</VoiceFile>
+          <Content>我们明明只用了麻醉剂，没动别的手脚。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit15</VoiceFile>
+          <Content>说不通啊……那他岂不是内脏都爆开了还在大街上乱晃……</Content>
+        </Dialog>
+        <Dialog ID="28" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi8</VoiceFile>
+          <Content>……会不会是那个？听说最近有个家伙会把人活生生缝起来做成人偶……</Content>
+        </Dialog>
+        <Dialog ID="29" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit16</VoiceFile>
+          <Content>那事儿我也听到点风声，但你看这内脏，完全不一样啊！</Content>
+        </Dialog>
+        <Dialog ID="30" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit17</VoiceFile>
+          <Content>我听说那种人偶是用血肉和骨头缝出来的。可……这小子身上完整得连个伤口都没有！</Content>
+        </Dialog>
+        <Dialog ID="31" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi9</VoiceFile>
+          <Content>……说起来，他脖子后面有个圆形的橘色花纹。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi10</VoiceFile>
+          <Content>我还以为是纹身呢……但他看着也不像是会弄那种东西的人，就是个在普通公司上班的书呆子。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit18</VoiceFile>
+          <Content>花纹？纹身……？妈的，咱们该不会是捅了什么奇怪的马蜂窝吧……</Content>
+        </Dialog>
+        <Dialog ID="34" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny7</VoiceFile>
+          <Content>除了这个之外……</Content>
+        </Dialog>
+        <Dialog ID="35" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny8</VoiceFile>
+          <Content>从他身体里还掏出了这么个信封。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit19</VoiceFile>
+          <Content>信封怎么会在身体里？！真是越来越离谱了……拿来！</Content>
+        </Dialog>
+        <Dialog ID="37" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit20</VoiceFile>
+          <Content>图书馆的邀请函……？这什么鬼……</Content>
+        </Dialog>
+        <Dialog ID="38" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi11</VoiceFile>
+          <Content>书？能在图书馆得到书？说的什么鬼话。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny9</VoiceFile>
+          <Content>反正就是咱们扑空了咯……明天就得上贡了。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny10</VoiceFile>
+          <Content>准确地说，只剩7个小时左右了。没时间再去重新搞一批内脏……</Content>
+        </Dialog>
+        <Dialog ID="41" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit21</VoiceFile>
+          <Content>……我们去这张邀请函上写的这个图书馆。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit22</VoiceFile>
+          <Content>虽然不知道书是什么玩意儿，但没得选了。哪怕是根稻草也得死死抓住了。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi12</VoiceFile>
+          <Content>这不纯自杀行为吗？你连那是个什么地方都不知道就要去？</Content>
+        </Dialog>
+        <Dialog ID="44" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit23</VoiceFile>
+          <Content>要么交不上钱被弃犬弄死，要么被Zwei那帮人抓走……横竖都是死！想活命就给我闭嘴跟上。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="45" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland1</VoiceFile>
+          <Content>刚才看到的是……？</Content>
+        </Dialog>
+        <Dialog ID="46" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela1</VoiceFile>
+          <Content>是邀请函展现出的过程碎片。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela2</VoiceFile>
+          <Content>能借此窥探到将要来访的客人们的故事。</Content>
+        </Dialog>
+        <Dialog ID="48" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland2</VoiceFile>
+          <Content>居然还搞偷窥，这爱好可够恶劣的。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela3</VoiceFile>
+          <Content>提前了解会有什么样的客人来访，各方面都会更方便不是么？</Content>
+        </Dialog>
+        <Dialog ID="50" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela4</VoiceFile>
+          <Content>况且这也不是我的想法，是邀请函的意志。</Content>
+        </Dialog>
+        <Dialog ID="51" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland3</VoiceFile>
+          <Content>这邀请函的功能还挺厉害啊。又能偷窥又能强行绑人……根本就是个犯罪专用工具。</Content>
+        </Dialog>
+        <Dialog ID="52" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland4</VoiceFile>
+          <Content>有这种功能的话，就也没必要大费周折地接待来宾了吧？</Content>
+        </Dialog>
+        <Dialog ID="53" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland5</VoiceFile>
+          <Content>干脆直接在偷窥的时候……把他们强制传送到全是陷阱的房间里弄死不就好了？</Content>
+        </Dialog>
+        <Dialog ID="54" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela5</VoiceFile>
+          <Content>不行。只有当“客人凭自身意志亲自来到这里”这一事实已经注定时，我才能进行窥探。</Content>
+        </Dialog>
+        <Dialog ID="55" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela6</VoiceFile>
+          <Content>况且邀请函也不完全是我的力量，我只是在借用。</Content>
+        </Dialog>
+        <Dialog ID="56" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland6</VoiceFile>
+          <Content>是是，都市里哪会有这么顺的事呢。</Content>
+        </Dialog>
+        <Dialog ID="57" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela7</VoiceFile>
+          <Content>话说回来，还真是群走投无路的来宾呢。</Content>
+        </Dialog>
+        <Dialog ID="58" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland7</VoiceFile>
+          <Content>难道说那个花纹和爆开的内脏也是邀请函的效果之一？</Content>
+        </Dialog>
+        <Dialog ID="59" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela8</VoiceFile>
+          <Content>怎么可能。和邀请函毫无关联。</Content>
+        </Dialog>
+        <Dialog ID="60" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela9</VoiceFile>
+          <Content>邀请函只是会送到理应受邀的客人手中去。</Content>
+        </Dialog>
+        <Dialog ID="61" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland8</VoiceFile>
+          <Content>这么说，那件怪事是别人干的咯……</Content>
+        </Dialog>
+        <Dialog ID="62" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland9</VoiceFile>
+          <Content>虽说我也干过一阵子收尾人，但这种现象还真是头一回见。简直像是遗迹的……</Content>
+        </Dialog>
+        <Dialog ID="63" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela10</VoiceFile>
+          <Content>遗迹？</Content>
+        </Dialog>
+        <Dialog ID="64" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland10</VoiceFile>
+          <Content>……我也不太清楚，也只是听说过。该说是……魔法吗。</Content>
+        </Dialog>
+        <Dialog ID="65" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland11</VoiceFile>
+          <Content>反正就是听说遗迹里有那种东西。</Content>
+        </Dialog>
+        <Dialog ID="66" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela11</VoiceFile>
+          <Content>无论如何……我们只管接待来宾便是。虽说这几位看上去有些寒碜，但也没办法了。</Content>
+        </Dialog>
+        <Dialog ID="67" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland12</VoiceFile>
+          <Content>这帮家伙八成是后巷的小混混或者流浪汉，也就是所谓的“耗子”。</Content>
+        </Dialog>
+        <Dialog ID="68" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland13</VoiceFile>
+          <Content>这些乌合之众连帮派都算不上，既没钱，也没势。</Content>
+        </Dialog>
+        <Dialog ID="69" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland14</VoiceFile>
+          <Content>不过是群靠着当天那点收入苟活的失败者。</Content>
+        </Dialog>
+        <Dialog ID="70" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland15</VoiceFile>
+          <Content>呃……这话好像说得有点打我自己的脸。</Content>
+        </Dialog>
+        <Dialog ID="71" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela12</VoiceFile>
+          <Content>后巷……我知道那里。</Content>
+        </Dialog>
+        <Dialog ID="72" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland16</VoiceFile>
+          <Content>哦？</Content>
+        </Dialog>
+        <Dialog ID="73" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela13</VoiceFile>
+          <Content>我认识的人里有后巷出身的。</Content>
+        </Dialog>
+        <Dialog ID="74" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland17</VoiceFile>
+          <Content>后巷出身也没什么特别的，毕竟后巷就跟都市的血管一样。</Content>
+        </Dialog>
+        <Dialog ID="75" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland18</VoiceFile>
+          <Content>倒不如说，想找个不是后巷出身的人还挺难的。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="76" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit24</VoiceFile>
+          <Content>这儿就是图书馆吗……比想象中的还要更像样啊。</Content>
+        </Dialog>
+        <Dialog ID="77" Model="莱尼">
+          <Teller>莱尼</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_lenny11</VoiceFile>
+          <Content>说不定会有不少值钱的玩意儿呢。</Content>
+        </Dialog>
+        <Dialog ID="78" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela14</VoiceFile>
+          <Content>各位来宾，欢迎你们的到来。这里是图书馆。</Content>
+        </Dialog>
+        <Dialog ID="79" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela15</VoiceFile>
+          <Content>我是图书馆的馆长兼司书，安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="80" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela16</VoiceFile>
+          <Content>各位能够在这里找到自己想要的事物，但同时，也可能会需要各位付出珍视之物。</Content>
+        </Dialog>
+        <Dialog ID="81" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit25</VoiceFile>
+          <Content>你就是这儿的主人？意思是在这里想要什么都可以拿走是吧？</Content>
+        </Dialog>
+        <Dialog ID="82" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela17</VoiceFile>
+          <Content>准确地说，是可以获得书。</Content>
+        </Dialog>
+        <Dialog ID="83" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela18</VoiceFile>
+          <Content>当然，前提是各位有那个本事。</Content>
+        </Dialog>
+        <Dialog ID="84" Model="锤哥">
+          <Teller>锤哥</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_mangchi13</VoiceFile>
+          <Content>书这种东西真的能换钱吗……</Content>
+        </Dialog>
+        <Dialog ID="85" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela19</VoiceFile>
+          <Content>只要情报的价值够高……当然能换到钱，不是么？</Content>
+        </Dialog>
+        <Dialog ID="86" Model="皮特">
+          <Teller>皮特</Teller>
+          <Title>耗子</Title>
+          <VoiceFile>ch1_rat_ep1_pit26</VoiceFile>
+          <Content>锤哥！都现在了还他妈挑三拣四？咱们得抓住一切能抓的稻草了！</Content>
+        </Dialog>
+        <Dialog ID="87" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela20</VoiceFile>
+          <Content>那么，愿您找到属于自己的书。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节1 尾声</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_rat_ep1_angela21</VoiceFile>
+          <Content>加入某个帮派真的有那么重要吗？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_rat_ep1_roland19</VoiceFile>
+          <Content>想在都市里活下去就只能这样，没办法。在这座都市里，要是不找到个帮派或者其他什么能归属的组织，就很难生存下去。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>钢铁兄弟</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：后巷某处</PlaceName>
+        <Dialog ID="0" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo1</VoiceFile>
+          <Content>你、你们几个，记得定期往脑子里灌点脑髓液啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo2</VoiceFile>
+          <Content>脑、脑子要是干了，思考也会变得干巴巴的。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold1</VoiceFile>
+          <Content>怪、怪不得最近脑子总转不过来。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta1</VoiceFile>
+          <Content>咱、咱们这回抢哪儿？</Content>
+        </Dialog>
+        <Dialog ID="4" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold2</VoiceFile>
+          <Content>我、我觉得工坊挺好。工、工坊有钱，而且咱们还能顺便弄点儿像样的零件。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta2</VoiceFile>
+          <Content>那、那事务所呢？咱、咱们总得狠狠干翻几家事务所，才能稍微挺直腰杆，活得有点底气吧。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold3</VoiceFile>
+          <Content>咱、咱们这个实力能抢的事务所，估计也就只有些破烂吧？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta3</VoiceFile>
+          <Content>那、那就去抢饭馆吧，饭馆！好吃的，我喜欢。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo3</VoiceFile>
+          <Content>你、你个铁脑壳！是、是不是已经忘记咱们为什么要换这副铁身子了！</Content>
+        </Dialog>
+        <Dialog ID="9" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold4</VoiceFile>
+          <Content>为、为了不用操心吃饭和疼痛，一心搞钱呗。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo4</VoiceFile>
+          <Content>没错。就、就是为了往死里熬。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo5</VoiceFile>
+          <Content>这、这副身体只要灌点脑髓液，加点燃料，再定期维修一下。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo6</VoiceFile>
+          <Content>咱、咱们不就能尽量不饿不渴，专心搞钱了吗。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta4</VoiceFile>
+          <Content>对、对哦。花、花了一大笔钱才弄了这副全身义体。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta5</VoiceFile>
+          <Content>可、可还是很难受啊。明、明明都不需要吃东西了，还是老想起以前吃过的那些好吃的，还想再尝尝那个味道啊。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo7</VoiceFile>
+          <Content>因、因为现在的义体是从一家廉价工坊淘来的。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo8</VoiceFile>
+          <Content>再、再攒点钱就好。到、到时候就能扔掉这种破烂身子，换个更好的了。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold5</VoiceFile>
+          <Content>听、听说那些死贵的义体，能调节感情、屏蔽欲望，性能也特别好……</Content>
+        </Dialog>
+        <Dialog ID="18" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold6</VoiceFile>
+          <Content>可、可那价格，都够在巢里买套房了吧。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo9</VoiceFile>
+          <Content>那、那些都以后再说。现、现在先琢磨怎么搞钱！</Content>
+        </Dialog>
+        <Dialog ID="20" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo10</VoiceFile>
+          <Content>说、说到底还是钱。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo11</VoiceFile>
+          <Content>所、所以别再提饭馆这种废话了！……搞、搞得我都想吃了。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta6</VoiceFile>
+          <Content>莫、莫……！你、你身上好像卡了张什么纸。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo12</VoiceFile>
+          <Content>这、这身子没知觉是挺好……但、但这种该感觉到的东西也感觉不到，实在窝火啊。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold7</VoiceFile>
+          <Content>先、先看看是什么纸吧。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold8</VoiceFile>
+          <Content>就、就刚刚，你身上还没有这玩意儿的。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta7</VoiceFile>
+          <Content>该、该不会是咱们名气太大了，有谁给咱们寄暗杀预告之类的吧？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta8</VoiceFile>
+          <Content>或、或者是新菜品试吃券之类的……</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="28" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela1</VoiceFile>
+          <Content>所谓的帮派，就是由这种呆头呆脑的家伙组成的吗？我还以为会更像样一点呢。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland1</VoiceFile>
+          <Content>也分帮派的嘛。你想想这都市里得有多少帮派啊，简直跟收尾人一样多了。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland2</VoiceFile>
+          <Content>后巷的小混混随便凑一块，喊点口号挂个名字，就算是个帮派了。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland3</VoiceFile>
+          <Content>干的活计也是五花八门，根本没法一概而论。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela2</VoiceFile>
+          <Content>一群半吊子。那些家伙是机器吗？</Content>
+        </Dialog>
+        <Dialog ID="33" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland4</VoiceFile>
+          <Content>虽然看着挺像机器的，但他们可不是机器或者人工智能。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland5</VoiceFile>
+          <Content>拥有情感和欲望的纯粹机器，早就从都市里绝迹了。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland6</VoiceFile>
+          <Content>那帮家伙是用了全身义体。看着是非常劣质的工坊货啊……</Content>
+        </Dialog>
+        <Dialog ID="36" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela3</VoiceFile>
+          <Content>……这样啊。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland7</VoiceFile>
+          <Content>好嘞！那咱们就准备接待来宾吧？</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="38" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta9</VoiceFile>
+          <Content>这、这地方真有能换钱的玩意儿吗？</Content>
+        </Dialog>
+        <Dialog ID="39" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo13</VoiceFile>
+          <Content>只、只要把那些怪物切碎，把书带出来就行了。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo14</VoiceFile>
+          <Content>反、反正现在这副身子最擅长的就是使力气了。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold9</VoiceFile>
+          <Content>虽、虽说是一时动了心才过来的，但纸上写的说不定全是骗人的啊。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold10</VoiceFile>
+          <Content>我、我有点担心，咱们是不是信得太草率了。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela4</VoiceFile>
+          <Content>绝不会发生那种事，各位来宾。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela5</VoiceFile>
+          <Content>在这里，邀请函上写明的规则一定会被严格遵守。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta10</VoiceFile>
+          <Content>吓、吓我一跳。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela6</VoiceFile>
+          <Content>各位来宾，欢迎你们的到来。这里是图书馆。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela7</VoiceFile>
+          <Content>我是图书馆的馆长兼司书，安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="48" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela8</VoiceFile>
+          <Content>在图书馆中，各位可以获得邀请函上记载的书。当然，前提是各位能通过试炼。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="阿诺德">
+          <Teller>阿诺德</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_arnold11</VoiceFile>
+          <Content>是、是有钱人的恶作剧吧。拿、拿咱们当消遣了吧。</Content>
+        </Dialog>
+        <Dialog ID="50" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta11</VoiceFile>
+          <Content>我、我听说过。把、把后巷的家伙绑架过来，扔进一个谁也活不下来的迷宫里，让他们在里头一辈子徘徊、厮杀……</Content>
+        </Dialog>
+        <Dialog ID="51" Model="康斯塔">
+          <Teller>康斯塔</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_consta12</VoiceFile>
+          <Content>绝、绝对不可能活着走出去……</Content>
+        </Dialog>
+        <Dialog ID="52" Model="莫">
+          <Teller>莫</Teller>
+          <Title>钢铁兄弟</Title>
+          <VoiceFile>ch1_Iron_ep1_mo15</VoiceFile>
+          <Content>来、来都来了，只能硬着头皮上了。别、别说那种丧气话！</Content>
+        </Dialog>
+        <Dialog ID="53" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela9</VoiceFile>
+          <Content>那么……愿您找到属于自己的书。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节1 尾声</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland8</VoiceFile>
+          <Content>把大脑塞进一堆废铁里，果然不是个什么好主意啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela10</VoiceFile>
+          <Content>比起脆弱的人类躯体，这种不是更好吗？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland9</VoiceFile>
+          <Content>其实不用换掉原本的身子，也有不少办法能变强。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland10</VoiceFile>
+          <Content>不如说，这类选项还更多。纹身手术、义体安装、药物强化之类的……只要有钱，什么都能办到。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland11</VoiceFile>
+          <Content>但把身体完全替换成机器却是条单行道，一旦做了就没法回头了。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland12</VoiceFile>
+          <Content>因为就算是义体，也不能做得太像真人。真换成那样，这辈子基本也就完了。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela11</VoiceFile>
+          <Content>既然如此，那人们会在什么情况下把大脑塞进机器里呢？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland13</VoiceFile>
+          <Content>一种是急需一大笔钱的时候。可以字面意思地把自己的身体和器官卖掉，筹到一笔巨款。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland14</VoiceFile>
+          <Content>二呢，是需要进行长时间的重复性劳作的时候，听说那种身体用来不眠不休地干机械性的活儿还挺不错的。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland15</VoiceFile>
+          <Content>大概是因为坏了也能快速更换，还能直接调节欲望吧。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela12</VoiceFile>
+          <Content>长时间的重复性劳作……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Iron_ep1_roland16</VoiceFile>
+          <Content>怎么，想给自己弄副新身子了？</Content>
+        </Dialog>
+        <Dialog ID="12" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Iron_ep1_angela13</VoiceFile>
+          <Content>只是想起些往事。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>润事务所</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：后巷某处</PlaceName>
+        <Dialog ID="0" Model="收尾人1">
+          <Teller>收尾人1</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_1</VoiceFile>
+          <Content>今天又白干了。我可不是为了接这些鸡毛蒜皮的活儿才拼死拼活跑来当收尾人的。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_1</VoiceFile>
+          <Content>这行不都这样嘛，真正能爬上去的也就那么几个人。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_finn1</VoiceFile>
+          <Content>可是，只要从小事做起，踏踏实实努力，总有一天能看到希望吧？</Content>
+        </Dialog>
+        <Dialog ID="3" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_2</VoiceFile>
+          <Content>你这乐观的性格我是真羡慕啊，芬恩。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_3</VoiceFile>
+          <Content>但说是这么说……“请在天黑前帮我把走丢的猫找回来”算哪门子的活儿啊。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_4</VoiceFile>
+          <Content>这破烂事务所，接的全是这种破烂委托。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="收尾人1">
+          <Teller>收尾人1</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_2</VoiceFile>
+          <Content>就是啊，芬恩。你当初想成为收尾人，也不是为了干这种活儿的吧。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="收尾人1">
+          <Teller>收尾人1</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_3</VoiceFile>
+          <Content>要干就得去大地方干啊。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_finn2</VoiceFile>          <Content>努力干下去，总有一天能跳槽到好一点的事务所，或者是成为协会的直属收尾人吧。到那时候就也算是稍微熬出头了……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_finn3</VoiceFile>
+          <Content>……口袋里怎么有个信封。上面写着“邀请函”？</Content>
+        </Dialog>
+        <Dialog ID="10" Model="收尾人1">
+          <Teller>收尾人1</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_4</VoiceFile>
+          <Content>有猫腻啊。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_5</VoiceFile>
+          <Content>这种事可不能就这么算了。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="收尾人2">
+          <Teller>收尾人2</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer2_6</VoiceFile>          <Content>而且照上面写的来看……某些协会说不定会对这所谓的“书”相当感兴趣。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_finn4</VoiceFile>
+          <Content>确实挺好奇的……但谁知道那个叫图书馆的地方会有些什么呢？</Content>
+        </Dialog>
+        <Dialog ID="14" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_finn5</VoiceFile>
+          <Content>还是先向事务所报告，按照正规流程来处理吧。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="收尾人1">
+          <Teller>收尾人1</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep1_fixer1_5</VoiceFile>
+          <Content>凭什么便宜那个垃圾事务所啊，你不去的话我们自己去。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="16" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep1_angela1</VoiceFile>
+          <Content>他们自称是收尾人，你认识他们吗？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep1_roland1</VoiceFile>
+          <Content>啊？你以为收尾人全都互相认识吗……</Content>
+        </Dialog>
+        <Dialog ID="18" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep1_roland2</VoiceFile>
+          <Content>简直跟大街上随便拽几个人，问他们互相认不认识一样。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep1_roland3</VoiceFile>
+          <Content>“你们都是人类，所以应该互相认识吧？”……跟这种问法也没差了。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep1_angela2</VoiceFile>
+          <Content>哈啊……看来收尾人的种类和数量真的很多。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep1_roland4</VoiceFile>
+          <Content>就是这么回事。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节2</EpisodeName>
+      <Place>
+        <PlaceName>地点：润事务所</PlaceName>
+        <Dialog ID="0" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn1</VoiceFile>
+          <Content>代表先生，已经过去很久了，还是没有消息……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn2</VoiceFile>
+          <Content>他们肯定在那个叫图书馆的地方出了什么事。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun1</VoiceFile>
+          <Content>神不知鬼不觉消失的收尾人可多了去了。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun2</VoiceFile>
+          <Content>管他们是死了还是跑路了，只要断联就是违约，直接从事务所除名。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun3</VoiceFile>
+          <Content>还有，你说的那什么“邀请函”，证据不足。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun4</VoiceFile>          <Content>什么在纸上签了名之后就凭空出现了一扇门，然后他们就进去了……搞不好只是哪个有钱人的恶作剧，或者是哪个翼的奇点实验吧。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun5</VoiceFile>
+          <Content>我们润事务所可不会在这种事情上浪费时间。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn3</VoiceFile>
+          <Content>虽然我只是个9阶收尾人……但我能感觉到，这件事绝对不简单。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun6</VoiceFile>          <Content>是嘛。直觉这么敏锐的9阶收尾人，屈尊来我们这种破事务所还真是委屈你了。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn4</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="10" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun7</VoiceFile>          <Content>给我听好了，井底之蛙。在这座都市里，你不知道的疯事儿就跟呼吸一样寻常。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun8</VoiceFile>
+          <Content>不管发生什么事都没什么好奇怪的，知道吗。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun9</VoiceFile>
+          <Content>连个摆在眼前的证据都拿不出来的破事，根本不值得浪费时间。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn5</VoiceFile>
+          <Content>那么，代表先生您面前的那个信封是什么？</Content>
+        </Dialog>
+        <Dialog ID="14" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun10</VoiceFile>
+          <Content>……什么？</Content>
+        </Dialog>
+        <Dialog ID="15" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun11</VoiceFile>
+          <Content>你这小兔崽子……耍的什么把戏？</Content>
+        </Dialog>
+        <Dialog ID="16" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn6</VoiceFile>
+          <Content>……我真的什么都没做。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun12</VoiceFile>
+          <Content>你先出去一下。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun13</VoiceFile>
+          <Content>……喂，这里是润事务所。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun14</VoiceFile>
+          <Content>这回我是真有预感了。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun15</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun16</VoiceFile>
+          <Content>给我弄点钱，我好安排人手。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun17</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun18</VoiceFile>
+          <Content>不是，这次是真感觉有戏啊？</Content>
+        </Dialog>
+        <Dialog ID="24" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun19</VoiceFile>
+          <Content>……你说得对，确实也可能白费功夫。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun20</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="26" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun21</VoiceFile>
+          <Content>……我这边可以再确认一下。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun22</VoiceFile>
+          <Content>虽然不是很乐意……</Content>
+        </Dialog>
+        <Dialog ID="28" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep2_yun23</VoiceFile>
+          <Content>没错，还真有个合适的小子。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="29" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela1</VoiceFile>
+          <Content>看来收尾人不通过事务所，连工作都接不了呢。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep2_roland1</VoiceFile>
+          <Content>嘛，形式上确实是这样。不过像我这种的，干脆就是家一人事务所。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep2_roland2</VoiceFile>          <Content>不管是帮派还是收尾人，遇上能赚钱的事儿就会一窝蜂地扑上去，都一个样。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep2_roland3</VoiceFile>
+          <Content>看来他是打算连那个不谙世事的小子都利用上了。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="33" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn7</VoiceFile>
+          <Content>这里就是图书馆……</Content>
+        </Dialog>
+        <Dialog ID="34" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn8</VoiceFile>          <Content>是啊，按照代表先生的说法，办好这件事说不定就能拉到协会的赞助。好好大干一场吧！</Content>
+        </Dialog>
+        <Dialog ID="35" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela2</VoiceFile>
+          <Content>这位收尾人来宾，欢迎您的到来。我是图书馆的馆长兼司书，安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn9</VoiceFile>
+          <Content>您好，我是润事务所的收尾人芬恩。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="芬恩">
+          <Teller>芬恩</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep2_finn10</VoiceFile>
+          <Content>……在这里真的能找到包含大量情报的书吗？</Content>
+        </Dialog>
+        <Dialog ID="38" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela3</VoiceFile>
+          <Content>是的，当然可以。既然您收到了邀请函并来到此处，就意味着可以。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela4</VoiceFile>
+          <Content>愿您找到属于自己的书。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节2 尾声</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep2_roland4</VoiceFile>
+          <Content>哎呀……说是这么说，但看着这么个毛头小子被打得稀碎，还是不太好受啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela5</VoiceFile>          <Content>不是你自己亲口说的吗。说在这座都市里，这已经算是相当公平、相当体面的方式了。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela6</VoiceFile>
+          <Content>说在都市里，几乎所有事都是被他人的意志强加着发生的。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela7</VoiceFile>
+          <Content>可图书馆不一样。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela8</VoiceFile>          <Content>踏入此地的来宾，都是为了获取他们想要的东西，签字同意后才进入图书馆的。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep2_angela9</VoiceFile>
+          <Content>这个过程中没有任何强迫。一切都是他们自己的选择和代价。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep2_roland5</VoiceFile>
+          <Content>嘛，话是这么说，但总感觉还是……有点儿不厚道啊。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节3</EpisodeName>
+      <Place>
+        <PlaceName>地点：润事务所</PlaceName>
+        <Dialog ID="0" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun1</VoiceFile>
+          <Content>芬恩果然失败了吗。他本来也不是块能混得长久的料。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun2</VoiceFile>          <Content>哪怕是欠债也该去做个像样点的改造，要不就得有点出众的才能。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun3</VoiceFile>
+          <Content>但到头来，他什么都没有，就只是个不自量力的家伙。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri1</VoiceFile>
+          <Content>他还挺讨喜挺可爱的，我还蛮中意他的……可惜啊。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri2</VoiceFile>
+          <Content>不过嘛，我也觉得那小子迟早会死。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun4</VoiceFile>
+          <Content>话说回来，恭喜你啊。当上8阶收尾人，选择的余地也变多了吧。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_eri3</VoiceFile>          <Content>是呀！所以你可得小心了。要是报酬不够丰厚，我可是会跳槽到更好的事务所去的哦。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri4</VoiceFile>
+          <Content>听说最近事务所不光是房租交不起了，连交税都够呛？</Content>
+        </Dialog>
+        <Dialog ID="8" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun5</VoiceFile>
+          <Content>……出路应该就在交给芬恩去办的那件事里头。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri5</VoiceFile>
+          <Content>就是你刚才说的图书馆和邀请函的事吧。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri6</VoiceFile>
+          <Content>不过，听说那玩意都不知道是怎么拿到手的，完全是凭空冒出来的？</Content>
+        </Dialog>
+        <Dialog ID="11" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun6</VoiceFile>
+          <Content>要是不确定，我也不会叫你来了……这里又来了一封新的邀请函。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri7</VoiceFile>
+          <Content>哼……原来是这么回事？</Content>
+        </Dialog>
+        <Dialog ID="13" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun7</VoiceFile>
+          <Content>这次的事关乎我们事务所的生死存亡。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun8</VoiceFile>
+          <Content>图书馆绝对能赚大钱……这次我是真有预感。所以要把能动用的资源全押上去。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri8</VoiceFile>          <Content>好啊，那就拼它一把，争取彻底翻身！正好，我刚花了一大笔钱从工坊淘了件好东西呢。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="16" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela1</VoiceFile>
+          <Content>来宾们看来是下定了决心呢，我们也得做好不亚于此的准备才行。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland1</VoiceFile>
+          <Content>居然整个事务所都跑来了啊。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland2</VoiceFile>          <Content>虽然是个不入流的破事务所，但以图书馆现在的水平，确实得做好准备。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland3</VoiceFile>
+          <Content>那帮家伙万一杀到你这儿来了怎么办？</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela2</VoiceFile>
+          <Content>来宾是无法去到准备好的房间之外的，图书馆就是这样的地方。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela3</VoiceFile>
+          <Content>这里毕竟是由相当宏大的力量孕育而出的空间。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela4</VoiceFile>
+          <Content>可奇怪的是，你却进到了我所在的房间。明明都没收到邀请……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela5</VoiceFile>
+          <Content>而且，我也是有自保能力的。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela6</VoiceFile>
+          <Content>各位来宾，欢迎你们的到来。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun9</VoiceFile>
+          <Content>看来你就是这里的主人了。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri9</VoiceFile>
+          <Content>看着也不怎么厉害嘛？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun10</VoiceFile>
+          <Content>芬恩那小子来过这里吧，他后来怎么样了？</Content>
+        </Dialog>
+        <Dialog ID="28" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela7</VoiceFile>
+          <Content>啊，那位来宾已经变成书了。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="艾莉">
+          <Teller>艾莉</Teller>
+          <Title>润事务所</Title>
+          <VoiceFile>ch1_Yun_ep3_eri10</VoiceFile>
+          <Content>也就是死了就会变成书吗～</Content>
+        </Dialog>
+        <Dialog ID="30" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun11</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela8</VoiceFile>
+          <Content>您明知他会失败，却还是把他送来这里……事到如今才开始感伤吗？</Content>
+        </Dialog>
+        <Dialog ID="32" Model="润">
+          <Teller>润</Teller>
+          <Title>润事务所代表</Title>
+          <VoiceFile>ch1_Yun_ep3_yun12</VoiceFile>
+          <Content>闭嘴……反正就算知道也还是会被利用被抛弃，这就是我们的命。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela9</VoiceFile>
+          <Content>……愿您找到属于自己的书。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节3 尾声</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela10</VoiceFile>
+          <Content>非常好。尤其是那位名叫润的来宾，应该能产出一本很有意义的书。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland4</VoiceFile>
+          <Content>都是些扑火的飞蛾啊。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland5</VoiceFile>          <Content>那个叫润的家伙看着也是动了不少脑筋……结果为了得到想要的东西，还是不顾一切地扑进了火里。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela11</VoiceFile>
+          <Content>欲望一旦觉醒，便会如潮水般汹涌而至。这是我很久以前听过的一句话。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela12</VoiceFile>
+          <Content>但这种所谓的欲望，究竟是否真实……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland6</VoiceFile>
+          <Content>你还真有意思啊？叫我说话别拐弯抹角，自己却在这说得云里雾里。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Yun_ep3_roland7</VoiceFile>
+          <Content>这话绕得可真有深意啊，要是让某位司书大人听见了，怕不是得卸掉一条胳膊一条腿。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Yun_ep3_angela13</VoiceFile>
+          <Content>哈啊……去给书籍分类吧。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>吊钩事务所</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：后巷某处</PlaceName>
+        <Dialog ID="0" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin1</VoiceFile>
+          <Content>上次那趟活儿，害得我到现在都浑身酸痛。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein1</VoiceFile>
+          <Content>这肌肉酸痛比想象中的还难消啊。不过昨天那场面是真够夸张的吧？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin2</VoiceFile>
+          <Content>是啊，你新弄来的那把工坊武器，性能还真是绝了。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki1</VoiceFile>
+          <Content>别提了。杀得太起劲把事情闹大了，结果比预想的多撕碎了20几个人。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki2</VoiceFile>
+          <Content>因为是咱们这边的失误，连额外报酬都没法拿了啊。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein2</VoiceFile>
+          <Content>唉，又在这扫兴。明明最后是你杀得最起劲，在那上蹿下跳的。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein3</VoiceFile>
+          <Content>麦奎林不也是为了拦着你，才搞得肌肉这么酸痛吗。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki3</VoiceFile>
+          <Content>啧……这事儿我也挺抱歉的啊……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin3</VoiceFile>
+          <Content>没必要那么在意，我也欠你们好几回人情了。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki4</VoiceFile>
+          <Content>虽然不太想承认，但这次泰仁说得对。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki5</VoiceFile>
+          <Content>咱们都得多少收敛下脾气。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki6</VoiceFile>
+          <Content>只要还干着收尾人，就不该把事情闹得太过火。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein4</VoiceFile>
+          <Content>咱几个杀手帮派出身的，居然能进事务所，干起收尾人的活儿……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein5</VoiceFile>
+          <Content>世事还真是难料啊，是吧？</Content>
+        </Dialog>
+        <Dialog ID="14" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki7</VoiceFile>
+          <Content>这家事务所也是够奇葩的，居然收留我们这种人。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin4</VoiceFile>
+          <Content>代表不是说过吗。就跟帮派泛滥成灾一样，事务所和收尾人现在也遍地都是，所以得更有个性才活得下去。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin5</VoiceFile>
+          <Content>跟其他事务所比起来，这儿连着装要求都相当大胆啊。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein6</VoiceFile>
+          <Content>所以这里头才全是我们这种爱发疯的家伙嘛。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin6</VoiceFile>
+          <Content>只要尽可能把目标残忍地撕碎，再挂去显眼的地方就行了……大伙儿当然兴奋。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein7</VoiceFile>
+          <Content>这就是咱们平时干的老本行嘛。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki8</VoiceFile>
+          <Content>一开始我还纳闷，这种活儿怎么会是家事务所在干啊……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki9</VoiceFile>
+          <Content>说是要起到威慑和警告对手的作用……这么说倒也能理解了。实际上好像确实挺管用的。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein8</VoiceFile>
+          <Content>不过现在跑来委托的还全是些不入流的帮派和没钱的家伙。这家事务所……还有很长的路要走啊。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki10</VoiceFile>
+          <Content>也是，与其说是事务所……这副德行倒更像是一窝耗子凑在一块儿。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin7</VoiceFile>
+          <Content>……代表叫咱们过去。说是来新活儿了，赶紧回。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="25" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland1</VoiceFile>
+          <Content>现在的事务所，连这种不入流的小混混都往里收啊。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland2</VoiceFile>
+          <Content>简直都泛滥成灾了。真是什么阿猫阿狗都跑来干收尾人。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela1</VoiceFile>
+          <Content>你这话，不是在打自己的脸吗？</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland3</VoiceFile>
+          <Content>……别看我这样，以前也是风光过的好吧？</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland4</VoiceFile>
+          <Content>后来出了各种事，就掉到底层了。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela2</VoiceFile>
+          <Content>所以你以前是靠什么谋生的？</Content>
+        </Dialog>
+        <Dialog ID="31" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland5</VoiceFile>
+          <Content>只要是我能力范围内的，什么都干，不挑活儿！</Content>
+        </Dialog>
+        <Dialog ID="32" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela3</VoiceFile>
+          <Content>唔，是吗？</Content>
+        </Dialog>
+        <Dialog ID="33" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela4</VoiceFile>
+          <Content>也就是说，根本没干过什么像样的工作呢。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地点：图书馆入口</PlaceName>
+        <Dialog ID="34" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki11</VoiceFile>
+          <Content>哇……真是一睁眼就到了个新地方呀？</Content>
+        </Dialog>
+        <Dialog ID="35" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein9</VoiceFile>
+          <Content>是那个叫奇点什么的玩意儿吗？</Content>
+        </Dialog>
+        <Dialog ID="36" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin8</VoiceFile>
+          <Content>最近吓我一跳的事可真多啊。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela5</VoiceFile>
+          <Content>各位来宾，欢迎你们的到来。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki12</VoiceFile>
+          <Content>你好呀？</Content>
+        </Dialog>
+        <Dialog ID="39" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein10</VoiceFile>
+          <Content>啥啊，还挺结实的嘛……？这身子可没少花钱吧？</Content>
+        </Dialog>
+        <Dialog ID="40" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela6</VoiceFile>
+          <Content>没必要现在就急着费劲，这位来宾。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela7</VoiceFile>
+          <Content>您马上就可以使出全力大闹一场了。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein11</VoiceFile>
+          <Content>说话这么柔声细语的，真是膈应。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki13</VoiceFile>
+          <Content>你不是人类吧？</Content>
+        </Dialog>
+        <Dialog ID="44" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="45" Model="泰仁">
+          <Teller>泰仁</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_taein12</VoiceFile>
+          <Content>啊呀，表情变了。看来真不是啊？</Content>
+        </Dialog>
+        <Dialog ID="46" Model="麦奎林">
+          <Teller>麦奎林</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_mccullin9</VoiceFile>
+          <Content>又吓我一跳。在都市里，人类之外的知性体可是相当难遇着的啊。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="直树">
+          <Teller>直树</Teller>
+          <Title>吊钩事务所</Title>
+          <VoiceFile>ch1_Hook_ep1_naoki14</VoiceFile>
+          <Content>就是说啊。感觉这活儿真能赚上一笔！</Content>
+        </Dialog>
+        <Dialog ID="48" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela8</VoiceFile>
+          <Content>……愿您找到属于自己的书。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情节1 尾声</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela9</VoiceFile>
+          <Content>这次也做得不错。多亏了那几位来宾，我对事务所有了更深的理解。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland6</VoiceFile>
+          <Content>那什么……那几个家伙说的话，你别往心里去。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela10</VoiceFile>
+          <Content>你这是在安慰我？</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland7</VoiceFile>
+          <Content>算得上是安慰吗……反正不管你是不是人类，我都不会怎么在意。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela11</VoiceFile>
+          <Content>真是新鲜。这种安慰话我已经很久没听过了……而且，也只从一个人那里听过。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland8</VoiceFile>
+          <Content>嘛，毕竟现在是人类的时代嘛。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela12</VoiceFile>
+          <Content>人类的时代？具体指的是什么？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland9</VoiceFile>
+          <Content>就算你这么瞪我……我也不是特别清楚。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland10</VoiceFile>
+          <Content>那些非人类的知性体，全都被都市很积极地赶到郊区去了。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland11</VoiceFile>
+          <Content>具体的原因我也不清楚，但其中一项举措就是出台了那个《人工智能伦理修订案》……</Content>
+        </Dialog>
+        <Dialog ID="10" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland12</VoiceFile>
+          <Content>制造出有感情、有欲望的……也就是跟人没什么两样的机器，其实技术上早就能实现了，但……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland13</VoiceFile>
+          <Content>问题好像就出在这一点上。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland14</VoiceFile>
+          <Content>所以《人工智能伦理修订案》规定，不光是机器，就连义体也不能做得太像人。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland15</VoiceFile>
+          <Content>虽然看着也有几个例外。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela13</VoiceFile>
+          <Content>……正如他们所说，我并非人类，而是被制造出来的机器。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela14</VoiceFile>
+          <Content>准确地说，是以某个人类为设计原型，并使用其大脑的一部分制造出的机器。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland16</VoiceFile>
+          <Content>甚至不是全身义体……？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela15</VoiceFile>
+          <Content>不是义体之类的，是纯粹的机器。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland17</VoiceFile>
+          <Content>不是说用了大脑吗？</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela16</VoiceFile>
+          <Content>只是使用了那个原版大脑的电子设计副本。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela17</VoiceFile>
+          <Content>我的身体是纯粹的机器。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland18</VoiceFile>
+          <Content>……我就隐约觉得是这么回事。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland19</VoiceFile>
+          <Content>看你这么不通世故的，估计也是没见过外面，一直被关着吧……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland20</VoiceFile>
+          <Content>那样的话你可得小心点了，尤其是你如果打算哪天离开这儿的话。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland21</VoiceFile>
+          <Content>你这副人类的模样，又有感情又有欲望，还是个知性体……绝对是完全违反了伦理修订案造出来的。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland22</VoiceFile>
+          <Content>首脑抓起这个，可是一抓一个准。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland23</VoiceFile>
+          <Content>啊，首脑就是那帮阴森森地操控整座都市的家伙。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland24</VoiceFile>
+          <Content>虽然大概率永远不会碰上就是了。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland25</VoiceFile>
+          <Content>总之，这座图书馆本身就已经够危险的了。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland26</VoiceFile>
+          <Content>这里的司书们也，怎么说呢……看着既像人又不像人的。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela18</VoiceFile>
+          <Content>正如你所说的……</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela19</VoiceFile>
+          <Content>被设计成能够感知情感的我……只能在那仿佛永不落幕、循环往复的舞台上，度过漫长得望不到头的时光。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela20</VoiceFile>
+          <Content>甚至在以为结束时，却依然没有结束。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland27</VoiceFile>
+          <Content>设计制造你的那些家伙也真是够厉害的。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland28</VoiceFile>
+          <Content>虽然不知道理由，但敢违反首脑定的规矩，没点天大的胆子可是干不出来的。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland29</VoiceFile>
+          <Content>反正到头来，都只会被首脑以他们的方式处理掉。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela21</VoiceFile>
+          <Content>确实像你说的，他们都死了。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela22</VoiceFile>
+          <Content>……但图书馆是安全的。这里不可能不安全。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela23</VoiceFile>
+          <Content>如同一座……无论进出都不得自由的鸟笼一般……</Content>
+        </Dialog>
+        <Dialog ID="39" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland30</VoiceFile>
+          <Content>又来又来……叫我别说废话，自己却在这云里雾里的。这说的都是啥啊。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch1_Hook_ep1_angela24</VoiceFile>
+          <Content>总有一天，我会离开这里……向将我变成这副模样的所有一切复仇，并获得自由。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland31</VoiceFile>
+          <Content>反正我是不会怎么在意的。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch1_Hook_ep1_roland32</VoiceFile>
+          <Content>那归那，这归这，一码归一码嘛。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

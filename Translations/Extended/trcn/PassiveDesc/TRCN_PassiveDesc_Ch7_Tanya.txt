@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- 타냐 -->
+  <PassiveDesc ID="1306011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306012">
+    <Name>狼之時刻</Name>
+    <Desc>幕開始時若不存在可指定為目標的敵人，則移除所有敵人的「無法被指定為目標」效果，並對這些敵人施加2層「守護」和2層「混亂守護」。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306013">
+    <Name>第2回合</Name>
+    <Desc>體力降至1點時，在該幕結束時恢復全部體力和混亂抗性，並移除全部異常狀態；恢復前，體力不會降至1點以下（每個舞臺限觸發1次）
+此後，本舞臺期間，每幕開始時獲得2層「強壯」、2層「忍耐」</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

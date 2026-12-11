@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>RustyChainGroup</GroupName>
+  <Character ID="Jikan">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">各自把自己的事做好吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">該不會現在就想開溜了吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這趟差事要是再辦砸，咱們所有人的腦袋都得被黑雲會砍掉……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">根本用不著劍契組幫忙嘛！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不該是這樣……那幫傢伙……耍了卑鄙手段……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">該死……老大幹嘛把這種傢伙安排給我？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">所以我才煩這些膽小鬼……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">能不能好好幹活？什麼事都靠我一個人收拾。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">去死吧！！！哈哈！也太不經打了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">就這種貨色，也配評上都市惡疾……</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="RustyChainGroup">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">黑雲會算什麼東西，憑什麼讓我們幹這種活……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">都說了是為了抓他們的把柄，少發點牢騷吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">就像吉坎說的，這趟差事要是辦砸了，咱們幫派也得遭殃。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">喂！都給我打起精神來。現在是發牢騷的時候嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真是一群軟腳蝦，簡直不費吹灰之力。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_0">光靠這種東西，就能抓住黑雲會的把柄？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_0">渾身痠痛……回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不想死……太憋屈了……</BattleDialog>
+      <BattleDialog ID="DEATH_0">這幫傢伙到底有多強……？</BattleDialog>
+      <BattleDialog ID="DEATH_0">果然不該輕敵，貿然闖進來……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">事情變得更麻煩了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">就沒一個能好好幹活的混賬嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這還不如直接跟黑雲會硬碰硬來得輕鬆。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">看來能比預想中更早結束了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">沒完沒了……到底什麼時候才是個頭？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">倒是挺能撐的……但到底也只是毛頭小子。</BattleDialog>
+    </Type>
+  </Character>
+
+</BattleDialogRoot>

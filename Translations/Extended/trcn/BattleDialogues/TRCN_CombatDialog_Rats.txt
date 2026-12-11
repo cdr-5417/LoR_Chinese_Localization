@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Rats</GroupName>
+  <Character ID="Pete">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">難不成我們還收拾不了一幫書呆子？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">什麼啊，你就是負責接待我們的司書？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">……這圖書館裡頭還挺寬敞。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">來瞧瞧這本書到底值多少錢吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這不就是白撿的便宜嘛！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……該死，就這麼完蛋了嗎。</BattleDialog>
+      <BattleDialog ID="DEATH_1">到頭來，我就是個只會做白日夢的蠢貨啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">你不是該戰鬥到最後的嗎！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這麼弱不禁風怎麼行啊？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">媽的……再這麼下去可不妙了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">死了就會像那樣變成書啊……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">手感不錯嘛？雖然不知道值不值錢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">耗子一窩蜂地撲上去，輕輕鬆鬆就能拿下。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Lenny">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">唉……沒時間了，趕緊搞定吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">啊，要打就趕緊打啊！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">別因為我們是耗子就小瞧人。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">栽在你們嘴裡的髒耗子手上，感覺如何啊？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">嘛，進來時還有點發怵……沒想到這麼好對付。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">操……真不該跟過來的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">結果，還不是在底層爬了一輩子，就這麼嚥了氣……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……我也沒指望過。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你別拖後腿就行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">無所謂啦。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">守著那麼好的寶貝，結果就這點本事？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">挺懸的……但好歹是贏了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">渾身都是破綻。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="MangChi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">怎麼就混成了這副德行……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">還不如回去掏內臟呢……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">看著挺懸的啊……真的沒問題嗎……？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這下總能過得舒坦點了吧……？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">好像比掏內臟還好幹點……？還不賴。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……一天好日子都沒過上，就這麼完蛋了嗎。</BattleDialog>
+      <BattleDialog ID="DEATH_1">我最受不了這種憋屈的下場了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">就這麼變成……書了？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">所以我不是早說了別隨便闖進來嗎……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">感覺還是去找具新的屍體來得更快更穩妥……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">結結實實給了他一下！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還是頭一回見比耗子還弱的傢伙。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">呃……好險……</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+</BattleDialogRoot>

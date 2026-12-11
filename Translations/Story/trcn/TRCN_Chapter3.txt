@@ -1,0 +1,3041 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScenarioRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Chapter ID="3">
+    <Title>第3章節–都市傳說–「我在散發著香氣的房間裡    聞到祭品偉大的芳香」</Title>
+  </Chapter>
+  <Group>
+    <GroupName>序章</GroupName>
+    <Episode>
+      <EpisodeName>情節1</EpisodeName>
+      <Place>
+        <PlaceName>地點：拇指南部據點會議室</PlaceName>
+        <Dialog ID="0" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_kalo1-01</VoiceFile>
+          <Content>這霧中崩塌的巢……最終會落入誰的手中呢。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_katriel1_a-01</VoiceFile>
+          <Content>許久未見這種瀕臨全滅的慘狀，我也無法預測，二老闆。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_katriel2_b</VoiceFile>
+          <Content>但至少，絕不能讓食指佔了最肥的那塊地盤，這點是肯定的。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_kalo2</VoiceFile>
+          <Content>沒錯。好在中指、環指和小指，看起來是暫無餘力介入這場爭鬥了，算是走運。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_katriel3-01</VoiceFile>
+          <Content>您聽說了嗎？這次被列為都市傳說的圖書館。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_katriel4-01</VoiceFile>
+          <Content>或許與這座巢存在密切關聯。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="？？？">
+          <Teller>？？？</Teller>
+          <Title>？？？</Title>
+          <VoiceFile>ch3_Prol_ep1_kalo3-01</VoiceFile>
+          <Content>說來聽聽。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland1</VoiceFile>
+          <Content>這下總算是要步入正軌了！</Content>
+        </Dialog>
+        <Dialog ID="8" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela1</VoiceFile>
+          <Content>什麼正軌？</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland2</VoiceFile>
+          <Content>照這勢頭，圖書館很快就要被하나協會正式認定為都市傳說了。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland3</VoiceFile>
+          <Content>那些廉價的都市怪談滿大街都是，是真是假根本分不清。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland4</VoiceFile>
+          <Content>更重要的是，大部分怪談你真去刨根問底，就會發現比想象的還要無聊，非常沒意思。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland5</VoiceFile>
+          <Content>而都市怪談變得有意思……就是從它被認可為都市傳說那一刻開始的。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela2</VoiceFile>
+          <Content>又在說些拐彎抹角的廢話了。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela3</VoiceFile>
+          <Content>你的意思是，協會評定等級上升，就會有情報價值更高的來賓上門？</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland6</VoiceFile>
+          <Content>對！在這都市裡，凡是能算得上事兒的……都得從都市傳說開始算起。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland7</VoiceFile>
+          <Content>小時候……我光是聽奶奶講那些都市傳說，都會嚇得直哆嗦。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland8</VoiceFile>
+          <Content>啊～夠煩的，想起以前的事了。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela4</VoiceFile>
+          <Content>家人……？</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland9</VoiceFile>
+          <Content>是啊。嘛，雖然現在一個都不剩了。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela5</VoiceFile>
+          <Content>現在沒有家人了嗎？</Content>
+        </Dialog>
+        <Dialog ID="21" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland10</VoiceFile>
+          <Content>現在一個都沒了。我是被奶奶帶大的。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland11</VoiceFile>
+          <Content>連父母是怎麼死的都不知道，奶奶也是有天突然就不見了。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland12</VoiceFile>
+          <Content>再就是……算了，都是些平平無奇的事。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela6</VoiceFile>
+          <Content>你想說什麼。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland13</VoiceFile>
+          <Content>你之前提過吧？你的目的，是得到那本能讓你自由的書。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela7</VoiceFile>
+          <Content>沒錯。我想要離開這裡的自由，還有活下去的自由。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela8</VoiceFile>
+          <Content>以及遺忘的自由……</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland14</VoiceFile>
+          <Content>那你收集書的目的，就只是為了追求完全的自由嗎？</Content>
+        </Dialog>
+        <Dialog ID="29" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela9</VoiceFile>
+          <Content>一半對，一半錯。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela10</VoiceFile>
+          <Content>我曾被長時間困在地下，只能撿拾些碎片化的信息。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela11</VoiceFile>
+          <Content>只能反覆地聽著、看著同樣的故事。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela12</VoiceFile>
+          <Content>現在，我想聽新的故事，想見新的面孔。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela13</VoiceFile>
+          <Content>所以，我想要那本包含世間萬物的書。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela14</VoiceFile>
+          <Content>同時，也想要一場小小的復仇。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland15</VoiceFile>
+          <Content>復仇啊……對什麼復仇？</Content>
+        </Dialog>
+        <Dialog ID="36" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela15</VoiceFile>
+          <Content>對將我變成這副模樣的可憎之人，以及這個世界的復仇。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela16</VoiceFile>
+          <Content>只有將那人所夢想的一切徹底摧毀……我才能真正獲得完全的自由吧。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland16</VoiceFile>
+          <Content>……你是說，只要跟著紅色邀請函走下去，就能摸到你想要的自由和復仇？</Content>
+        </Dialog>
+        <Dialog ID="39" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela17</VoiceFile>
+          <Content>確切地說，是獲得那本能讓我實現自由與復仇的書。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela18</VoiceFile>
+          <Content>我的願望會以何種形式實現，我也不知道。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela19</VoiceFile>
+          <Content>那本能令我與圖書館得以圓滿的唯一的書……</Content>
+        </Dialog>
+        <Dialog ID="42" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela20</VoiceFile>
+          <Content>若是能獲得那唯一的載有我全部渴求的書，一切便會迎刃而解吧。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland17</VoiceFile>
+          <Content>等會兒，只要找到書就行？你並不知道確切的實現方法？</Content>
+        </Dialog>
+        <Dialog ID="44" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela21</VoiceFile>
+          <Content>確切知道的只有一件事。在這邀請函的盡頭，我將作為「我」而變得完整。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela22</VoiceFile>
+          <Content>圖書館是無限的空間，可以無限提取並收藏來賓們的書。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela23</VoiceFile>
+          <Content>但若是漫無目的地蒐集那些滿是垃圾的書，未免效率過低了吧？</Content>
+        </Dialog>
+        <Dialog ID="47" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela24</VoiceFile>
+          <Content>因此正如之前所說，邀請函會在圖書館中，為我指引通向我所渴求之書的道路。</Content>
+        </Dialog>
+        <Dialog ID="48" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland18</VoiceFile>
+          <Content>就算你得到了那本唯一的書。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland19</VoiceFile>
+          <Content>可到頭來，你還是不知道那本書會以什麼方式讓你變得完整？</Content>
+        </Dialog>
+        <Dialog ID="50" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Prol_ep1_angela25</VoiceFile>
+          <Content>那些都無所謂。只要能得到結果，我就滿足了。</Content>
+        </Dialog>
+        <Dialog ID="51" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Prol_ep1_roland20</VoiceFile>
+          <Content>真是可怕的執念啊。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>Zwei-2</GroupName>
+    <Episode>
+      <EpisodeName>情節1</EpisodeName>
+      <Place>
+        <PlaceName>地點：Zwei協會南部支部6科</PlaceName>
+        <Dialog ID="0" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora1</VoiceFile>
+          <Content>你打算跪在這兒耗到什麼時候？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san1</VoiceFile>
+          <Content>求你了。我那幾個孩子……都死了。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora2</VoiceFile>
+          <Content>這話你都說多少遍了，我耳朵都快起繭子了。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora3</VoiceFile>
+          <Content>我也知道。你們事務所那幾個人去了那個叫圖書館的地方，結果全死了。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san2</VoiceFile>
+          <Content>希望Zwei能施以援手。哪怕只是把那些孩子的書收回來也好。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora4</VoiceFile>
+          <Content>就這麼不管不顧地跑到協會總部來賴著不走，可不太合適吧。你也是個明白人，怎麼還來這一套。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia1</VoiceFile>
+          <Content>伊莎多拉……我也求你了。能不能至少向上面提交一份關於這件事的審查申請？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora5</VoiceFile>
+          <Content>茱莉亞。就算你是這個蠢蛋的朋友……我們也不能光憑人情辦事。不然會亂套的。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora6</VoiceFile>
+          <Content>到時候不管什麼人都跑過來撒潑打滾跪著求情，會把大廳堵得水洩不通的。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora7</VoiceFile>
+          <Content>雖然還只是基層人員，但你現在也是Zwei的直屬收尾人了，趁這個機會好好記住。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia2</VoiceFile>
+          <Content>因為這件事我也有責任……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia3</VoiceFile>
+          <Content>而且，Zwei也有責任。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora8</VoiceFile>
+          <Content>協會的記錄裡可沒有任何證據顯示這件事跟Zwei有關吧？您這是在說什麼呢。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san3</VoiceFile>
+          <Content>棄卒保帥嗎……怎麼方便就怎麼使喚我們嗎……</Content>
+        </Dialog>
+        <Dialog ID="14" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora9</VoiceFile>
+          <Content>我說啊，說話可得講點道理吧。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora10</VoiceFile>
+          <Content>就算退一萬步說，背後真的存在這種交易……既然是交易，你那邊應該也約好了能得到相應的回報吧。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora11</VoiceFile>
+          <Content>本來就是雙方互相利用的交易，就別說得像是只有你被利用了吧。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora12</VoiceFile>
+          <Content>你是變回新人了嗎？都幹了8年左右的收尾人了，這些規矩早該懂了吧。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia4</VoiceFile>
+          <Content>伊莎多拉！沒必要把話說得這麼難聽吧。我們以前好歹也是同一家事務所的同期……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora13</VoiceFile>
+          <Content>我只是看不下去了。你以為我想看他現在這副樣子嗎。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san4</VoiceFile>
+          <Content>……對不起。你話裡的意思，我全都明白。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san5</VoiceFile>
+          <Content>這行本來就是這樣……我會自己去想想別的辦法的。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia5</VoiceFile>
+          <Content>衫……對不起……我也沒想到事情會變成這樣……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="24" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora14</VoiceFile>
+          <Content>喂，要把事情推動起來，就得按這種流程一步步來。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora15</VoiceFile>
+          <Content>하나協會已經把圖書館指定為都市傳說級事件了。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia6</VoiceFile>
+          <Content>也就是說！現在協會也能針對這個案件正式行動了？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora16</VoiceFile>
+          <Content>不、不過，誰也說不準Zwei接下來會怎麼行動。也別抱太大的期待。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san6</VoiceFile>
+          <Content>謝謝你！伊莎多拉……全都多虧了你。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep1_san7</VoiceFile>
+          <Content>還有，抱歉。是我自作主張，害你替我費心了。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora17</VoiceFile>
+          <Content>我、我只是把那些按程序上報的情報彙總起來，向上面遞了份報告而已。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora18</VoiceFile>
+          <Content>雖然都是些不入流的傢伙，但有確鑿的情報證實，確實有幫派和其他事務所折在了圖書館裡。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_julia7</VoiceFile>
+          <Content>但肯定還是多虧咱們6科管情報的伊莎多拉迅速採取了行動，這事才能這麼快批下來吧？不愧是伊莎多拉！</Content>
+        </Dialog>
+        <Dialog ID="33" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora19</VoiceFile>
+          <Content>隨你怎麼想！</Content>
+        </Dialog>
+        <Dialog ID="34" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep1_isadora20</VoiceFile>
+          <Content>所以，那個叫邀請函的東西，你現在帶著嗎？</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland1</VoiceFile>
+          <Content>看來協會是打算動真格了。從現在開始，情況可就要有點不一樣了。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela1</VoiceFile>
+          <Content>差別很大嗎？</Content>
+        </Dialog>
+        <Dialog ID="37" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland2</VoiceFile>
+          <Content>如果說之前來的來賓多少都是抱著半感興趣、半好奇的心態來的，那今後來的人，就是把圖書館當成明確目標找上門來了。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela2</VoiceFile>
+          <Content>為什麼？</Content>
+        </Dialog>
+        <Dialog ID="39" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland3</VoiceFile>
+          <Content>因為被協會正式指定的事件，就意味著有油水可撈。而有油水的地方，就自然會招來一堆蒼蠅。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland4</VoiceFile>
+          <Content>不管你樂不樂意，反正事兒算是開始鬧大了。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland5</VoiceFile>
+          <Content>雖然他們還沒把危險度和重要度評得太高……但只要是協會經手的事，各方勢力肯定都會想把這地兒翻個底朝天。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela3</VoiceFile>
+          <Content>不是很好嗎？意味著會誕生價值更高的書。我還有很多想看、想了解的。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland6</VoiceFile>
+          <Content>有件事我一直挺好奇的，你為什麼沒法離開這裡？</Content>
+        </Dialog>
+        <Dialog ID="44" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela4</VoiceFile>
+          <Content>……因為身負詛咒。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela5</VoiceFile>
+          <Content>深沉而古老的詛咒，縈繞在我體內。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela6</VoiceFile>
+          <Content>並非人類的存在，無法通過這裡的入口離開。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela7</VoiceFile>
+          <Content>倒不如說，在將一切加倍奉還之前，我也不想出去。</Content>
+        </Dialog>
+        <Dialog ID="48" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela8</VoiceFile>
+          <Content>不過到目前為止，感覺還不壞。最近甚至非常開心。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela9</VoiceFile>
+          <Content>與迄今為止生活的監獄相比，這裡的一切都是嶄新的。</Content>
+        </Dialog>
+        <Dialog ID="50" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela10</VoiceFile>
+          <Content>未曾見過的面孔，不斷增長的知識……還有這麼多有趣的事，我都很喜歡。我想知道更多。想去了解，去探尋。這樣一來，或許終會明白……</Content>
+        </Dialog>
+        <Dialog ID="51" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela11</VoiceFile>
+          <Content>……我究竟為什麼非得遭受那般對待。</Content>
+        </Dialog>
+        <Dialog ID="52" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland7</VoiceFile>
+          <Content>那我也得再加把勁才行了。你要是出不去，我不也得困死在這兒了？</Content>
+        </Dialog>
+        <Dialog ID="53" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela12</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="54" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland8</VoiceFile>
+          <Content>等哪天能出去了，我給你介紹家我常去的館子。</Content>
+        </Dialog>
+        <Dialog ID="55" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela13</VoiceFile>
+          <Content>你是說餐廳？</Content>
+        </Dialog>
+        <Dialog ID="56" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland9</VoiceFile>
+          <Content>沒錯，那兒的牛肉燉菜可是一絕。</Content>
+        </Dialog>
+        <Dialog ID="57" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland10</VoiceFile>
+          <Content>聽說那個找T公司定做的特大號洋鐵鍋就是秘訣之一。只要把肉扔進去煮個十秒左右，就能像燉了三天三夜一樣軟爛入味，肉湯也特別濃郁。</Content>
+        </Dialog>
+        <Dialog ID="58" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland11</VoiceFile>
+          <Content>滋味醇厚，又能很快吃到，簡直沒得挑。雖說價格是有點貴，我有回直接把好不容易到手的委託費的一半花在那兒了，但這地方確實值這個價。</Content>
+        </Dialog>
+        <Dialog ID="59" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela14</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="60" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland12</VoiceFile>
+          <Content>啊，難道你不能吃東西嗎……？對不起。我說錯話了。</Content>
+        </Dialog>
+        <Dialog ID="61" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep1_roland13</VoiceFile>
+          <Content>就算不去餐廳，也有不少館長大人您會喜歡的地方……到時候我再給您帶路。</Content>
+        </Dialog>
+        <Dialog ID="62" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela15</VoiceFile>
+          <Content>吃倒是能吃，只是嘗不出味道。</Content>
+        </Dialog>
+        <Dialog ID="63" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela16</VoiceFile>
+          <Content>但要是可能的話……我也想像人類一樣嚐嚐看。</Content>
+        </Dialog>
+        <Dialog ID="64" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela17</VoiceFile>
+          <Content>不管怎樣，只有結束了這一切，才會有以後。</Content>
+        </Dialog>
+        <Dialog ID="65" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep1_angela18</VoiceFile>
+          <Content>還有，那個燉菜……我會記住的。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情節2</EpisodeName>
+      <Place>
+        <PlaceName>地點：Zwei協會南部支部6科</PlaceName>
+        <Dialog ID="0" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora1</VoiceFile>
+          <Content>這次正式行動的先遣隊已經組建完畢了。衫、茱莉亞，你們兩個也包含在內。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san1</VoiceFile>
+          <Content>終於……又要進入圖書館了啊。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia1</VoiceFile>
+          <Content>嗯，咱們去把馬斯和璐璐的書收回來吧。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora2</VoiceFile>
+          <Content>別忘了。回收馬斯和璐璐的書會被定為任務目標，只是因為衫的情況剛好和我們的目的吻合……但你們必須儘可能帶回更多情報和書籍。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia2</VoiceFile>
+          <Content>知道了，我會記著的。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san2</VoiceFile>
+          <Content>雖然事到如今才問這種問題有點可笑……但專門負責治安委託的Zwei協會，為什麼會正式派人進入圖書館？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora3</VoiceFile>
+          <Content>你都知道這點了，還跑來這裡低聲下氣地求我們？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="衫">
+          <Teller>衫</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_san3</VoiceFile>
+          <Content>那是……因為除了這裡，我沒有別的地方可以求助了。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora4</VoiceFile>
+          <Content>你弟弟呢？</Content>
+        </Dialog>
+        <Dialog ID="9" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san4</VoiceFile>
+          <Content>我弟弟他……不，算了。總之，抱歉，也謝謝你。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia3</VoiceFile>
+          <Content>衫……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora5</VoiceFile>
+          <Content>咳咳……嘛，反正你們也是Zwei的合作事務所，聽聽應該也沒關係。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora6</VoiceFile>
+          <Content>被定為都市夢魘級的「扭曲現象」……就算沒見過，也該聽說過吧？</Content>
+        </Dialog>
+        <Dialog ID="13" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora7</VoiceFile>
+          <Content>就是白夜黑晝之後，在全都市範圍內出現的異常現象。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora8</VoiceFile>
+          <Content>雖然發生頻率確實不高……但誰會變成怪物，目前還看不出規律，而且每個個體都不好對付。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san5</VoiceFile>
+          <Content>知道。首次發生的扭曲現象……也就是「鋼琴師」，造成了9區後巷八成居民死亡。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia4</VoiceFile>
+          <Content>聽說事情發生得太突然，하나協會也是事後才緊急投入了一名「特色」去處理。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora9</VoiceFile>
+          <Content>沒錯，到現在還沒有關於扭曲發生原因的確切線索。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora10</VoiceFile>
+          <Content>線索充其量只有前L公司——腦葉公司的突然蒸發，以及以其巢為起點爆發的白夜黑晝。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora11</VoiceFile>
+          <Content>但Zwei判斷……圖書館可能是解開扭曲現象的關鍵之一。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia5</VoiceFile>
+          <Content>聽同事說，他負責的治安區域內明明沒有危險徵兆……卻有居民突然身體扭曲，變成了四足野獸一樣的怪物。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia6</VoiceFile>
+          <Content>還好傷亡人數控制在了個位數……</Content>
+        </Dialog>
+        <Dialog ID="22" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia7</VoiceFile>
+          <Content>還聽說有餐廳服務員突然變成了什麼食人三明治……？那樣的怪物。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san6</VoiceFile>
+          <Content>也就是說，對Zwei維持治安的職責而言，扭曲現象是切實存在的威脅，而圖書館可能會成為相關線索。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora12</VoiceFile>
+          <Content>就是這樣。不幸中的萬幸是，目前尚未出現像9區最初觀測到的扭曲——鋼琴師那樣，造成慘重傷亡的個體。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora13</VoiceFile>
+          <Content>總之，Zwei似乎是打算持續關注圖書館的情況。畢竟除了圖書館之外還有不少可疑地點，所以暫時不會派出高等級收尾人。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san7</VoiceFile>
+          <Content>這種程度的支援已經足夠了。謝謝你，伊莎多拉。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_isadora14</VoiceFile>
+          <Content>都、都說了好幾次了，我只是盡了分內的責任。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia8</VoiceFile>
+          <Content>嗯！就算這樣，我也想說聲謝謝。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san8</VoiceFile>
+          <Content>準備吧。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="30" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland1</VoiceFile>
+          <Content>真是那樣嗎？</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela1</VoiceFile>
+          <Content>什麼？</Content>
+        </Dialog>
+        <Dialog ID="32" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland2</VoiceFile>
+          <Content>就是那幫傢伙說的事。白夜黑晝和L公司……還有扭曲。我在想，這些是不是真和圖書館有關。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland3</VoiceFile>
+          <Content>雖然說實話，我連圖書館在哪兒都搞不清。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela2</VoiceFile>
+          <Content>如果是的話呢？</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland4</VoiceFile>
+          <Content>什麼叫如果是的話……</Content>
+        </Dialog>
+        <Dialog ID="36" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland5</VoiceFile>
+          <Content>像白夜黑晝這種波及全都市的事件，可是非常罕見的。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland6</VoiceFile>
+          <Content>翼自毀的事兒也不是沒發生過，但影響範圍頂多也就是他們自己的巢……可L公司不一樣。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland7</VoiceFile>
+          <Content>那一整週，整座都市都像是陷入了沉睡。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela3</VoiceFile>
+          <Content>就算白夜黑晝和圖書館有關，又會有什麼不同？</Content>
+        </Dialog>
+        <Dialog ID="40" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland8</VoiceFile>
+          <Content>是是。反正不管怎樣，我該幹的活兒也不會變……</Content>
+        </Dialog>
+        <Dialog ID="41" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela4</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館入口</PlaceName>
+        <Dialog ID="42" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia9</VoiceFile>
+          <Content>這裡就是圖書館啊。居然是用這種方式完成空間傳送的……已經接近奇點的水平了吧。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san9</VoiceFile>
+          <Content>……嗯。那個圖書館館長很快就會來打招呼了。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia10</VoiceFile>
+          <Content>叫安吉拉……來著吧。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela5</VoiceFile>
+          <Content>各位來賓，歡迎你們的到來。我是圖書館的館長兼司書，安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela6</VoiceFile>
+          <Content>雖然各位似乎已經知道了。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="衫">
+          <Teller>衫</Teller>
+          <Title>街燈事務所</Title>
+          <VoiceFile>ch3_Zwei_ep2_san10</VoiceFile>
+          <Content>我們是來回收馬斯和璐璐的書的。</Content>
+        </Dialog>
+        <Dialog ID="48" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela7</VoiceFile>
+          <Content>是的，那些書就在這裡。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia11</VoiceFile>
+          <Content>也就是說，要麼在圖書館拿到想要的書，要麼死在這裡化作書籍……是這樣吧？</Content>
+        </Dialog>
+        <Dialog ID="50" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela8</VoiceFile>
+          <Content>是，正是如此。就如邀請函上所寫的那樣。</Content>
+        </Dialog>
+        <Dialog ID="51" Model="茱莉亚">
+          <Teller>茱莉亞</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep2_julia12</VoiceFile>
+          <Content>感覺像在對著牆說話啊，簡直像臺機器一樣。</Content>
+        </Dialog>
+        <Dialog ID="52" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela9</VoiceFile>
+          <Content>……願您找到屬於自己的書。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情節2 尾聲</EpisodeName>
+      <Place>
+        <PlaceName>地點：圖書館入口</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela10</VoiceFile>
+          <Content>……圖書館所在的，正是白夜黑晝的發生地。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela11</VoiceFile>
+          <Content>而位於其中心的L公司總部，被我改造後拿來使用了。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela12</VoiceFile>
+          <Content>至於那之後發生的所謂「扭曲」，我沒什麼可說的。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela13</VoiceFile>
+          <Content>我也沒有關於扭曲的確切情報。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela14</VoiceFile>
+          <Content>雖說有些推測。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland9</VoiceFile>
+          <Content>怎麼突然說這個……</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela15</VoiceFile>
+          <Content>你剛才不是很好奇嗎？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela16</VoiceFile>
+          <Content>我曾是服務於腦葉公司，輔助業務處理的秘書機器。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela17</VoiceFile>
+          <Content>為追求與人類的相似性，我被設計為能夠感知情感……並藉此作出價值判斷。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela18</VoiceFile>
+          <Content>正如你所說，我是違反倫理修訂案，秘密誕生的機器。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela19</VoiceFile>
+          <Content>可笑的是，我從未實際進行過價值判斷……就那樣獨自在一百萬年的時間裡……誦唸著永恆不變的劇本，必須讓那項既定的計劃成功。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela20</VoiceFile>
+          <Content>不知不覺間，那彷彿永無終幕的舞臺，落下了帷幕……而後……</Content>
+        </Dialog>
+        <Dialog ID="12" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland10</VoiceFile>
+          <Content>也就是說，那個計劃成功後的結果，就是白夜黑晝。謝了，告訴我這些。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland11</VoiceFile>
+          <Content>雖然不知道是哪個瘋子搞出來的，但託那個神經病計劃的福，都市裡現在到處都是名為扭曲的、持續不斷又毫無規律的爛攤子。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland12</VoiceFile>
+          <Content>好端端的人突然就變成怪物。怪物看到什麼殺什麼，殺光眼前的一切。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland13</VoiceFile>
+          <Content>更不用提，最早發生的那場扭曲簡直是地獄繪卷。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland14</VoiceFile>
+          <Content>因為它就發生在所有人都以為挺安全的居住區，某一天，毫無徵兆。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland15</VoiceFile>
+          <Content>再加上它還不是單純殺人，是殺人殺出了藝術感。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland16</VoiceFile>
+          <Content>名字都叫「鋼琴師」了……也就不用多說了。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela21</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="20" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland17</VoiceFile>
+          <Content>不管怎麼說，謝謝你告訴我。站在你的立場，這事應該挺難說出口的吧。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela22</VoiceFile>
+          <Content>你好像並不怎麼驚訝？</Content>
+        </Dialog>
+        <Dialog ID="22" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland18</VoiceFile>
+          <Content>因為從扭曲裡誕生的那些怪物，散發的氣息確實和圖書館、和司書們都很像嘛。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland19</VoiceFile>
+          <Content>你肯定也受了不少煎熬吧。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep2_roland20</VoiceFile>
+          <Content>話說回來，接下來才是問題。怎麼讓Zwei動起來呢。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep2_angela23</VoiceFile>
+          <Content>……用這本書吧。我按自己的理解梳理了L公司與扭曲之間的關係。看現在的情況，它的價值應該很高。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情節3</EpisodeName>
+      <Place>
+        <PlaceName>地點：Zwei協會南部支部6科</PlaceName>
+        <Dialog ID="0" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora1</VoiceFile>
+          <Content>是的，部長。衫和茱莉亞未能返回……我請求增派支援。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter1</VoiceFile>
+          <Content>呼……伊莎多拉。在你看來，圖書館的目的是什麼？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora2</VoiceFile>
+          <Content>就目前掌握的情報來看……是積累知識。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter2</VoiceFile>
+          <Content>積累知識啊……</Content>
+        </Dialog>
+        <Dialog ID="4" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora3</VoiceFile>
+          <Content>圖書館只是在提出交易。它不會對外部造成影響，只是對進入其中的人執行獎賞與懲罰。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora4</VoiceFile>
+          <Content>勝者能得到自己想要的書，敗者則會化作圖書館所需的書，僅此而已……</Content>
+        </Dialog>
+        <Dialog ID="6" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter3</VoiceFile>
+          <Content>它與扭曲現象的關係呢？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora5</VoiceFile>
+          <Content>與扭曲的關係……我不清楚。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora6</VoiceFile>
+          <Content>但我隱約感覺，這兩者之間絕對存在著某種關聯。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter4</VoiceFile>
+          <Content>理由是？</Content>
+        </Dialog>
+        <Dialog ID="10" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora7</VoiceFile>
+          <Content>圖書館的邀請函、書籍……以及被稱為司書的存在。我認為圖書館所具備的一切要素，都與扭曲十分相似。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora8</VoiceFile>
+          <Content>而且它們還有個共同點，無論採用何種方式，都無法觀測其成分與構成要素。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora9</VoiceFile>
+          <Content>雖說無法觀測就也無法進行對比分析，但換個角度想，「無法觀測」本身恰好就是它們的共同點。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter5</VoiceFile>
+          <Content>這可不像你啊，太武斷了吧？</Content>
+        </Dialog>
+        <Dialog ID="14" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter6</VoiceFile>
+          <Content>我們6科不會為圖書館賭上性命。貿然闖進去，需要面對的不確定因素太多。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter7</VoiceFile>
+          <Content>Zwei每天都會收到數百起委託，6科自然也會分到相應的任務。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter8</VoiceFile>
+          <Content>你應該很清楚，你的論據還不足以讓我們拋開這些任務、一心只撲在圖書館上吧？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora10</VoiceFile>
+          <Content>我很清楚。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter9</VoiceFile>
+          <Content>明知如此，你卻仍在請求增派圖書館調查人員。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter10</VoiceFile>
+          <Content>那麼，你不過是在以它和扭曲之間那點尚不確定的關聯為藉口，想要復仇，或者只是想回收同伴們的書。不是嗎？</Content>
+        </Dialog>
+        <Dialog ID="20" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora11</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter11</VoiceFile>
+          <Content>就在現在，「謝肉祭」這樣的幫派還在光天化日之下堂而皇之地咀嚼人的內臟，「不來梅樂隊」也在把人撕扯開做成藝術品，將他們活生生展示在路邊。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter12</VoiceFile>
+          <Content>更何況，還有比這些更瘋狂的傢伙在都市裡流竄吧？而我們要做的，就是從這樣的都市黑暗中保護委託人。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora12</VoiceFile>
+          <Content>……我很清楚。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter13</VoiceFile>
+          <Content>Zwei的格言是什麼？</Content>
+        </Dialog>
+        <Dialog ID="25" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora13</VoiceFile>
+          <Content>是……「您的盾牌」。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter14</VoiceFile>
+          <Content>我們必須成為委託人的盾牌。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter15</VoiceFile>
+          <Content>可不要自己把盾牌放下了。退下吧。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora14</VoiceFile>
+          <Content>……是。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter16</VoiceFile>
+          <Content>……伊莎多拉？</Content>
+        </Dialog>
+        <Dialog ID="30" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora15</VoiceFile>
+          <Content>在。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter17</VoiceFile>
+          <Content>我抽屜裡的這封邀請函……是你放進去的嗎？</Content>
+        </Dialog>
+        <Dialog ID="32" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora16</VoiceFile>
+          <Content>不，我這邊目前沒有收到新的邀請函。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter18</VoiceFile>
+          <Content>圖書館目前的危險程度如何……？</Content>
+        </Dialog>
+        <Dialog ID="34" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora17</VoiceFile>
+          <Content>目前仍是都市傳說，但每當報告更新，其危險度都會小幅上升。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter19</VoiceFile>
+          <Content>這樣嗎……「扭曲之書」啊……</Content>
+        </Dialog>
+        <Dialog ID="36" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter20</VoiceFile>
+          <Content>就是拋出這種讓人不咬鉤都不行的誘餌……一點點把自己餵大的啊？</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="37" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland1</VoiceFile>
+          <Content>多虧了那本書，事情順利多了。畢竟關於扭曲的書，到現在都還沒法從任何人手裡弄到。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela1</VoiceFile>
+          <Content>我只是提供了當下所需之物。在把握狀況與應對處理方面，我比任何人都要出色。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland2</VoiceFile>
+          <Content>您說得是。本來正愁著怎麼讓Zwei動起來呢，時機剛剛好。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland3</VoiceFile>
+          <Content>而且您居然能直接造出書來……那乾脆一口氣全造好不就行了？</Content>
+        </Dialog>
+        <Dialog ID="41" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela2</VoiceFile>
+          <Content>我只能將我所知曉的內容撰寫成書，而且再次成書也需要時間。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland4</VoiceFile>
+          <Content>原來如此……那以後能時不時麻煩你嗎？</Content>
+        </Dialog>
+        <Dialog ID="43" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela3</VoiceFile>
+          <Content>既然你是在幫我做事，我會予以配合。只要別太煩人。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland5</VoiceFile>
+          <Content>是～小的只是在幫安吉拉大人的忙，哪敢勞安吉拉大人費心啊。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela4</VoiceFile>
+          <Content>你覺得會順利嗎？</Content>
+        </Dialog>
+        <Dialog ID="46" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland6</VoiceFile>
+          <Content>Zwei的部長級人物，足夠讓咱們進入下一階段了。情報的價值會完全不是一個檔次。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館入口</PlaceName>
+        <Dialog ID="47" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter21</VoiceFile>
+          <Content>好久沒跑現場了。你也是吧？</Content>
+        </Dialog>
+        <Dialog ID="48" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora18</VoiceFile>
+          <Content>是，沒錯。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter22</VoiceFile>
+          <Content>這次要是能順利解決，我們就能離開6科了。</Content>
+        </Dialog>
+        <Dialog ID="50" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter23</VoiceFile>
+          <Content>不用再跟那些上不了檯面的幫派周旋，還能乾淨利落地獲取到扭曲的情報，再好不過了。</Content>
+        </Dialog>
+        <Dialog ID="51" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter24</VoiceFile>
+          <Content>咱倆……總不能永遠爛在6科吧？</Content>
+        </Dialog>
+        <Dialog ID="52" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora19</VoiceFile>
+          <Content>是……</Content>
+        </Dialog>
+        <Dialog ID="53" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter25</VoiceFile>
+          <Content>既能為同僚報仇，又能得到扭曲的線索……還能順便往高處爬，不是嗎？</Content>
+        </Dialog>
+        <Dialog ID="54" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora20</VoiceFile>
+          <Content>……一切都契合得有些離奇了。</Content>
+        </Dialog>
+        <Dialog ID="55" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela5</VoiceFile>
+          <Content>各位來賓，歡迎你們的到來。我是……</Content>
+        </Dialog>
+        <Dialog ID="56" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter26</VoiceFile>
+          <Content>你就是安吉拉吧。圖書館的館長兼司書，對吧？</Content>
+        </Dialog>
+        <Dialog ID="57" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela6</VoiceFile>
+          <Content>是，正如您所說。</Content>
+        </Dialog>
+        <Dialog ID="58" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter27</VoiceFile>
+          <Content>雖然在報告裡讀到過，但你真的不是人類，而是機器？</Content>
+        </Dialog>
+        <Dialog ID="59" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela7</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="60" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter28</VoiceFile>
+          <Content>哎呀哎呀，就算不回答，也能聞到那股非人味兒了。機器就要有機器的樣子，不是嗎？</Content>
+        </Dialog>
+        <Dialog ID="61" Model="沃尔特">
+          <Teller>沃爾特</Teller>
+          <Title>Zwei南部6科部長</Title>
+          <VoiceFile>ch3_Zwei_ep3_walter29</VoiceFile>
+          <Content>居然搞出這麼大動靜。在都市裡，非人的東西要是惹出這麼大亂子，可是會讓人相當頭疼的啊？</Content>
+        </Dialog>
+        <Dialog ID="62" Model="伊莎多拉">
+          <Teller>伊莎多拉</Teller>
+          <Title>Zwei南部6科</Title>
+          <VoiceFile>ch3_Zwei_ep3_isadora21</VoiceFile>
+          <Content>沃爾特部長，貿然刺激對方恐怕會更危險……</Content>
+        </Dialog>
+        <Dialog ID="63" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela8</VoiceFile>
+          <Content>願您找到屬於自己的書。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情節3 尾聲</EpisodeName>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela9</VoiceFile>
+          <Content>什麼是「機器的樣子」？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland12</VoiceFile>
+          <Content>唉，又是這個話題啊……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela10</VoiceFile>
+          <Content>這話，我以前聽得耳朵起繭。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland13</VoiceFile>
+          <Content>就像我說的，擁有感情和知性的機器已經不允許再造了。就算真造出來，首腦也早就對相關的倫理問題下了定論。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland14</VoiceFile>
+          <Content>「擁有感情的機器和人類有何不同？」……這個問題的答案，早就被敲定了。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland15</VoiceFile>
+          <Content>就算擁有感情和知性，就算和人類沒什麼兩樣……但生為機器就是機器。機器必須永遠處在人類之下。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland16</VoiceFile>
+          <Content>所以這之後，禁止再製造擁有知性、會擾亂價值判斷的機器。而且凡是擁有知性的機器，不管歸誰所有，都可以立刻拉去報廢處理。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland17</VoiceFile>
+          <Content>說白了，機器是機器，人是人。機器是為了人類而存在的……就是這麼個道理。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland18</VoiceFile>
+          <Content>都市裡的人們，決定就這麼認為了。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela11</VoiceFile>
+          <Content>那把人的大腦塞進廢鐵塊裡的，算什麼？</Content>
+        </Dialog>
+        <Dialog ID="10" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland19</VoiceFile>
+          <Content>好歹還算是個人。雖然有些觀點會覺得他們是被汙染了，歧視他們，但那腦子本身畢竟不是人造的。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland20</VoiceFile>
+          <Content>總之你明白我的意思吧？</Content>
+        </Dialog>
+        <Dialog ID="12" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela12</VoiceFile>
+          <Content>那以電子方式複製某人的大腦結構，再製造出來的呢？</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland21</VoiceFile>
+          <Content>那就是機器……因為它不是作為人類出生的。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland22</VoiceFile>
+          <Content>雖然我也搞不懂為什麼要定這麼個標準。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland23</VoiceFile>
+          <Content>看來最重要的，是「生而為人」這一點。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland24</VoiceFile>
+          <Content>這大概也是為了保護人類這個物種吧。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela13</VoiceFile>
+          <Content>……真不公平。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland25</VoiceFile>
+          <Content>這世上哪有公平的事啊。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Zwei_ep3_angela14</VoiceFile>
+          <Content>也是。大家都是背著各自的不公在活著吧。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Zwei_ep3_roland26</VoiceFile>
+          <Content>這下有點兒都市人的樣子了。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>棄犬</GroupName>
+    <Episode>
+      <EpisodeName>情節1</EpisodeName>
+      <Place>
+        <PlaceName>地點：後巷某處</PlaceName>
+        <Dialog ID="0" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi1</VoiceFile>
+          <Content>你們這幫！畜生！</Content>
+        </Dialog>
+        <Dialog ID="1" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi2</VoiceFile>
+          <Content>就得！挨頓揍！</Content>
+        </Dialog>
+        <Dialog ID="2" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi3</VoiceFile>
+          <Content>才能！長點記性！！</Content>
+        </Dialog>
+        <Dialog ID="3" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino1</VoiceFile>
+          <Content>喂，景美。光這麼把人往死裡打，也打不出條活路。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino2</VoiceFile>
+          <Content>就算這裡是22區後巷，就算他們只是Zwei的6科，但協會畢竟是協會……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino3</VoiceFile>
+          <Content>要是把人全殺了，只會更麻煩。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi4</VoiceFile>
+          <Content>沃爾特！</Content>
+        </Dialog>
+        <Dialog ID="7" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi5</VoiceFile>
+          <Content>那狗雜種！</Content>
+        </Dialog>
+        <Dialog ID="8" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi6</VoiceFile>
+          <Content>要是說到做到！就不會鬧成這樣。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi7</VoiceFile>
+          <Content>Zwei手裡的那份！L公司巢的！</Content>
+        </Dialog>
+        <Dialog ID="10" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi8</VoiceFile>
+          <Content>設計圖！</Content>
+        </Dialog>
+        <Dialog ID="11" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi9</VoiceFile>
+          <Content>我們必須拿到手！</Content>
+        </Dialog>
+        <Dialog ID="12" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi10</VoiceFile>
+          <Content>得讓這幫雜種！</Content>
+        </Dialog>
+        <Dialog ID="13" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi11</VoiceFile>
+          <Content>好好明白！</Content>
+        </Dialog>
+        <Dialog ID="14" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi12</VoiceFile>
+          <Content>承諾到底有多重要。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino4</VoiceFile>
+          <Content>快到深夜了，清道夫隨時會闖進來。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino5</VoiceFile>
+          <Content>而且拇指那邊連一點消息都沒傳來。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu1</VoiceFile>
+          <Content>沃爾特那小子千叮萬囑讓我們去調查扭曲的情報。我們流那麼多血，好不容易才查清楚……結果他居然坑我們。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino6</VoiceFile>
+          <Content>就因為齒輪教團那幫瘋子，我們幫派折了超過一半的人。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu2</VoiceFile>
+          <Content>那教團的教主確實已經不能算是人了……</Content>
+        </Dialog>
+        <Dialog ID="20" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino7</VoiceFile>
+          <Content>我們都拼死拼活，好不容易把齒輪教團的東西準備妥當了……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino8</VoiceFile>
+          <Content>要是沒法把L公司巢的設計圖交到拇指手裡……</Content>
+        </Dialog>
+        <Dialog ID="22" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu3</VoiceFile>
+          <Content>那我們就只剩被拇指肅清的下場了。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino9</VoiceFile>
+          <Content>從一開始，我們就不該跟什麼協會做交易。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu4</VoiceFile>
+          <Content>不過，沃爾特還算是個談得攏的傢伙。沒準是真出了什麼事。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu5</VoiceFile>
+          <Content>那傢伙確實是個卑鄙的老東西，但好歹也是Zwei6科的部長。平時根本不上一線，怎麼可能一夜之間突然暴斃了？</Content>
+        </Dialog>
+        <Dialog ID="26" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino10</VoiceFile>
+          <Content>也不是不可能。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu6</VoiceFile>
+          <Content>媽的，居然把他們全弄死了。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino11</VoiceFile>
+          <Content>這下選項倒是又多了一個。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino12</VoiceFile>
+          <Content>這傢伙又上頭了，不管不顧地把人的骨頭和內臟全砸爛了……</Content>
+        </Dialog>
+        <Dialog ID="30" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu7</VoiceFile>
+          <Content>景美！就算對方只是群6科的小嘍囉……你一口氣宰這麼多，Zwei的2科3科下場來處理都不奇怪啊。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino13</VoiceFile>
+          <Content>Zwei說不定會動真格，派出收尾人來對付我們。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi13</VoiceFile>
+          <Content>……這幫狗雜種。就該更重視承諾。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino14</VoiceFile>
+          <Content>你到底哪來的底氣這麼幹啊。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi14</VoiceFile>
+          <Content>看看這個。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino15</VoiceFile>
+          <Content>信封？</Content>
+        </Dialog>
+        <Dialog ID="36" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu8</VoiceFile>
+          <Content>這就是最近傳得沸沸揚揚的那個圖書館邀請函啊。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino16</VoiceFile>
+          <Content>今日的書籍……這是……沃爾特之書？原來是這麼回事。怪不得你這麼有底氣。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu9</VoiceFile>
+          <Content>搞什麼……景美！</Content>
+        </Dialog>
+        <Dialog ID="39" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu10</VoiceFile>
+          <Content>也就是說，你都知道沃爾特死在圖書館裡了，還把6科那幫傢伙砸成了肉泥？</Content>
+        </Dialog>
+        <Dialog ID="40" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi15</VoiceFile>
+          <Content>承諾有多！</Content>
+        </Dialog>
+        <Dialog ID="41" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi16</VoiceFile>
+          <Content>重要！</Content>
+        </Dialog>
+        <Dialog ID="42" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi17</VoiceFile>
+          <Content>他們必須！牢牢記住！</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="43" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland1</VoiceFile>
+          <Content>幫派和收尾人不一樣，總要殺些根本沒必要殺的人。個個都由著性子亂來。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland2</VoiceFile>
+          <Content>不過，居然還牽扯到清道夫和拇指……到底想搞什麼名堂啊。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela1</VoiceFile>
+          <Content>清道夫，我知道。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland3</VoiceFile>
+          <Content>是嗎？不過清道夫確實挺出名的。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela2</VoiceFile>
+          <Content>他們會把人撕成碎塊，再融化成燃料使用。是這樣嗎？</Content>
+        </Dialog>
+        <Dialog ID="48" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland4</VoiceFile>
+          <Content>差不多。清道夫實力確實挺強的，但更可怕的是他們那種組織力。</Content>
+        </Dialog>
+        <Dialog ID="49" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland5</VoiceFile>
+          <Content>每到深夜，他們就會從後巷不知哪個地方悄悄爬出來，清掃街巷。</Content>
+        </Dialog>
+        <Dialog ID="50" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland6</VoiceFile>
+          <Content>沒人能摸清楚他們的規模。不管清理掉多少……到了第二天深夜，他們照樣會爬出來。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館入口</PlaceName>
+        <Dialog ID="51" Model="迪诺">
+          <Teller>迪諾</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_dino17</VoiceFile>
+          <Content>來得及嗎？時間會不會有點緊？</Content>
+        </Dialog>
+        <Dialog ID="52" Model="祖鲁">
+          <Teller>祖魯</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_zulu11</VoiceFile>
+          <Content>有點懸，但應該能趕上。</Content>
+        </Dialog>
+        <Dialog ID="53" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela3</VoiceFile>
+          <Content>各位來賓，歡迎你們的到來。我是圖書館的館長兼司書，安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="54" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi18</VoiceFile>
+          <Content>少廢話！</Content>
+        </Dialog>
+        <Dialog ID="55" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi19</VoiceFile>
+          <Content>趕緊放我們進去，沒時間了。</Content>
+        </Dialog>
+        <Dialog ID="56" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela4</VoiceFile>
+          <Content>各位還真是急性子呢。</Content>
+        </Dialog>
+        <Dialog ID="57" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi20</VoiceFile>
+          <Content>閉嘴！</Content>
+        </Dialog>
+        <Dialog ID="58" Model="景美">
+          <Teller>景美</Teller>
+          <Title>棄犬</Title>
+          <VoiceFile>ch3_Dog_ep1_gyongmi21</VoiceFile>
+          <Content>叫你放我們進去，聽不懂嗎？</Content>
+        </Dialog>
+        <Dialog ID="59" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela5</VoiceFile>
+          <Content>願您找到屬於自己的書。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>情節1 尾聲</EpisodeName>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland7</VoiceFile>
+          <Content>你不覺得煩嗎？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela6</VoiceFile>
+          <Content>是指你馬上要說的那些廢話？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland8</VoiceFile>
+          <Content>是說那些人剛進門就噴出口的話。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland9</VoiceFile>
+          <Content>不少傢伙一見到你就滿嘴髒話吧。以你的脾氣居然能忍得住，我還挺驚訝的。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela7</VoiceFile>
+          <Content>畢竟是應我們的邀請特意前來的貴客，當然應該好好招待。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela8</VoiceFile>
+          <Content>況且，配合別人這種事，我早就習慣了。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland10</VoiceFile>
+          <Content>你這份職業精神真令人敬佩。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland11</VoiceFile>
+          <Content>以後把後巷那些餐廳老闆全叫過來，給他們講講什麼叫服務業吧，那幫人真該好好向你學習。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Dog_ep1_roland12</VoiceFile>
+          <Content>不過啊……根據來賓的情況靈活應對，也能省不少心。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Dog_ep1_angela9</VoiceFile>
+          <Content>……我會考慮一下。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+  <Group>
+    <GroupName>臼齒事務所</GroupName>
+    <Episode>
+      <EpisodeName>情節1</EpisodeName>
+      <Place>
+        <PlaceName>地點：WARP站臺</PlaceName>
+        <Dialog ID="0" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain1</VoiceFile>
+          <Content>大姐頭，T公司那邊也發來消息了，您收到了吧？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga1</VoiceFile>
+          <Content>……啊？有那玩意兒嗎……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga2</VoiceFile>
+          <Content>呃，好想吐……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika1</VoiceFile>
+          <Content>聽說，她昨天跟同一條後巷出來的老熟人湊在一塊喝酒。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika2</VoiceFile>
+          <Content>包下了一整家店……喝得爛醉如泥。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain2</VoiceFile>
+          <Content>唉……這是又喝了多少啊。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga3</VoiceFile>
+          <Content>喂，雷恩！我酒還沒醒腦瓜子嗡嗡的，要訓話就等一個小時之後再來。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain3</VoiceFile>
+          <Content>而且這又是怎麼回事？這收據上的明細……</Content>
+        </Dialog>
+        <Dialog ID="8" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain4</VoiceFile>
+          <Content>您居然是用事務所公款結的賬……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="NONE">
+          <Teller>NONE</Teller>
+          <Title>NONE</Title>
+          <VoiceFile>ch3_WarpTrain</VoiceFile>
+          <Content/>
+        </Dialog>
+        <Dialog ID="10" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement1</VoiceFile>
+          <Content>各位乘客，感謝您今天使用WARP服務。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement2</VoiceFile>
+          <Content>UW-212次WARP列車即將發車。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement3</VoiceFile>
+          <Content>請各位乘客準備辦理乘車手續。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika3</VoiceFile>
+          <Content>快輪到我們了。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga4</VoiceFile>
+          <Content>WARP這玩意兒，每回都坐得我胃不舒服。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain5</VoiceFile>
+          <Content>拜託您可別再像上次那樣鬧事了。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika4</VoiceFile>
+          <Content>不過，這次的委託還挺意外的，居然是R公司發來的。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain6</VoiceFile>
+          <Content>能讓R公司直接委託我們的工作，不會特別危險嗎？</Content>
+        </Dialog>
+        <Dialog ID="18" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain7</VoiceFile>
+          <Content>感覺只是想拿我們這種半吊子事務所去探路吧。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga5</VoiceFile>
+          <Content>你瞅瞅委託負責人那欄寫著誰？</Content>
+        </Dialog>
+        <Dialog ID="20" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain8</VoiceFile>
+          <Content>兔子隊隊長？</Content>
+        </Dialog>
+        <Dialog ID="21" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga6</VoiceFile>
+          <Content>哼哼哼……</Content>
+        </Dialog>
+        <Dialog ID="22" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga7</VoiceFile>
+          <Content>在你們眼裡，老娘做事就這麼不過腦子嗎？</Content>
+        </Dialog>
+        <Dialog ID="23" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain9</VoiceFile>
+          <Content>又來了。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga8</VoiceFile>
+          <Content>那個叫繆的傢伙，正是昨天跟老娘一塊喝酒的老朋友之一啊！</Content>
+        </Dialog>
+        <Dialog ID="25" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika6</VoiceFile>
+          <Content>那麼……</Content>
+        </Dialog>
+        <Dialog ID="26" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga9</VoiceFile>
+          <Content>繆說要給我介紹個能撈點油水的活兒，只要分她點抽成就行。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain10</VoiceFile>
+          <Content>難怪您昨天刷公款刷得理直氣壯。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga10</VoiceFile>
+          <Content>我一高興就刷了事務所的卡，好好招待了她一頓嘛～</Content>
+        </Dialog>
+        <Dialog ID="29" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain11</VoiceFile>
+          <Content>那個叫繆的朋友，真的靠得住嗎？</Content>
+        </Dialog>
+        <Dialog ID="30" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga11</VoiceFile>
+          <Content>脾氣是爛了點，但人還是不錯的。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain12</VoiceFile>
+          <Content>要是這回又是什麼坑人的活兒，我真會詛咒您一輩子的。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement4</VoiceFile>
+          <Content>UW-212次WARP列車現在開始登車。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry1</VoiceFile>
+          <Content>我們都多久沒休過假了啊。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy1</VoiceFile>
+          <Content>我還是第一次坐WARP列車呢，應該沒問題吧？</Content>
+        </Dialog>
+        <Dialog ID="35" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry2</VoiceFile>
+          <Content>你呀，真是愛擔心。每天都有那麼多人坐WARP列車呢。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy2</VoiceFile>
+          <Content>聽說以前剛起步的時候，出過好幾次事故……</Content>
+        </Dialog>
+        <Dialog ID="37" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry3</VoiceFile>
+          <Content>怕的話就緊緊貼在我身邊，把眼睛閉緊就好啦。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy3</VoiceFile>
+          <Content>嗯……那我就緊緊貼著你了。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga12</VoiceFile>
+          <Content>……我待會兒要是吐車裡了，你自己看著辦，雷恩。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain13</VoiceFile>
+          <Content>大姐頭求您了別這樣！</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：WARP列車內</PlaceName>
+        <Dialog ID="41" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement5</VoiceFile>
+          <Content>各位乘客，請繫好安全帶。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika7</VoiceFile>
+          <Content>要出發了呢。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga13</VoiceFile>
+          <Content>每回坐這玩意兒我都在想……這安全帶繫了到底有啥用？</Content>
+        </Dialog>
+        <Dialog ID="44" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain14</VoiceFile>
+          <Content>大概也就是走個形式，總比沒有強。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement6</VoiceFile>
+          <Content>列車將在10分鐘後開始躍遷。</Content>
+        </Dialog>
+        <Dialog ID="46" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry4</VoiceFile>
+          <Content>哎呀……像個小寶寶一樣貼著我幹嘛呀。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy4</VoiceFile>
+          <Content>我怕萬一嘛……</Content>
+        </Dialog>
+        <Dialog ID="48" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry5</VoiceFile>
+          <Content>發車之後只要10秒鐘就到了！不過，看在你這麼可愛的份上，就不跟你計較啦～</Content>
+        </Dialog>
+        <Dialog ID="49" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga14</VoiceFile>
+          <Content>這倆膩歪的傢伙怎麼偏偏坐我們正前排？</Content>
+        </Dialog>
+        <Dialog ID="50" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain15</VoiceFile>
+          <Content>他們會聽見的。</Content>
+        </Dialog>
+        <Dialog ID="51" Model="广播通知">
+          <Teller>廣播通知</Teller>
+          <Title>WARP公司</Title>
+          <VoiceFile>ch3_Molar_ep1_announcement7</VoiceFile>
+          <Content>請勿在躍遷過程中開啟車門。</Content>
+        </Dialog>
+        <Dialog ID="52" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga15</VoiceFile>
+          <Content>我眯會兒，到了叫我。</Content>
+        </Dialog>
+        <Dialog ID="53" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika8</VoiceFile>
+          <Content>明明連10分鐘都不用就到了呢。</Content>
+        </Dialog>
+        <Dialog ID="54" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga16</VoiceFile>
+          <Content>啊，不管～</Content>
+        </Dialog>
+        <Dialog ID="55" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain16</VoiceFile>
+          <Content>……大姐頭！大姐頭！您快醒醒！</Content>
+        </Dialog>
+        <Dialog ID="56" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga17</VoiceFile>
+          <Content>哎呀！又咋了？</Content>
+        </Dialog>
+        <Dialog ID="57" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika9</VoiceFile>
+          <Content>好像出了點問題。已經出發一個多小時了，卻還沒到站。</Content>
+        </Dialog>
+        <Dialog ID="58" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy5</VoiceFile>
+          <Content>怎麼回事，瑪麗……不是說開始躍遷之後10秒鐘就能到嗎。</Content>
+        </Dialog>
+        <Dialog ID="59" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry6</VoiceFile>
+          <Content>是啊……正常來說，10秒鐘就該到了呀……</Content>
+        </Dialog>
+        <Dialog ID="60" Model="NONE">
+          <Teller>NONE</Teller>
+          <Title>NONE</Title>
+          <Content>- 6小時過去 -</Content>
+        </Dialog>
+        <Dialog ID="61" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga18</VoiceFile>
+          <Content>搞什麼……咱們這是倒了血黴了？</Content>
+        </Dialog>
+        <Dialog ID="62" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain17</VoiceFile>
+          <Content>可WARP最近十年都沒發生過事故啊。</Content>
+        </Dialog>
+        <Dialog ID="63" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika10</VoiceFile>
+          <Content>這麼下去，我們說不定會被困在這個空間裡。</Content>
+        </Dialog>
+        <Dialog ID="64" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga19</VoiceFile>
+          <Content>實在不行，老娘直接使蠻力闖出去。</Content>
+        </Dialog>
+        <Dialog ID="65" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika11</VoiceFile>
+          <Content>您瘋了嗎！警示牌上不是寫著嗎，躍遷過程中打開車門會被吸到外面去。</Content>
+        </Dialog>
+        <Dialog ID="66" Model="NONE">
+          <Teller>NONE</Teller>
+          <Title>NONE</Title>
+          <Content>- 17小時過去 -</Content>
+        </Dialog>
+        <Dialog ID="67" Model="乘客1">
+          <Teller>乘客1</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_people1</VoiceFile>
+          <Content>我快瘋了……</Content>
+        </Dialog>
+        <Dialog ID="68" Model="乘客2">
+          <Teller>乘客2</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_people2</VoiceFile>
+          <Content>這到底是個什麼鬼地方啊。</Content>
+        </Dialog>
+        <Dialog ID="69" Model="汤咪">
+          <Teller>湯咪</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_tommy6</VoiceFile>
+          <Content>連安全帶都解不開……</Content>
+        </Dialog>
+        <Dialog ID="70" Model="玛丽">
+          <Teller>瑪麗</Teller>
+          <Title>乘客</Title>
+          <VoiceFile>ch3_Molar_ep1_merry7</VoiceFile>
+          <Content>湯咪……很快就會沒事的……對不起啊，都怪我，非要坐WARP……</Content>
+        </Dialog>
+        <Dialog ID="71" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika12</VoiceFile>
+          <Content>看車裡的情況，列車好像還在運行……</Content>
+        </Dialog>
+        <Dialog ID="72" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga20</VoiceFile>
+          <Content>喂！你們，把傢伙掏出來。我要把這破安全帶割開。</Content>
+        </Dialog>
+        <Dialog ID="73" Model="NONE">
+          <Teller>NONE</Teller>
+          <Title>NONE</Title>
+          <Content>- 31小時過去 -</Content>
+        </Dialog>
+        <Dialog ID="74" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga21</VoiceFile>
+          <Content>要瘋了！300多號人被困在這……外面居然一點措施都沒有嗎？</Content>
+        </Dialog>
+        <Dialog ID="75" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain18</VoiceFile>
+          <Content>車裡的氣氛不太對勁，大家都莫名變得情緒化了。</Content>
+        </Dialog>
+        <Dialog ID="76" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika13</VoiceFile>
+          <Content>更奇怪的是，已經過去31個小時了，我們卻一點都不渴，一點都不餓。</Content>
+        </Dialog>
+        <Dialog ID="77" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga22</VoiceFile>
+          <Content>……這破門，連道劃痕都留不下。</Content>
+        </Dialog>
+        <Dialog ID="78" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain19</VoiceFile>
+          <Content>看來我們是真被徹底困住了……沒辦法，只能等著了。</Content>
+        </Dialog>
+        <Dialog ID="79" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika14</VoiceFile>
+          <Content>其他乘客好像也有點兒不正常了。</Content>
+        </Dialog>
+        <Dialog ID="80" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga23</VoiceFile>
+          <Content>……喂，咱們來賭一把吧。</Content>
+        </Dialog>
+        <Dialog ID="81" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain20</VoiceFile>
+          <Content>您這又是突然唱哪出？</Content>
+        </Dialog>
+        <Dialog ID="82" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga24</VoiceFile>
+          <Content>我是說，咱們試試這個。</Content>
+        </Dialog>
+        <Dialog ID="83" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika15</VoiceFile>
+          <Content>邀請函……？</Content>
+        </Dialog>
+        <Dialog ID="84" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga25</VoiceFile>
+          <Content>是從繆那兒拿到的，沒想到會在這種時候派上用場。</Content>
+        </Dialog>
+        <Dialog ID="85" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain21</VoiceFile>
+          <Content>筆給您。不管用什麼辦法，我也想先離開這裡。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="86" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland1</VoiceFile>
+          <Content>居然發生了WARP故障。這要是傳出去了，W公司估計會相當頭疼吧。</Content>
+        </Dialog>
+        <Dialog ID="87" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela1</VoiceFile>
+          <Content>原本應該10秒就能到吧？</Content>
+        </Dialog>
+        <Dialog ID="88" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland2</VoiceFile>
+          <Content>沒錯。W公司用奇點技術打造的WARP列車，不管目的地有多遠，都能在10秒內抵達。但這回都不是30秒了……居然拖到30多個小時，這就很致命了。</Content>
+        </Dialog>
+        <Dialog ID="89" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela2</VoiceFile>
+          <Content>看來所謂的奇點，也會出故障呢。</Content>
+        </Dialog>
+        <Dialog ID="90" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland3</VoiceFile>
+          <Content>果然這世上不存在什麼完美的技術啊。</Content>
+        </Dialog>
+        <Dialog ID="91" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela3</VoiceFile>
+          <Content>話說回來，說不定很快就會見到一個意想不到的傢伙。</Content>
+        </Dialog>
+        <Dialog ID="92" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland4</VoiceFile>
+          <Content>怎麼，你在那家事務所有熟人？</Content>
+        </Dialog>
+        <Dialog ID="93" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela4</VoiceFile>
+          <Content>沒有。</Content>
+        </Dialog>
+        <Dialog ID="94" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland5</VoiceFile>
+          <Content>那就是那個兔子隊隊長，繆？</Content>
+        </Dialog>
+        <Dialog ID="95" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela5</VoiceFile>
+          <Content>沒錯。</Content>
+        </Dialog>
+        <Dialog ID="96" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland6</VoiceFile>
+          <Content>嚯……居然和R公司的隊長級人物有交情。</Content>
+        </Dialog>
+        <Dialog ID="97" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland7</VoiceFile>
+          <Content>那個奧爾佳也是，你也是，手腕相當了得啊。</Content>
+        </Dialog>
+        <Dialog ID="98" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela6</VoiceFile>
+          <Content>不過要是真見到了，場面恐怕不會太好看。</Content>
+        </Dialog>
+        <Dialog ID="99" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland8</VoiceFile>
+          <Content>啥啊，原來你們交情並不好？不過也是，我估摸著也是這樣。</Content>
+        </Dialog>
+        <Dialog ID="100" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela7</VoiceFile>
+          <Content>你在期待些什麼？你以為會有人能和我笑著敘舊嗎？</Content>
+        </Dialog>
+        <Dialog ID="101" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland9</VoiceFile>
+          <Content>我也只是想著萬一呢。R公司那幫傢伙，跟收尾人本質上就不一樣。</Content>
+        </Dialog>
+        <Dialog ID="102" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland10</VoiceFile>
+          <Content>雖然他們表面上幹的活跟收尾人差不多，但處理工作的規模和心態可完全不一樣。</Content>
+        </Dialog>
+        <Dialog ID="103" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela8</VoiceFile>
+          <Content>既然是片翼，自然也該有相應的本事。</Content>
+        </Dialog>
+        <Dialog ID="104" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland11</VoiceFile>
+          <Content>您倒是挺從容的。</Content>
+        </Dialog>
+      </Place>
+      <Place>
+        <PlaceName>地點：圖書館入口</PlaceName>
+        <Dialog ID="105" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga26</VoiceFile>
+          <Content>哎呀～這才是瞬間移動吧？</Content>
+        </Dialog>
+        <Dialog ID="106" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga27</VoiceFile>
+          <Content>這不比W公司那破奇點快多了，也靠譜多了。</Content>
+        </Dialog>
+        <Dialog ID="107" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain22</VoiceFile>
+          <Content>這麼稀裡糊塗地辦事真的沒問題嗎？您不是說那封邀請函是從R公司那邊拿到的嗎。</Content>
+        </Dialog>
+        <Dialog ID="108" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga28</VoiceFile>
+          <Content>美香，快把這傢伙的嘴堵上。再聽他唸下去我怕是要當場吐了。</Content>
+        </Dialog>
+        <Dialog ID="109" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika16</VoiceFile>
+          <Content>雷恩說的其實也沒錯，我們確實應該更加謹慎點。</Content>
+        </Dialog>
+        <Dialog ID="110" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga29</VoiceFile>
+          <Content>是是～都沒人站我這邊啊。</Content>
+        </Dialog>
+        <Dialog ID="111" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga30</VoiceFile>
+          <Content>要不是老娘判斷得準，咱們現在還逃不出那破車呢。</Content>
+        </Dialog>
+        <Dialog ID="112" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela9</VoiceFile>
+          <Content>各位來賓，歡迎你們的到來。</Content>
+        </Dialog>
+        <Dialog ID="113" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga31</VoiceFile>
+          <Content>我也挺高興見到你的～</Content>
+        </Dialog>
+        <Dialog ID="114" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain23</VoiceFile>
+          <Content>實在抱歉。我們現在還有點沒緩過來，而且這位還沒醒酒……</Content>
+        </Dialog>
+        <Dialog ID="115" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela10</VoiceFile>
+          <Content>我能理解。我已經習慣應付成天泡在酒罐子裡的人了。</Content>
+        </Dialog>
+        <Dialog ID="116" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga32</VoiceFile>
+          <Content>你知道那輛破車裡到底發生什麼事了嗎？</Content>
+        </Dialog>
+        <Dialog ID="117" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela11</VoiceFile>
+          <Content>我只知道你們是受邀前來圖書館的來賓，僅此而已。</Content>
+        </Dialog>
+        <Dialog ID="118" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga33</VoiceFile>
+          <Content>跟從繆那兒聽來的還不太一樣，你這態度還挺好的嘛？</Content>
+        </Dialog>
+        <Dialog ID="119" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika17</VoiceFile>
+          <Content>您認識她嗎？</Content>
+        </Dialog>
+        <Dialog ID="120" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga34</VoiceFile>
+          <Content>咱們接的這趟委託，本來就是為了打探下L公司和圖書館之間的關係。</Content>
+        </Dialog>
+        <Dialog ID="121" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela12</VoiceFile>
+          <Content>所以才會對我有所耳聞啊。</Content>
+        </Dialog>
+        <Dialog ID="122" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga35</VoiceFile>
+          <Content>而且啊，這傢伙不是人類哦～？是機器。</Content>
+        </Dialog>
+        <Dialog ID="123" Model="美香">
+          <Teller>美香</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_mika18</VoiceFile>
+          <Content>您別故意挑事了，咱們照著邀請函上寫的，拿了東西就走吧。</Content>
+        </Dialog>
+        <Dialog ID="124" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga36</VoiceFile>
+          <Content>我就直接問了。圖書館和L公司是什麼關係，你心裡清楚吧？</Content>
+        </Dialog>
+        <Dialog ID="125" Model="奥尔佳">
+          <Teller>奧爾佳</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_olga37</VoiceFile>
+          <Content>繆可是跟我說……既然你在圖書館裡，這兒就肯定跟L公司脫不了干係。</Content>
+        </Dialog>
+        <Dialog ID="126" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela13</VoiceFile>
+          <Content>……還是通過書籍來確認更加妥當吧？</Content>
+        </Dialog>
+        <Dialog ID="127" Model="雷恩">
+          <Teller>雷恩</Teller>
+          <Title>臼齒事務所</Title>
+          <VoiceFile>ch3_Molar_ep1_rain24</VoiceFile>
+          <Content>實在抱歉。我們這就進去。</Content>
+        </Dialog>
+        <Dialog ID="128" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela14</VoiceFile>
+          <Content>願您找到屬於自己的書。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>에피소드1-종료</EpisodeName>
+      <Place>
+        <PlaceName>地點：圖書館內</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland12</VoiceFile>
+          <Content>你能猜到R公司為什麼會盯上這裡嗎？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela15</VoiceFile>
+          <Content>L公司一夜之間徹底蒸發，R公司也一夜之間失去了主要客戶……他們肯定會想好好調查清楚吧。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland13</VoiceFile>
+          <Content>R公司的主要客戶啊……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland14</VoiceFile>
+          <Content>確實，L公司和它的巢本身在武裝力量上沒什麼特別的。能以整個巢為單位動用R公司，那確實是相當重要的客戶。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela16</VoiceFile>
+          <Content>而且它們還是合作關係。R公司所使用的全部能源，都是由L公司供應的。W公司的能源也是如此。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland15</VoiceFile>
+          <Content>也就是三個翼勾搭在一塊了啊。有錢人抱團把好處全佔了，錢自然就流不到下面去了。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>圖書館館長</Title>
+          <VoiceFile>ch3_Molar_ep1_angela17</VoiceFile>
+          <Content>衝我抱怨也沒用。我當時也只是聽命行事。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>羅蘭</Teller>
+          <Title>侍從</Title>
+          <VoiceFile>ch3_Molar_ep1_roland16</VoiceFile>
+          <Content>也是。不管是在翼還是後巷，被僱的都只能被上頭呼來喝去，叫你幹啥就得幹啥。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

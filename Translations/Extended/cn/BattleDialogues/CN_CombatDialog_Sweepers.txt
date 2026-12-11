@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Sweepers</GroupName>
+  <Character ID="Anton">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">清扫……要开始了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不能停下……继续……向前……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">这里……似乎不是什么……好地方……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这下……家人们……都能……好好进食了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">邻居们……可得振作起来……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">得赶紧把……该做的事……做完……还剩……那么多呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不管身边……谁倒下了……都要继续前进……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我还……撑得住……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">吃不了……已经……变成书了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好久没有……在清扫时间之外……清扫了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">只要把……眼前的东西……清扫干净……就好……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Valerie">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">各位邻居，出发前都加满燃料了吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">只要家人齐心协力，再大的难关也能挺过去。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">哪怕只是为了孩子们，我们也必须在这里拿到那种叫“书”的东西。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">把掉在那里的书回收起来吧。母亲一定会很高兴的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">各位邻居……还请……多加小心……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">为了留在村里的家人，我们绝不能停下脚步。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">必须先把眼前的阻碍都清扫干净。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有位邻居死了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">不过是像往常一样进食。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">融化不了。看来并不是人类。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">各位，再稍微加把劲。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lyla">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">有家人和邻居们在身边，很安心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我们得把这件事解决好，免得母亲大发雷霆。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">赶紧清扫完离开吧，我们还得为今晚的清扫做准备。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这本书一定能帮到在L公司负责清扫的邻居们。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">但愿大家都能……平安完成工作……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">清扫时不会顾及周围。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不用担心剩下的邻居和家人。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">现在不是计较这些的时候，清扫还得继续。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">还没来得及融化，就变成书了啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">不要紧，伤得不重。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">要清理的东西还堆积如山。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="sweepers">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">一切都是为了母亲和家人……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">要清扫的东西似乎并不比后巷多。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我们只管做好清扫工作。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">家人的力量不是坏事……是好事……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">只要把那本书收起来就行了吗？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">回去吧。该为夜晚做准备了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">对不起……各位邻居……</BattleDialog>
+      <BattleDialog ID="DEATH_1">没能完成清扫……</BattleDialog>
+      <BattleDialog ID="DEATH_2">家人们还在等着……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">还能继续清扫。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">没关系，燃料还剩一些。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">必须继续前进。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">还没来得及融化，就变成书了啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">不要紧，伤得不重。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">要清理的东西还堆积如山。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

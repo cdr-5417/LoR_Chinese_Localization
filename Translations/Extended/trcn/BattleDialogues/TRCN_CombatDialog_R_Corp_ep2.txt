@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>r_corp_ep2</GroupName>
+  <Character ID="R_Corp_Rudolph_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">馴鹿們，速戰速決吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不是已經經歷過一次了嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">戰法一眼就能看透。一口氣搞定了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這次要是再落入下風，可就危險了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">快撐不住了……得趕緊結束……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">說到底，都是精神力的較量……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">看來是以為這次還會和上次一樣，才掉以輕心了呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">馴鹿們，就差一點了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">抓緊時間！拖得越久對我們越不利。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Reindeer_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">唉……又得出擊啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這次應該能徹底壓制住他們了吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">慌也沒用，我們別無選擇。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">算了，為了活命，也只能拼一把了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">一口氣做個了結吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">剛才要是再拖一會兒，可就危險了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這樣就能不被撲殺了嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">誰知道呢。上頭自會有安排吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">魯道夫隊長，我們這就回去嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">還以為這次能贏的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">希望剩下的傢伙們……堅持住……</BattleDialog>
+      <BattleDialog ID="DEATH_2">這下真要徹底完了嗎……？</BattleDialog>
+      <BattleDialog ID="DEATH_3">……怎麼可能贏得了這幫怪物……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">必須撐住……大家都得撐住。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">上次好像也是變成這副局面了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">明明知道不能急躁……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">這股力量……到底是從哪兒來的……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">再好的武器，不會用也是白搭。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">暫時還沒問題，我會繼續戰鬥的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……快撐不住了。必須儘快解決……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">其他傢伙好像也漸漸累了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這次一定要活著出去！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">盡情大鬧一場，就是我們現在的任務！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">要胡思亂想，也等打倒那幫傢伙再說！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哈哈！他們這是太小瞧我們，大意了啊！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">還剩幾隻？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">再碰上這幫傢伙，還是這麼難對付啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">糟了！這下被踩得夠慘啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">拿力量碾過去，什麼技巧都是白搭！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">只管猛衝，自然就能撞出一條路來！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">當如犀角，獨自前行！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rhinoceros_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">毫不猶豫，果斷出擊！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不管什麼敵人，都只會被犀牛踩在腳下碾得粉碎！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">先把哪個傢伙碾平好呢！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">沒有什麼能擋住犀牛的去路！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">隊長，咱們直接動手嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我們贏了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">以為這次也能贏嗎？真可惜啊！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">這樣一來，撲殺的事總算能暫時緩一緩了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">真是群有趣的傢伙！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">這種程度，我們可不會屈服……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">……咳呃……必須撐住……！</BattleDialog>
+      <BattleDialog ID="DEATH_2">我絕不會就這麼倒下……！</BattleDialog>
+      <BattleDialog ID="DEATH_3">該死……結果還是一樣啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">剛才要是稍有閃失，倒下的就是我了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">早就司空見慣了！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">希望不會害得整支隊伍覆沒！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">管不了那麼多！我還有任務在身！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">這身板也太脆了！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">那種攻擊根本沒用！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">一切還沒結束！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">居然敢擋我的路……真是不自量力！哈哈！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">兔子們！不想再輸的話就拼盡全力！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">再見到我們感覺如何啊？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這次我會把你們全都啃光。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這頓飯吃得很滿意。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">呼～好累，累死了。差不多該回去了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">有隻兔子掛了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這幫瘋子……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">加大火力！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">還有一大片草等著我們去吃呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">真以為我還會中同一招？做夢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">把剩下的草啃乾淨就回去吧！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_Meet_Gebura_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">又見面了呢。再次見到我感覺如何啊？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">是啊，過去終究只是過去。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">兔子們，把耳朵豎起來，集中精神。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……照老樣子來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有隻兔子掛了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">堂堂殷紅迷霧的手下……居然弱成這樣。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我也不是一直在混日子啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">讓你見識見識，吃過一次虧的兔子有多狠！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Gebura_Meet_Myo_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……你還指望我怎麼回答？很高興見到你嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">本來也沒道理會輸……回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">該死……不過，結果還是得認。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">都贏過一次了，這次也肯定能行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">振作點，戰鬥還沒結束。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">你們也不想讓那傢伙的犧牲白費吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">我們沒理由會輸。都給我沉住氣。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT"/>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……你想去哪兒？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rabbit_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">把他們啃光吧！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">又該把這片草地翻個底朝天了！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">準備好飽餐一頓了嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">這次可不一樣了！兔子們正餓著肚子呢。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">決定勝負的還得是火力！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">哈哈！最後贏的果然是我們兔子！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">沒草吃了嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">回去咯，兔子們！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">啊哈哈……再這麼下去，真要死在這兒了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">光靠兔子真的能擺平嗎？</BattleDialog>
+      <BattleDialog ID="DEATH_2">大家都會死的……</BattleDialog>
+      <BattleDialog ID="DEATH_3">這任務本身就很離譜了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">一群倒黴蛋。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這地方也是夠瘋的啊！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不會又要被踩成肉泥吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">好像有點危險啊？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">能吃的草越來越少了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我們一動真格，你們就只有捱打的份！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我還有餘力呢！要不要再快一點？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">隊長！敵人好像不剩多少了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……這是最後的機會了。集中精神。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">絕不能再敗一次。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">不想死，就給我拿出真本事來。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真沒用。根本沒做好準備。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">也該到此為止了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在可沒工夫分心顧及周圍，都明白吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……給我打起精神來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">快到關鍵時刻了……再堅持一下。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">別放鬆警戒！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">太拙劣了。真以為我還會中同一招？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">全力發起總攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">繼續猛攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">你們的慌亂都寫在臉上了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_Meet_Gebura_2_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">繆，別亂了陣腳。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……原來是昔日的殷紅迷霧。之前還真沒發現。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">也該到此為止了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在可沒工夫分心顧及周圍，都明白吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……給我打起精神來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">快到關鍵時刻了……再堅持一下。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">別放鬆警戒！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">太拙劣了。真以為我還會中同一招？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">全力發起總攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">繼續猛攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">你們的慌亂都寫在臉上了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rudolph_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這次要是再失敗……就沒有下次了吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……除了我們，其他隊伍都全滅了啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……這下真的要結束了嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這次要是再落入下風，可就危險了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">快撐不住了……得趕緊結束……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">說到底，都是精神力的較量……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">看來是以為這次還會和上次一樣，才掉以輕心了呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">馴鹿們，就差一點了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">抓緊時間！拖得越久對我們越不利。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Rudolph_2_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">沒錯，可不能見到熟面孔就動搖。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">沒想到會在這種地方遇上一位特色……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……這下真的要結束了嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這次要是再落入下風，可就危險了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">快撐不住了……得趕緊結束……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">說到底，都是精神力的較量……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">看來是以為這次還會和上次一樣，才掉以輕心了呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">馴鹿們，就差一點了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">抓緊時間！拖得越久對我們越不利。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">鬧到最後一刻吧！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">還好，至少我們還活著。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">居然又一次敗下陣來……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">謝謝你們陪我走到最後。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">再碰上這幫傢伙，還是這麼難對付啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">糟了！這下被踩得夠慘啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">拿力量碾過去，什麼技巧都是白搭！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">只管猛衝，自然就能撞出一條路來！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">當如犀角，獨自前行！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Maxim_2_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">能和殷紅迷霧一較高下，真是榮幸啊！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哈哈！原來我們已經變得這麼強了嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">居然又一次敗下陣來……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">謝謝你們陪我走到最後。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">再碰上這幫傢伙，還是這麼難對付啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">糟了！這下被踩得夠慘啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">拿力量碾過去，什麼技巧都是白搭！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">只管猛衝，自然就能撞出一條路來！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">當如犀角，獨自前行！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">唉……我不太喜歡這種乾巴巴的草。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這頓飯吃得很滿意。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">呼～好累，累死了。差不多該回去了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">咳……以後應該……再也沒機會啃草了吧。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……照老樣子來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">都到最後了，還真有點寂寞呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我是不會退縮的……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">這幫瘋子……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">加大火力！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">還有一大片草等著我們去吃呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">真以為我還會中同一招？做夢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">把剩下的草啃乾淨就回去吧！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Myo_Meet_Gebura_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">既然是最後一次，我會全力以赴的。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我們都全力以赴到了最後呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……死在英雄手裡的結局嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……照老樣子來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">都到最後了，還真有點兒寂寞呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我是不會退縮的……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">堂堂殷紅迷霧的手下……居然弱成這樣。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我也不是一直在混日子啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">讓你見識見識，吃過一次虧的兔子有多狠！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……謝了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……這是最後的機會了。集中精神。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">絕不能再敗一次。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">不想死，就給我拿出真本事來。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真沒用。根本沒做好準備。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">也該到此為止了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在可沒工夫分心顧及周圍，都明白吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……給我打起精神來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">快到關鍵時刻了……再堅持一下。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">別放鬆警戒！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">太拙劣了。真以為我還會中同一招？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">全力發起總攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">繼續猛攻！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">你們的慌亂都寫在臉上了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="R_Corp_Nicolai_2_Meet_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">繆，別亂了陣腳。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH"/>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT"/>
+  </Character>
+  <Character ID="R_Corp_Gebura_Meet_Myo_2_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">一起上也不會改變什麼。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">該死……不過，結果還是得認。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">都贏過一次了，這次也肯定能行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">振作點，戰鬥還沒結束。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">你們也不想讓那傢伙的犧牲白費吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">我們沒理由會輸。都給我沉住氣。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……這下真是最後一次了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1309011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309012">
+    <Name>昨日之約</Name>
+    <Desc>第2幕召喚4個複製助理司書的外形、屬性及戰鬥書頁的影子。所有影子被移除時進入下一階段。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309013">
+    <Name>魔法結界</Name>
+    <Desc>免疫異常狀態，不受反震傷害。（僅第一階段生效）</Desc>
+  </PassiveDesc>
+  
+  <!--2페이즈에 나옴-->
+  <PassiveDesc ID="1309014">
+    <Name>變得有趣起來了呢</Name>
+    <Desc>混亂抗性改變。每5幕使用群體攻擊書頁，受到的混亂傷害隨群體攻擊書頁未能造成傷害的次數增加。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1309021">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309022">
+    <Name>陰影</Name>
+    <Desc>擁有與其外形所模仿的司書相同的體力、混亂抗性、抗性及被動能力，使用該司書的戰鬥書頁。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309023">
+    <Name>我才是真的！！！</Name>
+    <Desc>每2幕使用強力戰鬥書頁。</Desc>
+  </PassiveDesc>
+  
+  
+</PassiveDescRoot>

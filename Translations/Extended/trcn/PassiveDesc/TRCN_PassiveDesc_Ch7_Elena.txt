@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- 엘레나 -->
+  <PassiveDesc ID="1308011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+
+  <!-- 주홍십자 -->
+  <PassiveDesc ID="1308021">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+
+</PassiveDescRoot>

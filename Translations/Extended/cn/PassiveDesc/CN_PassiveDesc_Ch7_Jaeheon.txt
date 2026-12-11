@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1307011">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307012">
+    <Name>人偶师</Name>
+    <Desc>在第1-4幕对人偶施加“人偶线”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307013">
+    <Name>断掉的线</Name>
+    <Desc>人偶没有人偶线或已死亡时，不使用操纵该人偶的书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307014">
+    <Name>守护人偶</Name>
+    <Desc>幕开始时获得“守护”和“混乱守护”，层数等于存活人偶数量与持有“人偶线”效果时死亡的人偶数量之和。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307001">
+    <Name>被操控的肉体</Name>
+    <Desc>不受情感等级增加速度骰子数量的效果影响。持有“人偶线”效果时死亡，2幕后以最大体力的50%复活。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307021">
+    <Name>吱吱吱吱嘎</Name>
+    <Desc>自身持有“人偶线”效果时，造成的混乱伤害量+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307031">
+    <Name>吱吱嘎……</Name>
+    <Desc>幕开始时，若自身持有“人偶线”效果，则获得1层“迅捷”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307041">
+    <Name>咯咯咯。咯咯。</Name>
+    <Desc>幕开始时，若自身持有“人偶线”效果，则获得1层“强壮”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1307051">
+    <Name>咔咯咯咯咯咯……</Name>
+    <Desc>幕开始时，若自身持有“人偶线”效果，则获得1层“强壮”、1层“忍耐”和1层“迅捷”。</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

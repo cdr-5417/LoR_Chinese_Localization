@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>2</GroupName>
+  <Character ID="Esther">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">闭上双眼，莫为无谓之物所动。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">各自坚守位置，防备敌方攻势。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我们时刻代行指令的意志。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……或许该去见见新的传令了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">指令总会指引我们走上正途。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">无从否认。毕竟，上面并未写明要我们取胜……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">被赋予意义而渴求生存之人，想必也早已做好了赴死的觉悟。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">为完成指令，即刻行动。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">纵是高悬的烈日，也终有西斜之时。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">记住，轻举妄动只会招致死亡。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">余下的人，继续将指令执行到底。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">无需辩解。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">你的命数到此为止。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……指令即将完成。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hubert">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">是命丧此地，还是保住性命，唯有指令知晓吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">……拖住敌人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">对方的实力深浅难以估量。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">根本不是对手啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">……下一道指令正在等着我们吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……对既定之事，我毫无怨言。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">既是指令注定的命数，又岂会心生不满。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">想来，这也是命中注定的结局吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">莫让眼前的变故夺走心神。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">既定的道路无从更改。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">我们的使命，必须完成。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">可笑。这便是你们凭自身意志换来的结果吗？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">一击毙命……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……相当棘手啊。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gloria">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">阳也太过分啦～居然只把我们派到这种地方来！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">今天也来执行指令吧～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">指令～总是会指引我们前往正确的地方呢。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">轻轻松松搞定啦～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">把这些书带走也写在指令里了吗～？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">很难过～但也没办法呢……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">落得那种下场，真可怜呀～</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">剩下的人也总得把指令执行完吧～？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">这也是对我们的考验吗～</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">真好奇我自己会迎来什么样的结局呢～</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">毕竟指令绝不会把我们引向歧途嘛～</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">你也和前面那个半吊子一样～有点笨拙呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我可没有恶意哦～这是指令的意志嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这道指令也快完成啦～</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Index(with Proxy)">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

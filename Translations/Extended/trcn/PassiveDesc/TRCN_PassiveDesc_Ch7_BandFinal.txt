@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- 아르갈리아 뒤틀림-->
+  <PassiveDesc ID="1410011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1410012">
+    <Name>殘響樂團的指揮</Name> 
+    <Desc>普魯托或伊蓮娜存在時，體力不會降至100以下。本次接待中每有1名其他殘響樂團成員死亡，速度骰子額外+1。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1410013">
+    <Name>高潮</Name>
+    <Desc>每4幕對所有殘響樂團成員施加「本舞臺每幕開始時獲得1層『強壯』和1層『忍耐』」能力。
+幕結束時，所有角色的情感等級增加2。</Desc>
+  </PassiveDesc>
+  
+  <!--더미-->
+  <PassiveDesc ID="1410014">
+    <Name>大結局</Name>
+    <Desc>不存在其他殘響樂團成員時，改變使用的書頁，完全恢復混亂抗性。</Desc>
+  </PassiveDesc>
+
+  <!-- 엘레나 뒤틀림-->
+  <PassiveDesc ID="1408011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1408012">
+    <Name>速度</Name>
+    <Desc>速度骰子槽+1，自第4幕起，額外增加1個速度骰子槽；若有敵方的情感等級不低於4級，則額外增加1個速度骰子槽
+不會因自身情感等級提升而增加速度骰子槽。</Desc>
+  </PassiveDesc>
+  
+  <!-- 플루토 뒤틀림 -->
+  <PassiveDesc ID="1409011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1409012">
+    <Name>不當</Name>
+    <Desc>每幕使用戰鬥書頁「不當的契約」</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1409013">
+    <Name>強烈陰影</Name>
+    <Desc>第2幕召喚影子。影子的書頁組複製自指定司書手中和牌堆內的戰鬥書頁（[出牌時立即觸發]書頁除外）。不存在指定司書時，複製其他隨機司書的戰鬥書頁。</Desc>
+  </PassiveDesc>
+  
+  
+  <PassiveDesc ID="1409021">
+    <Name>殘像</Name>
+    <Desc>幕結束時，若普魯托不存在則死亡</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1409022">
+    <Name>強烈陰影</Name>
+    <Desc>每幕使用影子的戰鬥書頁。所有骰子的威力+1</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

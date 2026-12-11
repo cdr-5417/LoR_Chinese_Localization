@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- elena -->
+  <BattleCardAbility ID="elenaStartBuf">
+    <Desc>[戰鬥開始時] 若目標為朱紅十字，則對其施加3層「強壯」與3層「守護」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaAtkBuf">
+    <Desc>[命中] 對其他全體友方施加3層「強壯」、3層「忍耐」</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionStrong">
+    <Desc>使用本書頁時，所有速度減少3點。</Desc>
+    <Desc>使用本書頁攻擊命中時，對另一名隨機敵人再次使用本書頁。（不會對已使用過的目標再次使用）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionDefense">
+    <Desc>幕結束時若本書頁至少剩餘1顆反擊骰子，則下一幕伊蓮娜不會被指定為戰鬥書頁的目標。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="powerUp2">
+    <Desc>[使用時] 本書頁所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="elenaAreaDice">
+    <Desc>[命中] 恢復等同於造成傷害量的體力</Desc>
+  </BattleCardAbility>
+  
+  <!-- 엘레나 뒤틀림-->
+  <BattleCardAbility ID="forbidrecovery2atk">
+    <Desc>[命中] 下一幕對目標施加2層「無法恢復」</Desc>
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

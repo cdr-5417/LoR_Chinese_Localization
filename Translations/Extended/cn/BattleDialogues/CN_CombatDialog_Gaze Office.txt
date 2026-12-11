@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Gaze Office</GroupName>
+  <Character ID="Alloc">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">花大价钱做的改造……也该派上用场了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">确实……这里的东西很难分析。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">在摸清敌人的动向之前，别贸然行事。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">跟平时不一样，这次难得拿到了实打实的情报。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">受损不严重吧？先检查一下身体状况。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我没想这么拖后腿的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">居然被钱迷了眼，落得这副下场……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">为了达成目标，绝不能停。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这样的损失可吃不消。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">那种攻击只是在浪费时间。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">已进入攻击范围。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这边不用担心，我已经拦下来了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Dalloc">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">小心点，还摸不清对方有多强。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">有空抱怨，不如给我好好看着前面。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">留意敌人的动向。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要是能借此找到点关于奇点的线索也好啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">虽然有几处受了点损伤……但不影响行动。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">受损太严重，已经到极限了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">视野在晃动……应该是摄像头出了什么故障……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">糟了……我身上受损的部位也越来越多了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">搞不好我们这边也会遭受重创。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">清理完毕，但战斗还没结束。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">敌人就在眼前，速战速决……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">净会碍事……让开。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Bono">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">这活儿到底值不值得干，我们得重新考虑一下了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">确定能拿到臼齿那帮家伙手里的情报吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">知道啦……我认真打总行了吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这种破书再怎么值钱……也不值得我们拼了命去打吧……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">真能拿到2亿眼？那这结果倒也不赖。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我只想赶紧离开这个鬼地方！！！</BattleDialog>
+      <BattleDialog ID="DEATH_1">该死，就不该来这种鬼地方……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">惹出这么多麻烦，自己倒先走了啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">全都疯了……怎么想都是在干蠢事。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">解决得这么勉强……可不是什么好事。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我特意做的更贵的改造手术，可不是白做的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我们这边也伤得不轻……不知道还能撑多久。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

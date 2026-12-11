@@ -1,0 +1,737 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Normal Enemies</GroupName>
+  <Character ID="Stray_Dogs">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這是從哪兒湊來的一幫臭魚爛蝦？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">大哥發話了，沒辦法，只能硬著頭皮上了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">來吧，正好活動活動筋骨。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">別磨磨唧唧的，趕緊放馬過來。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">都給我把大哥交代的書找出來，懂了嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">就為了幾張破紙，鬧出這麼大動靜？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">好想趕緊回去歇著。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">居然這麼輕鬆，簡直搞笑……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">就憑那兩條細腿，還能站得住才叫稀奇呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">沒意思，最好別讓我再碰見你們。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">哈……！真他媽憋屈……</BattleDialog>
+      <BattleDialog ID="DEATH_1">草……我可不想就這麼死了啊。</BattleDialog>
+      <BattleDialog ID="DEATH_2">媽的……少在那囂張……！</BattleDialog>
+      <BattleDialog ID="DEATH_3">那種打法根本就是耍賴吧！該死……該死！</BattleDialog>
+      <BattleDialog ID="DEATH_4">原來我才是那個蠢貨……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">你要是死了，我們說不定又得挨大哥一頓罵！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">都小心點！該死，這下更難辦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……行吧，只要死的不是老子就行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">算了，少了那種軟蛋，我們照樣能贏……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">看他就這麼走了，心裡還真不是滋味。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">一群軟腳蝦。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這就倒了啊，真沒勁。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">也不撒泡尿照照自己，瞎往上衝才會被打得這麼慘。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這就躺下睡大覺了？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">哈哈！你們真該看看剛才倒下那傢伙的表情！</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="lulu_friend1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">包在我身上吧～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">你是說那幫傢伙很強？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">想嚐嚐我這鐵錘的厲害嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">嘿～喲！雖然費了點勁，但還算應付得來！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">好嘞，這種貨色根本就是小菜一碟！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">只要把那些東西撿回去就行了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我……就要這麼死掉了嗎……？</BattleDialog>
+      <BattleDialog ID="DEATH_1">搞什麼啊……真是難看死了……</BattleDialog>
+      <BattleDialog ID="DEATH_2">煩死了……我可不能就這麼死在這兒！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我得再加把勁……才行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">到底該怎麼做……才能擺平這種局面……？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我可不想落得那種下場……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">好，趕緊把剩下的傢伙也解決掉吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">呀呼！剛才那一下怎麼樣？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這幫傢伙還真好對付呢！</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="lulu_friend2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">一個個穿得倒挺體面，怎麼全是些無聊透頂的傢伙？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">看我狠狠扎穿你們！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">只要能幫上忙就好！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">其他的書也能順手帶走嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">輕鬆輕鬆～這點小事不在話下！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">呼！剛才還真有點懸……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">對不起，沒能陪你們走到最後……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我……到底是為什麼要跑到這種地方來？</BattleDialog>
+      <BattleDialog ID="DEATH_2">我還以為憑我的本事應該沒問題呢……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">有點……害怕了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我才不會放在心上……我……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……我還以為大家一起上就能贏呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哎喲，這幫混蛋比想象中的要強啊！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">真是個幼稚的傢伙。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">手感不錯嘛？剩下的傢伙也趕緊放馬過來！</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Yun_Fixer2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不管怎麼說，先下手為強總歸佔便宜吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">好歹我也是有膽量踏進這地方的人呢～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這可比找貓有意思多了吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要是換成更強的傢伙來，你們怕是連一分鐘都撐不住吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不會吧，居然連我們都打不過？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">原來是一幫火候還差得遠的傢伙啊～</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……明明有人勸過我別來，早知道就該聽的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我本來還想往更高的地方爬呢。</BattleDialog>
+      <BattleDialog ID="DEATH_2">不甘心……真嚥不下這口氣。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">騙人的……吧……真的……死了？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">沒想到這地方這麼可怕……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">現在拔腿就跑，會不會更好一點？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哼，只是群軟柿子嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">有破綻～得罪啦！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">嘛……雖然是瞎貓碰上死耗子！</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Yun_Fixer1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">呃……雖然剛才誇下了海口，但總感覺情況不太妙啊……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哎呀，原來圖書館是這麼大的地方嗎……？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">看著比想象中要強啊……我們能贏吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">居然覺得我們連這麼簡單的活都幹不好，大家也太操心了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">害我白緊張一場……明明這麼輕易就搞定了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">這麼多書……說不定能拿到一大筆報酬呢！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……我……為什麼……為什麼會落得這種下場……</BattleDialog>
+      <BattleDialog ID="DEATH_1">到頭來，我還是沒爬上去啊。</BattleDialog>
+      <BattleDialog ID="DEATH_2">現在，我連睜開眼睛的力氣和意志都沒有了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">情況越來越危險了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……你們剛才也看到了嗎？書……居然……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">居然就這麼輕易結束了……真不敢相信。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">就憑這點本事，還想守住那些寶貝？哈哈！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">根本就不是我的對手嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我們幹這行可不是鬧著玩的。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Yun_Office">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">代表到底來不來啊……？真是的……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">先拖延一下時間吧……正面硬拼還是太嚇人了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">到底要我們撐到什麼時候啊……？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">打頭陣這種事根本不適合我啊……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">不過他說了馬上就到……我們先加把勁撐住吧……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">搞什麼啊，代表還沒來就解決了。真輕鬆！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我們只要拿上該拿的東西走人就行了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">在這種地方變成書的傢伙，也是夠丟人的！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">難、難道再往前走還有更強的傢伙……？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">現在可以回去了嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……我還以為……這次一定能行呢。</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……我想活下去啊……</BattleDialog>
+      <BattleDialog ID="DEATH_2">我居然栽了？……真丟人。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">沒時間猶豫了啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">身子骨不行的話，起碼得機靈點吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">重要的同伴死了……我該怎麼辦？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我也不是針對你們……對不住了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">……好，接下來該怎麼收拾那傢伙呢？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">只要發揮得好，說不定我們真能贏……？</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Zwei_Members">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">「您的盾牌」，Zwei。現在開始行動。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這點程度，還撐得住。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">有本事的話，就來突破試試。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">絕不後退……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">這種氛圍……不管什麼時候，都還是有些可怕啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">拿上書之後，儘快歸隊吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次的任務並不困難。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">辛苦了。這樣應該就夠了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">歸隊之後，要整理的東西恐怕要堆成山了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">以上，任務結束。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我拼死拼活爬到這一步，可不是為了落得這種下場……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……好想逃……</BattleDialog>
+      <BattleDialog ID="DEATH_2">……直到最後一刻，我也不會失了體面。</BattleDialog>
+      <BattleDialog ID="DEATH_3">以我的本事……還是力不從心啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">未能完成任務……非常抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">眼下必須專注於任務。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……請容我默哀片刻。您辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有人……死了。可即便如此，我們也必須繼續……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">雖然現在沒時間沉浸在悲傷裡……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">因為戰鬥還得繼續下去……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">您不原諒我也沒有關係。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">無論如何，您辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">您還需要更慎重些。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這只是任務而已。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">看來我已經盡到自己的本分了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Zwei_Member_Gray">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">「您的盾牌」，Zwei。為守護受託之物，現在開始行動。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">雖然有些緊張……但沒問題。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">防禦絕非逃避。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">拿上書之後，儘快歸隊吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次的任務並不困難。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">辛苦了。這樣應該就夠了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">歸隊之後，要整理的東西恐怕要堆成山了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">以上，任務結束。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我拼死拼活爬到這一步，可不是為了落得這種下場……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……好想逃……</BattleDialog>
+      <BattleDialog ID="DEATH_2">……直到最後一刻，我也不會失了體面。</BattleDialog>
+      <BattleDialog ID="DEATH_3">以我的本事……還是力不從心啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">未能完成任務……非常抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">眼下必須專注於任務。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……請容我默哀片刻。您辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有人……死了。可即便如此，我們也必須繼續……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">雖然現在沒時間沉浸在悲傷裡……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">因為戰鬥還得繼續下去……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">您不原諒我也沒有關係。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">無論如何，您辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">您還需要更慎重些。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這只是任務而已。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">看來我已經盡到自己的本分了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Zwei_Member_Yellow">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">「您的盾牌」，Zwei。現在出動！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我們一定能順利完成的！大家加油。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">圖書館真是個神奇的地方啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">拿上書之後，儘快歸隊吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次的任務並不困難。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">辛苦了。這樣應該就夠了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">歸隊之後，要整理的東西恐怕要堆成山了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">以上，任務結束。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我拼死拼活爬到這一步，可不是為了落得這種下場……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……好想逃……</BattleDialog>
+      <BattleDialog ID="DEATH_2">……直到最後一刻，我也不會失了體面。</BattleDialog>
+      <BattleDialog ID="DEATH_3">以我的本事……還是力不從心啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">未能完成任務……非常抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">眼下必須專注於任務。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……請容我默哀片刻。您辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有人……死了。可即便如此，我們也必須繼續……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">雖然現在沒時間沉浸在悲傷裡……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">因為戰鬥還得繼續下去……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">您不原諒我也沒有關係。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">無論如何，您辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">您還需要更慎重些。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這只是任務而已。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">看來我已經盡到自己的本分了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Zwei_Member_Orange">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">「您的盾牌」，Zwei……從現在起，我將認真應戰。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這地方，可疑的可不止一兩處……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">目前為止沒有大礙……我還能撐得住。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">拿上書之後，儘快歸隊吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次的任務並不困難。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">辛苦了。這樣應該就夠了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">歸隊之後，要整理的東西恐怕要堆成山了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">以上，任務結束。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我拼死拼活爬到這一步，可不是為了落得這種下場……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……好想逃……</BattleDialog>
+      <BattleDialog ID="DEATH_2">……直到最後一刻，我也不會失了體面。</BattleDialog>
+      <BattleDialog ID="DEATH_3">以我的本事……還是力不從心啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">未能完成任務……非常抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">眼下必須專注於任務。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……請容我默哀片刻。您辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有人……死了。可即便如此，我們也必須繼續……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">雖然現在沒時間沉浸在悲傷裡……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">因為戰鬥還得繼續下去……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">您不原諒我也沒有關係。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">無論如何，您辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">您還需要更慎重些。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這只是任務而已。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">看來我已經盡到自己的本分了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hook_Office">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">被這玩意砸中應該挺疼的吧……想挨一下試試嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">好～可怕哦，嚇得我武器都快拿不穩了！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">還站得穩嗎？該不會是在發抖吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">挨一下試試嘛，心情會變好的哦。當然，是我的心情！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">該怎麼揍那傢伙呢……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哎～真正該宰的傢伙還沒出來吧？別告訴我就這啊～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">書這種東西，就算踩在腳底下，也提不起半點興致啊……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">真服了。我都還沒熱好身呢，怎麼就結束了？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">把書頁撕個粉碎會不會解氣一點？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">早知道是這麼無聊的地方，我才不來呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我怎麼能……栽在這種地方……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">哈哈！哈……捱了記狠的啊。</BattleDialog>
+      <BattleDialog ID="DEATH_2">我最討厭……疼了。該死……</BattleDialog>
+      <BattleDialog ID="DEATH_3">原來是群……硬茬子啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">怪我太大意了。可是，可是……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">嗯？剛才誰死了？可惜啊！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我就知道你會那樣死掉～</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">哎喲喂，這種程度就倒了……佩服啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">反正那傢伙跟我沒什麼關係，不是嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">太好了，這下能更放開手腳大鬧一場了！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哈哈！你們真該瞧瞧那傢伙剛才嚇得直哆嗦的蠢樣。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我剛才是不是該裝作捱了一拳比較好？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">剛才那下您該躲開的呀～嘛，反正已經翹辮子了，還能怎麼辦呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">我還以為是在打水氣球呢……我才輕輕碰了一下好嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">真沒勁～太無聊了。就沒有像樣點的傢伙嗎？</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Pierre_freinds">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">哎呀……下手輕點嘛。我可不喜歡疼。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這都是些什麼玩意兒？唔，看著倒像是食材……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">你就不好奇，拿這玩意兒劈下去，你肚子裡會流出些什麼來嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">全是一群嚇破了膽的小豬仔。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">今早才吃了三碗飯……口水都快流出來了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這麼軟糯的食材，肉質肯定也很柴吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">啊，真想快點回去吃口熱乎的肉。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">架打完了卻吃不著，像在看畫裡的餅一樣啊……肚子餓了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">跟後巷裡的食材比起來，倒是別有一番風味呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">明明打完架就該撕口肉吃、補補力氣的嘛……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">呃……沒想到我……反倒被料理了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">居然輸給這種貨色……太丟人了。</BattleDialog>
+      <BattleDialog ID="DEATH_2">變成書什麼的……真膈應，糟透了。</BattleDialog>
+      <BattleDialog ID="DEATH_3">呵……！看來我的火候還差得遠啊……</BattleDialog>
+      <BattleDialog ID="DEATH_4">沒機會把你們這幫傢伙切成片，還真有點不甘心啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">那傢伙死了啊。雖然我一點也不難過就是了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">真遺憾。你本來會是一份上好的食材。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">管他是不是自己人，能動食材的只有我！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">才挨那麼一下就躺了，真丟人。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">軟趴趴的傢伙可不好吃。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">不管是肉還是人崽子，總歸都有弱點。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">要是看不準食材的要害，反倒會被它亂蹬的蹄子踢中哦。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">希望下次再見時，你已經變成一塊更講究的肉了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">哎呀……真是塊軟爛的食材。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">還想再好好料理你一番的……真可惜。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Staff_Fixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不必擔心，對手看上去非常弱……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這種陰森恐怖的氛圍，實在是喜歡不起來啊……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">事已至此，還請多多關照了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">請放心，我會打準的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">我不會魯莽行事。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真是一場精彩的戰鬥。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">能以正當手段獲取這些東西，真是太好了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">雖然戰鬥已經結束，但以防萬一，還是小心為妙。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">雖說是我們贏了，但你們也辛苦了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">這次經歷還算不錯。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">都怪我實力不濟……非常抱歉。</BattleDialog>
+      <BattleDialog ID="DEATH_1">太低估敵人的實力了……</BattleDialog>
+      <BattleDialog ID="DEATH_2">看來，我的判斷完全錯了。</BattleDialog>
+      <BattleDialog ID="DEATH_3">我真是無地自容……</BattleDialog>
+      <BattleDialog ID="DEATH_4">甚至……都沒認清自己到底有多不中用啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">單憑我們幾個，真的能完成嗎……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我有些不知所措……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">到底該如何……應對這種局面？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">怎麼會這樣……以我們的實力還遠遠不夠嗎……？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">……抱歉。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我不想輸給任何人……！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">現在還不能掉以輕心。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">繼續這麼穩紮穩打下去，一定能贏。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">也不是什麼難事嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">敵人沒剩多少了，大家再加把勁吧。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Third_Rate_Fixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">唔，好麻煩啊……差不多意思一下得了～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">除了這個還有一堆活要幹呢……趕緊搞定吧～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這種傢伙還是得靠我們來攔吧……真麻煩。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">我們這邊情況也挺急的～趕緊開始吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">今天怎麼格外提不起勁呢……算了，活兒還是……好好幹吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">馬馬虎虎吧……不好也不壞的一戰。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">回去之後肯定還要接差不多的活。唉……真麻煩。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">跟其他委託比起來，這種程度算輕鬆的啦～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">書這玩意，隨便往懷裡揣幾本帶走就行。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">這些書，我們會拿去派上用場的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">丟人啊……居然要死在這種地方嗎……</BattleDialog>
+      <BattleDialog ID="DEATH_1">早知道，臨走前跟人好好道個別了。</BattleDialog>
+      <BattleDialog ID="DEATH_2">明明一直都在拼命討生活……該死……</BattleDialog>
+      <BattleDialog ID="DEATH_3">這麼多年的努力，全泡湯了啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">就這麼結束了嗎……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">嘛……你也算是幹得挺不錯的了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……不覺得情況越來越危險了嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">倒也不怎麼驚訝，也不怎麼難過。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">現在，打倒敵人才是最要緊的……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">大概是早就見怪不怪了吧，心裡居然這麼平靜。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">早點退下不就好了，弄得這麼麻煩……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">給了你逃跑的機會，還非要硬撐……活該。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">弱成這樣，也是一點懸念都沒有。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這傢伙……只有體力好得要命……累死我了～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">到底還剩多少啊……？呼……有夠煩人的。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="AX">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這斧頭劈下去的手感超棒～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">那幫流鼻涕的小鬼手裡，能有什麼好搶的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">看你們這樣子，連我這一斧都架不住吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">把這些小毛孩一個個全劈翻吧～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">這股血腥味……氣氛挺不錯的嘛～</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">贏得一點成就感都沒有啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">你們真是傳聞裡那幫很厲害的傢伙嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">贏得真痛快，都忍不住想哼兩句了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">你們該不會是什麼送書的慈善組織……之類的吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">雖然對那些變成書的傢伙有點過意不去，但這也沒辦法嘛！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">媽的……這算什麼事啊……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">不可能……你們肯定耍了什麼卑鄙手段……！</BattleDialog>
+      <BattleDialog ID="DEATH_2">不對……我、我怎麼可能會輸……</BattleDialog>
+      <BattleDialog ID="DEATH_3">我居然栽在這種傢伙手裡？這一定是在做夢……</BattleDialog>
+      <BattleDialog ID="DEATH_4">不把那幫傢伙全砸個稀巴爛，我絕不能死！！！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這幫瘋子……看我把你們一個個全收拾掉。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">大、大哥……是誰幹的？到底是誰殺了他！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">看著朋友倒下，心裡還真有點～不是滋味呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">總不能讓我替他挨那一下吧，真服了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">要是我能再快點解決掉對手就好了……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">就這點三腳貓功夫也敢來找茬？我都替你害臊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這副病懨懨的樣子，還想守護什麼啊？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">果然還是結結實實劈上一斧子最痛快。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">怎麼跟張紙似的，一下就飛出去了？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">收拾這幫煩人的傢伙，也不是什麼難事嘛。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Hook+Pierre_Hook">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這人手裡拿的傢伙事兒也挺帥的嘛？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">總覺得咱們會很合得來呢，朋友？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">被這玩意砸中應該挺疼的吧……要不要一塊揍他們試試？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">你也喜歡把人砸趴下嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">唔？你說我也能變成肉？那還挺新鮮啊！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哎呀，跟這麼合得來的朋友搭夥，幹起活來就是順手啊！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">23區後巷啊……你們那套想法還挺對我胃口的！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">除了我們幫派的人，居然還有這麼合拍的傢伙……真稀奇？！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">把書頁撕個粉碎會不會解氣一點？咱們一塊撕吧！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我怎麼能……栽在這種地方……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">哈哈！哈……捱了記狠的啊。</BattleDialog>
+      <BattleDialog ID="DEATH_2">我最討厭……疼了。該死……</BattleDialog>
+      <BattleDialog ID="DEATH_3">原來是群……硬茬子啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">都怪我太大意了。可是，可是……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">嘖……還以為是個厲害角色，結果完全是紙糊的嘛！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">只是看著厲害而已嗎……真可惜～</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">明明看著還挺耐揍的呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">這就叫希望越大，失望越大嗎～</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">嘛，反正那傢伙跟我也沒什麼關係，不是嗎？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">配合得天衣無縫啊！要不要擊個掌？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">一起撕個稀巴爛吧！管它是書還是別的什麼玩意兒。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">肢解鮮肉啊……我還挺想試試呢！</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Hook+Pierre_Pierre">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">雖然是湊巧碰上的……但總感覺咱們會很合得來呢？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">一起三兩下解決掉吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">你也喜歡幹這種事嗎？這愛好相當不錯嘛。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">總感覺咱們能把這裡殺穿呢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">你身上也有股誘人的香味呢？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">吊鉤事務所是吧……連名字都很合我意呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">今天這架打得真痛快。年紀輕輕的，身手倒挺不賴。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">還沒盡興呢……乾脆去找點新食材吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">不管撕什麼，都得再多撕碎一點才夠解氣啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">呃……沒想到我……反倒被料理了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">居然輸給這種貨色……太丟人了。</BattleDialog>
+      <BattleDialog ID="DEATH_2">變成書什麼的……真膈應，糟透了。</BattleDialog>
+      <BattleDialog ID="DEATH_3">呵……！看來我的火候還差得遠啊……</BattleDialog>
+      <BattleDialog ID="DEATH_4">沒機會把你們這幫傢伙切成片，還真有點不甘心啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">那傢伙死了啊。我明明還挺中意他的呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">啊……還以為好不容易遇到個合得來的搭檔呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">雖然有些遺憾，但這也說明他就這點水平，才會栽在這種貨色手裡。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">放心吧，我會把他們統統宰了的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">那傢伙手裡的武器，明明看著還挺厲害的呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">好久沒跟人聯手幹活了……還挺興奮的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">下回我也換把大號鉤子之類的試試吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">沒想到我們居然能配合得這麼默契。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Fixers_Staff">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我非得和那種品行惡劣的人共事嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">只要您別礙事就好。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">哈啊……真是個沒有常識的人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">光會虛張聲勢的人，還能指望他打得好嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">那邊那位，我就當他不存在好了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我們的配合倒也沒那麼差。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我該拿的那份，我自己會去找。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">您表現得確實不錯，但希望我們不要再見面了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">到最後都……算了，反正以後也不會再見面了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">都怪我實力不濟……非常抱歉。</BattleDialog>
+      <BattleDialog ID="DEATH_1">太低估敵人的實力了……</BattleDialog>
+      <BattleDialog ID="DEATH_2">看來，我的判斷完全錯了。</BattleDialog>
+      <BattleDialog ID="DEATH_3">我真為自己感到羞恥……</BattleDialog>
+      <BattleDialog ID="DEATH_4">甚至……還沒認清自己那點可憐的實力。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">看您之前那副游刃有餘的樣子，我就知道會落得這般下場。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">搞什麼啊……？都誇下了海口，至少也得派上點用場吧！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">果然，還是不能放鬆警惕……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">沒關係，哪怕只剩我一個人……也能完成……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">誰讓您剛才那麼吊兒郎當的……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要不是那傢伙磨磨蹭蹭，戰鬥早該結束了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">明明能這麼快解決，為什麼非要慢吞吞地拖著呢？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">哈啊……隊友是那副德行，就只能我再多加把勁了。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="Fixers_Third">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">還以為只有對面是書呆子……沒想到咱們這邊也有一個啊！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">呵，真是的。論幹活我可比您強，您還是專心打您的架吧～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">活得那麼死板，人生可就太沒意思啦～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">咱們乾脆各走各的不行嗎？實在太合不來了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">哎喲……真麻煩。隨便意思意思得了，嗯？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">馬馬虎虎吧……算一場不好不壞的戰鬥？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">嗯……配合得還算湊合吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">咱們可千萬別再見面了，先生～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">明明是多虧了我才贏的～那傢伙卻完全沒意識到呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">丟人啊……居然要死在這種地方嗎……</BattleDialog>
+      <BattleDialog ID="DEATH_1">早知道，臨走前跟人好好道個別了。</BattleDialog>
+      <BattleDialog ID="DEATH_2">明明一直都在拼命討生活……該死……</BattleDialog>
+      <BattleDialog ID="DEATH_3">這麼多年的努力全都泡湯了啊。</BattleDialog>
+      <BattleDialog ID="DEATH_4">就這麼結束了嗎……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">滿腦子只知道死守規矩，才會落得那種下場哦～</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">反正不管是誰死，我都無所謂就是了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">明明是你這傢伙光會耍嘴皮子吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">剩下的我一個人就能搞定，放心去吧～</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">嗯……你也算是幹得挺不錯的了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">在耳邊嗡嗡個沒完，吵死了……你不催我也幹得好好的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">要懂得從容應對，才能像我這麼強哦～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這可不是什麼卑鄙手段，只是我的腦子比你稍微靈光那麼一點。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="AX+Dogs_AX">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不想一塊兒挨劈的話，就少在那逼逼叨叨了，狗朋友們～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">被這玩意砸中應該挺疼的吧……想挨一下試試嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">各位～搭夥不就是為了互相幫忙嘛，幹嘛擺出一副臭臉呀？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">好好幹啊？你們也不想死在這兒吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">嘛，這幫狗崽子倒也有兩下子嘛～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">看來他們到最後都看我們不順眼呢？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">算了，我們拿上自己那份走人就行。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">多虧有我們幫忙才打贏的，現在總能給個笑臉了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">媽的……這算什麼事啊……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">不可能……你們肯定耍了什麼卑鄙手段……！</BattleDialog>
+      <BattleDialog ID="DEATH_2">不對……我、我怎麼可能會輸……</BattleDialog>
+      <BattleDialog ID="DEATH_3">我居然栽在那種小鬼手裡？這一定是在做夢……</BattleDialog>
+      <BattleDialog ID="DEATH_4">不把那幫傢伙全砸個稀巴爛，我絕不能死！！！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">這幫瘋子……看我把你們一個個全收拾掉。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">大、大哥……是誰幹的？到底是誰殺了他！</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">看著朋友倒下，心裡還真有點～不是滋味呢。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">總不能讓我替他挨那一下吧，真是的。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">要是我能再快點解決掉對手就好了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">沒想到這傢伙居然這麼一下就倒了！</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_6">一群可憐蟲，才這點程度就翹辮子啦～</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_7">哈啊……這幫手還不如不要呢。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_8">我要跑嗎？還是說，現在才想跑，已經太晚了……？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_9">對嘛～我就知道那傢伙會那樣死掉。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">再這麼下去，敵人可要被我一個人包圓嘍，狗朋友～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">看吧！論揍人，我可比那群光會發牢騷的混蛋強多了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">根本就是我一個人在暴揍對面嘛～</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+  <Character ID="AX+Dogs_Dogs">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">居然跟這種瘋子一夥……真他媽噁心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不是說大哥們就在這裡嗎……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">一幫投機取巧的傢伙，居然不靠拳頭靠武器。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">沒有那些混蛋，我們照樣能贏。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">你們肯定知道大哥們去哪兒了吧？快說！！！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">呵，不值一提的貨色。大哥們！我們這就過去。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這是最後一次找別人幫忙了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">就這幫弱雞，還想搞出什麼名堂來。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">那幫混蛋到最後還在廢話連篇，都給我閉上狗嘴歇著吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">哈……！真他媽憋屈……</BattleDialog>
+      <BattleDialog ID="DEATH_1">草……我可不想就這麼死了啊。</BattleDialog>
+      <BattleDialog ID="DEATH_2">媽的……少在那囂張……！</BattleDialog>
+      <BattleDialog ID="DEATH_3">那種打法根本就是耍賴吧！該死……該死！</BattleDialog>
+      <BattleDialog ID="DEATH_4">原來我才是那個蠢貨……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">哈啊……那個一點忙都幫不上的廢物……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">這種弱雞到底跑進來幹什麼？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">結果就是個光會耍嘴皮子的混蛋嘛。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">該死的傢伙，自然會先走一步。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">反正本來就是個礙手礙腳的傢伙。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">你要是死了，我們說不定又得挨大哥一頓罵！</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_6">都小心點！該死，這下更難辦了。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_7">……行吧，只要死的不是老子就行。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_8">算了，少了那種軟蛋，我們照樣能贏……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_9">看他就這麼走了，心裡還真不是滋味。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">與其指望那幫怪胎，還不如我自己趕緊把對手收拾掉。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">那種臭顯擺的混蛋說的話，絕對不能信。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">那幫傢伙幫不上一點忙……搞得好像就我一個人在打一樣。</BattleDialog>
+    </Type>
+    <Type ID="ENCOUNTERS_OPPONENT"/>
+  </Character>
+</BattleDialogRoot>

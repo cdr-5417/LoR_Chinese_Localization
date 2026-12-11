@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703701">
+      <LocalizedName>攻击命令</LocalizedName>
+      <Ability>[战斗开始时] 下一幕对体力最低的司书施加“红色标记”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703702">
+      <LocalizedName>休想得逞</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 本幕对目标施加1层“虚弱”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 本幕对目标施加1层“解除武装”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703703">
+      <LocalizedName>推开</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703704">
+      <LocalizedName>无力化</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703705">
+      <LocalizedName>人偶线</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 下一幕人偶的“人偶线”减少1层</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703706">
+      <LocalizedName>纤细人偶线</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[拼点失败] 下一幕迅捷人偶的“人偶线”减少1层</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703707">
+      <LocalizedName>强韧人偶线</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 下一幕沉重人偶的“人偶线”减少1层</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703708">
+      <LocalizedName>特殊人偶线</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[拼点失败] 下一幕安吉丽卡人偶的“人偶线”减少1层</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703709">
+      <LocalizedName>拘束之线</LocalizedName>
+      <Ability>[使用时] 下一幕对所有人偶施加1层“人偶线”</Ability>
+      <Behaviour ID="0">[命中] 下一幕对目标施加1层“束缚”</Behaviour>     
+      <Behaviour ID="1">[命中] 下一幕对目标施加1层“束缚”</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703710">
+      <LocalizedName>嘎吱吱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703711">
+      <LocalizedName>吱嘎</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703712">
+      <LocalizedName>提线木偶</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703713">
+      <LocalizedName>自动移动</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703714">
+      <LocalizedName>人偶盾</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703715">
+      <LocalizedName>受压迫的肉体</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703716">
+      <LocalizedName>厚重一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703717">
+      <LocalizedName>咯吱……</LocalizedName>
+      <Ability>[使用时] 恢复3点光芒，抽取1张书页</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703718">
+      <LocalizedName>咯……吱嘎……嘎</LocalizedName>
+      <Ability>[使用时] 恢复1点光芒，抽取1张书页</Ability>
+    </BattleCardDesc>
+     <BattleCardDesc ID="703719">
+      <LocalizedName>呃……咯吱吱……</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 摧毁目标的下一颗骰子</Behaviour>     
+    </BattleCardDesc>
+    <BattleCardDesc ID="703720">
+      <LocalizedName>人偶操控</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703721">
+      <LocalizedName>人偶操控</LocalizedName>
+      <Ability>若速度不低于5，则本书页所有骰子的威力+1</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703722">
+      <LocalizedName>人偶操控</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703723">
+      <LocalizedName>人偶操控</LocalizedName>
+      <Ability>若速度不低于5，则本书页所有骰子的威力+2</Ability>
+      <Behaviour ID="0">[命中] 对目标造成4点混乱伤害</Behaviour>     
+      <Behaviour ID="1">[命中] 对目标造成4点混乱伤害</Behaviour>     
+      <Behaviour ID="2">[命中] 对目标造成4点混乱伤害</Behaviour>     
+    </BattleCardDesc>
+
+  </cardDescList>
+</BattleCardDescRoot>

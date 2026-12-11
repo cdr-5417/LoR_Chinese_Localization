@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Dawn Office</GroupName>
+  <Character ID="Salvador">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">别以为这事就这么算了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">没想到身子骨这么虚的朋友还挺多啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">活到这把年纪，自然也积攒了不少经验。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">诸位的勇气，令我由衷敬佩。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">看来，今天的状态格外糟糕啊。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">尤娜，一直以来辛苦你了。事务所的事不必挂心，好好休息吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">我对余生已没什么留恋……唯独放心不下那个留下来的孩子。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">哎呀……菲利普，别逞强了，还是先行撤退吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">……没想到这把年纪了，还会再次尝到悲伤的滋味。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">还是太勉强了吗……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">你没必要和大家一同送命。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">你也累坏了吧，攻势越来越单调了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">胜利就在眼前了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">盯紧敌人的动向，自然能看穿下一步动作。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yuna">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">他们看着不太难对付，但再怎么说也是都市恶疾级的家伙……大家小心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">菲利普，别太勉强自己，在后面看准时机搭把手就行。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">趁对方还没发起攻势，我们先动手吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">顺利结束了呢。菲利普看着有些害怕，但表现得还挺不错的。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">菲利普和事务所就交给我……您安心休息吧，老爷子。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">希望那家伙一个人也能应付得来……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">……情况不妙，看准时机逃走吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">即便局势不利，我也会奋战到底……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">没关系，后面交给我，快逃吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">都是因为我实力不足吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">你的身手其实不差，只是没好好发挥出来。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">能否看清前后局势，有时也会左右胜负呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">就这点本事，可不是我的对手。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">再这么下去，我只会拖大家的后腿……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我可不能一直躲在前辈们身后啊……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">以我的本事……至少还能拖住他们吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我们也不是毫无损失……但，还是结果更重要吧。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……赢了又有什么意义呢。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">对不起……都怪我能力不足。可再这么下去……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">这么胆小，恐怕什么都做不成吧……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不对……不行……这完全超出预料了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这种情况怎么可能撑得下去啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">早知道这么危险，我根本就不会进来……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">能帮上忙，真是太好了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">这种时候，就该毫不犹豫地进攻……对吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">如果我不站出来，就什么都不会改变。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

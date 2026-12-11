@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1303011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1303012">
+    <Name>堅硬</Name>
+    <Desc>體力不會降至最大體力的30%以下。體力不高於40%時進入下一階段。</Desc>
+  </PassiveDesc>
+  
+  <!--2페이즈에 나옴-->
+  <PassiveDesc ID="1303013">
+    <Name>狂暴化</Name>
+    <Desc>階段開始時清除所有存活的肉塊，根據被清除肉塊的體力恢復體力。此外獲得1層「強壯」。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1303014">
+    <Name>再生細胞</Name>
+    <Desc>舞臺開始時獲得20層「抵抗」。此後每5幕解除自身所有異常狀態，獲得10層「抵抗」。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1303015">
+    <Name>鯊魚皮</Name>
+    <Desc>每幕獲得3層「守護」。自身持有「流血」時，受到的傷害量+3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1303016">
+    <Name>殘虐無道</Name>
+    <Desc>不會陷入混亂狀態，改為失去100點體力，並在下一幕獲得1層「強壯」。</Desc>
+  </PassiveDesc>
+
+  
+  <!--뒤틀림-->
+  <PassiveDesc ID="1403011">
+    <Name>庇護</Name>
+    <Desc>存活期間，對自身以外的友方施加1層「守護」和1層「混亂守護」。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403012">
+    <Name>消失的護盾</Name>
+    <Desc>死亡時，下一幕對全體友方施加5層「易損」。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403013">
+    <Name>傷口之痛</Name>
+    <Desc>若對方的「流血」不少於5層，則第一顆骰子獲得「易損+1」。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1403014">
+    <Name>皮膚恢復</Name>
+    <Desc>幕結束時，若本幕未被攻擊命中，則恢復10點體力，並在下一幕獲得1層「強壯」。</Desc>
+  </PassiveDesc>
+
+</PassiveDescRoot>

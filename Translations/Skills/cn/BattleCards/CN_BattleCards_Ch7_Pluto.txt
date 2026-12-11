@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703901">
+      <LocalizedName>自由契约</LocalizedName>
+      <Ability>[战斗开始时] 将战斗书页“自由契约书”加入目标手中（自由：费用随机决定，需使用特定费用的书页）</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703902">
+      <LocalizedName>增幅契约</LocalizedName>
+      <Ability>[战斗开始时] 将战斗书页“增幅契约书”加入目标手中（增幅：特定费用书页威力增加，其余书页威力减少）</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703903">
+      <LocalizedName>迅捷契约</LocalizedName>
+      <Ability>[战斗开始时] 将战斗书页“迅捷契约书”加入目标手中（迅捷：获得“迅捷”，必须进行拼点）</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703904">
+      <LocalizedName>力量契约</LocalizedName>
+      <Ability>[战斗开始时] 将战斗书页“力量契约书”加入目标手中（力量：获得“强壮”，只能使用攻击型骰子不超过1颗的书页）</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703905">
+      <LocalizedName>光之契约</LocalizedName>
+      <Ability>[战斗开始时] 将战斗书页“光之契约书”加入目标手中（光：光芒恢复至最大值，需消耗全部光芒）</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703906">
+      <LocalizedName>自由契约书</LocalizedName>
+      <Ability>[不会从手中消失] 持有本书页时，获得“契约：自由”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703907">
+      <LocalizedName>增幅契约书</LocalizedName>
+      <Ability>[不会从手中消失] 持有本书页时，获得“契约：增幅”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703908">
+      <LocalizedName>迅捷契约书</LocalizedName>
+      <Ability>[不会从手中消失] 持有本书页时，获得“契约：迅捷”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703909">
+      <LocalizedName>力量契约书</LocalizedName>
+      <Ability>[不会从手中消失] 持有本书页时，获得“契约：力量”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703910">
+      <LocalizedName>光之契约书</LocalizedName>
+      <Ability>[不会从手中消失] 持有本书页时，获得“契约：光”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703911">
+      <LocalizedName>魔法：反冲</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703912">
+      <LocalizedName>魔法：投射</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703913">
+      <LocalizedName>魔法：攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703914">
+      <LocalizedName>魔法：防御</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703915">
+      <LocalizedName>变动：封印</LocalizedName>
+      <Ability>[使用时] 下一幕将目标困于结界中。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703916">
+      <LocalizedName>变动：召唤</LocalizedName>
+      <Ability>[战斗开始时] 下一幕召唤1名被困于结界中的司书的影子。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703917">
+      <LocalizedName>变动：交换</LocalizedName>
+      <Ability>幕结束时，交换受到“魔法：封印”的司书与影子的体力。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703918">
+      <LocalizedName>奔涌而至的安息之臂</LocalizedName>
+      <Ability>幕结束时受到混乱伤害，数值等于各骰子未能造成伤害的次数×5</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703921">
+      <LocalizedName>阴影残像</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[拼点失败] 下一幕此角色使用与本书页拼点过的书页。</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703922">
+      <LocalizedName>我才是真的！！！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703923">
+      <LocalizedName>轻攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703924">
+      <LocalizedName>阴影攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703925">
+      <LocalizedName>阴影残像</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 下一幕此角色使用与本书页拼点过的书页。</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703926">
+      <LocalizedName>阴影残像</LocalizedName>
+      <Ability/>
+      <Behaviour ID="2">[拼点失败] 下一幕此角色使用与本书页拼点过的书页。</Behaviour>
+    </BattleCardDesc>
+    
+    
+  </cardDescList>
+</BattleCardDescRoot>

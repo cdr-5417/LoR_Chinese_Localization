@@ -1,0 +1,1432 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- 말쿠트 층 앤젤라 보스전 필수 기본 패시브 -->
+  <PassiveDesc ID="105010">
+    <Name>侵蚀</Name>
+    <Desc>体力降至1时进入下一阶段</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305510">
+    <Name>侵蚀</Name>
+    <Desc>体力降至0时进入下一阶段</Desc>
+  </PassiveDesc>
+  
+  <!-- 불타버린 소녀 -->
+  <PassiveDesc ID="105111">
+    <Name>复燃之火</Name>
+    <Desc>友方死亡时，自身体力减少体力上限的25%，并陷入混乱状态</Desc>
+  </PassiveDesc>
+  <!-- 불타버린 소녀 -->
+  <PassiveDesc ID="105112">
+    <Name>灰烬堆</Name>
+    <Desc>陷入混乱状态时，失去1点光芒。</Desc>
+  </PassiveDesc>
+  
+  <!-- 테디 -->
+  <PassiveDesc ID="105211">
+    <Name>爱意</Name>
+    <Desc>使用书页时，对目标施加1层“爱意”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105212">
+    <Name>怀念已久的拥抱</Name>
+    <Desc>一名司书的爱意达到4层以上时，使用强力攻击书页</Desc>
+  </PassiveDesc>
+  
+  <!-- 요정 -->
+  <PassiveDesc ID="105311">
+    <Name>片刻的餍足</Name>
+    <Desc>幕开始时，若有体力不高于20点的友方，则将其击杀，恢复20点体力，并在本幕获得2层“强壮”</Desc>
+  </PassiveDesc>
+  <!-- 요정 -->
+  <PassiveDesc ID="105312">
+    <Name>饥饿</Name>
+    <Desc>战斗中每累计受到40点伤害，幕开始时击杀体力最低的友方并恢复40点体力。每通过此效果击杀1名友方，永久获得2层“强壮”。</Desc>
+  </PassiveDesc>
+  <!-- 요정 -->
+  <PassiveDesc ID="105313">
+    <Name>狂暴的饥饿</Name>
+    <Desc>体力不高于50%时，下一幕开始时将光芒恢复至最大值，向手中添加3张强力攻击书页并使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105314">
+    <Name>新鲜肉块</Name>
+    <Desc>幕开始时，对随机1名司书施加“新鲜肉块”效果</Desc>
+  </PassiveDesc>
+  <!-- 요정 -->
+  <PassiveDesc ID="105321">
+    <Name>照料</Name>
+    <Desc>幕开始时，恢复10点体力</Desc>
+  </PassiveDesc>
+
+
+  <!-- 여왕벌 -->
+  <PassiveDesc ID="105411">
+    <Name>族群扩张</Name>
+    <Desc>存活的工蜂不超过2只时，每幕开始对所有司书施加2层“孢子”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105412">
+    <Name>变态</Name>
+    <Desc>持有孢子的司书死亡时，下一幕召唤1只工蜂</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105413">
+    <Name>信息素</Name>
+    <Desc>每3幕使用强化包括自身在内的所有友方好战性的书页</Desc>
+  </PassiveDesc>
+  <!-- 일벌-->
+  <PassiveDesc ID="105421">
+    <Name>忠诚心</Name>
+    <Desc>攻击上一幕安吉拉最后攻击的目标</Desc>
+  </PassiveDesc>
+
+  <!-- 백설 -->
+  <PassiveDesc ID="105511">
+    <Name>藤蔓壁垒</Name>
+    <Desc>摧毁5个藤蔓壁垒前无法攻击</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105512">
+    <Name>深林中的苹果</Name>
+    <Desc>摧毁全部5个藤蔓壁垒时，抗性信息改变，持续2幕。2幕后恢复至第1幕的状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105513">
+    <Name>缠缚藤蔓</Name>
+    <Desc>生成在3幕内不断扩张的藤蔓。藤蔓内的司书获得“束缚”，“束缚”层数随藤蔓范围增加</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="105514">
+    <Name>王子在哪里？</Name>
+    <Desc>藤蔓范围达到最大值时，本幕使用强力群体攻击书页</Desc>
+  </PassiveDesc>
+
+  <!-- 백설 -->
+  <PassiveDesc ID="105521">
+    <Name>枯萎</Name>
+    <Desc>安吉拉被镇压时一同被镇压</Desc>
+  </PassiveDesc>
+
+  <!-- 예소드 층 앤젤라 보스전 패시브 -->
+  <PassiveDesc ID="205010">
+    <Name>侵蚀</Name>
+    <Desc>体力降至1时进入下一阶段</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205111">
+    <Name>金属回响</Name>
+    <Desc>打击攻击命中时，对目标施加2层“束缚”、2层“麻痹”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205112">
+    <Name>暴力性</Name>
+    <Desc>击杀敌方时，恢复1点光芒；下一幕获得2层“强壮”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205113">
+    <Name>恐惧</Name>
+    <Desc>若自身处于异常状态，则所有骰子的威力-4</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205114">
+    <Name>结束，开始，结束了</Name>
+    <Desc>“恐惧”发动2次时，使用强力单体攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205211">
+    <Name>最大充能！</Name>
+    <Desc>持有的光芒不低于4点时使用群体攻击书页。若连续3幕未使用群体攻击书页，则将该书页的费用变为0并使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205212">
+    <Name>重复模式识别 mk2</Name>
+    <Desc>使用同一张战斗书页对目标累计造成至少10点伤害时，恢复1点光芒</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205221">
+    <Name>重复模式识别</Name>
+    <Desc>若本幕造成的伤害不低于10点，则恢复1点光芒</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205311">
+    <Name>请再加把劲！</Name>
+    <Desc>幕开始时，若有友方存活，则获得4层“守护”，并为体力最低的友方恢复10点体力</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205312">
+    <Name>来创作歌曲吧！</Name>
+    <Desc>“我需要歌！”发动的幕中，使用强化友方的书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205313">
+    <Name>绝望和声</Name>
+    <Desc>处于演奏状态时使用强力攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205321">
+    <Name>歌唱机</Name>
+    <Desc>无法被指定为目标，不会行动，也不会受到伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205322">
+    <Name>演奏开始</Name>
+    <Desc>“我需要歌！”发动后的下一幕开始时，若机器内有角色，则本幕进入“演奏”状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205323">
+    <Name>演奏</Name>
+    <Desc>幕开始时，对机器内的角色造成最大体力30%的伤害。所有角色本幕获得5层“强壮”，混乱抗性变为“致命”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205331">
+    <Name>我需要歌！</Name>
+    <Desc>从第3幕起，每4幕获得5层“束缚”，速度骰子增加1颗，并改变本幕使用的战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205332">
+    <Name>音乐成瘾</Name>
+    <Desc>“我需要歌！”发动的幕结束时，若机器内没有角色，则体力最低的1名着魔的员工进入机器。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205411">
+    <Name>救赎之手</Name>
+    <Desc>攻击当前体力最低的敌方，优先攻击有速度骰子被封印的敌方。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205412">
+    <Name>悲痛</Name>
+    <Desc>根据攻击目标的剩余体力比例，骰子威力增加0-2点。（体力比例为50%-75%时，威力+1；低于50%时，威力+2）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205413">
+    <Name>平静</Name>
+    <Desc>若所有速度骰子均被亡蝶葬仪的书页效果封印，则陷入混乱状态。（敌我双方适用）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205414">
+    <Name>哀悼</Name>
+    <Desc>幕开始时，若存在处于混乱状态的敌人，则使用特殊攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205415">
+    <Name>安息</Name>
+    <Desc>每3幕使用群体攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205421">
+    <Name>徒劳振翅</Name>
+    <Desc>攻击当前体力最低的敌人。亡蝶葬仪被镇压时同时被镇压。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="205511">
+    <Name>七发子弹</Name>
+    <Desc>混乱抗性不会降至1以下。混乱抗性降至1时，下一幕开始时失去50点体力，将混乱抗性全部恢复，并改变攻击模式。</Desc>
+  </PassiveDesc>
+
+
+
+  <!-- 호드 층 앤젤라 보스전 패시브 -->
+  <PassiveDesc ID="305111">
+    <Name>表情</Name>
+    <Desc>速度骰子数量由存活的司书人数决定。本幕使用的书页由投掷速度骰子时的表情决定。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305112">
+    <Name>露出开心的表情吧</Name>
+    <Desc>交战时骰子威力随表情改变，表情越喜悦威力越低。根据安吉拉使用的书页效果，增加所需表情。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305113">
+    <Name>翻涌的情感</Name>
+    <Desc>每3幕使用强力战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305211">
+    <Name>吸引</Name>
+    <Desc>优先指定处于“流血”状态的目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305212">
+    <Name>巨斧</Name>
+    <Desc>攻击命中时对目标施加1层“深深的伤口”。此时若目标的“深深的伤口”达到5层，则造成最大体力25%的伤害，并移除“深深的伤口”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305213">
+    <Name>闪亮</Name>
+    <Desc>幕开始时，若存在“流血”不少于3层的目标，则使用强力战斗书页。该书页使用1次后，接下来的2幕不使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305221">
+    <Name>速度 2</Name>
+    <Desc>速度骰子数量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305311">
+    <Name>狩猎开始</Name>
+    <Desc>友方死亡时，自身将能够在接下来的2幕期间行动，且能够被指定为目标；指定击杀友方的敌方为攻击目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305312">
+    <Name>警戒</Name>
+    <Desc>每2幕在幕开始时，对其他全体友方施加4层“守护”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305321">
+    <Name>开饭啦！</Name>
+    <Desc>指定处于“茧”状态的敌人为攻击目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305411">
+    <Name>要送礼物啦！</Name>
+    <Desc>优先攻击手中“礼物”书页最少的目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305412">
+    <Name>好玩的恶作剧</Name>
+    <Desc>每2幕向所有司书手中各添加1张“礼物”书页。每有2只小魔女的朋友死亡，添加的书页数量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305413">
+    <Name>大～大的礼物！！</Name>
+    <Desc>摧毁所有惊喜礼盒时，下一幕使用群体攻击书页，此后每3幕使用该书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305414">
+    <Name>要陪我玩吗？</Name>
+    <Desc>目标每持有1张“礼物”书页，防御骰子的威力-4</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305415">
+    <Name>一个人好孤单</Name>
+    <Desc>若其他全体友方均已死亡，则所有伤害抗性和混乱伤害抗性变为“致命”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305421">
+    <Name>礼...物...</Name>
+    <Desc>优先攻击手中“礼物”书页最多的目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305422">
+    <Name>砰！</Name>
+    <Desc>第3幕向目标添加3张“礼物”书页，并使用造成大量伤害的自爆书页。使用该书页后，此角色死亡。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305423">
+    <Name>惊喜礼物登场</Name>
+    <Desc>此角色死亡时，下一幕生成1只小魔女的朋友。若在此角色因自爆书页死亡之前将其击杀，则生成的朋友拥有80%体力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305431">
+    <Name>礼...物...</Name>
+    <Desc>优先攻击手中“礼物”书页最多的目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305432">
+    <Name>把礼物交出来！</Name>
+    <Desc>目标手中每有1张“礼物”书页，攻击型骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305511">
+    <Name>荨麻衣</Name>
+    <Desc>从第2幕起，每幕开始时在场上添加1名哥哥角色。敌方角色达到5名时不发动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305512">
+    <Name>必须守护的家人</Name>
+    <Desc>幕开始时，若有4名哥哥角色存活，则使用群体攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305513">
+    <Name>破碎之梦</Name>
+    <Desc>幕开始时，若已死亡的哥哥角色达到4名，则使用群体攻击书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305521">
+    <Name>大哥</Name>
+    <Desc>自身存活期间，安吉拉的速度骰子数量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305531">
+    <Name>二哥</Name>
+    <Desc>自身存活期间，安吉拉的速度骰子点数+3</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305541">
+    <Name>三哥</Name>
+    <Desc>此角色存活期间，安吉拉使用反弹攻击的战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305551">
+    <Name>四哥</Name>
+    <Desc>自身存活期间，安吉拉的攻击无视目标原有的伤害抗性和混乱伤害抗性，均按“致命”结算</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305561">
+    <Name>五哥</Name>
+    <Desc>此角色存活期间，安吉拉使用施加5层“流血”和5层“易损”的战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="305571">
+    <Name>六哥</Name>
+    <Desc>自身死亡时，安吉拉陷入混乱状态</Desc>
+  </PassiveDesc>
+  
+  
+  
+  <!-- 우주 속의 조각-->
+  <PassiveDesc ID="405111">
+    <Name>触手</Name>
+    <Desc>突刺攻击命中时，目标的混乱抗性上限降低5%。（最多触发10次）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405112">
+    <Name>回声</Name>
+    <Desc>从第3幕起，每2幕使用“异界彼方的回声”书页</Desc>    
+  </PassiveDesc>
+  <PassiveDesc ID="405113">
+    <Name>无法理解</Name>
+    <Desc>攻击命中时，造成的混乱伤害量增加100%</Desc>
+  </PassiveDesc>
+  
+  <!-- 은하수의 아이 -->
+  <PassiveDesc ID="405211">
+    <Name>只属于两人的宇宙</Name>
+    <Desc>若其他友方均已死亡，则自身体力减少，并陷入混乱状态，随后能够被指定为目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405212">
+    <Name>离别的眼泪</Name>
+    <Desc>幕开始时，若存在处于假死状态的友方则进入哭泣状态，否则进入恢复状态。以哭泣状态开始幕时使用群体战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405213">
+    <Name>鹅卵石</Name>
+    <Desc>以恢复状态开始幕时，为自身以外的所有友方恢复各自10%体力上限的体力，且不行动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405221">
+    <Name>不要离开我</Name>
+    <Desc>体力不会降至1以下，从下一幕起进入假死状态，持续2幕。从假死状态苏醒时，恢复70%体力上限的体力。幕开始时，若安吉拉以外的所有友方体力均为1，则死亡。</Desc>
+  </PassiveDesc>
+
+  <!-- 포큐버스 -->
+  <PassiveDesc ID="405311">
+    <Name>难以忍受的欢愉</Name>
+    <Desc>幕开始时，为目标恢复与其“快感”书页数量等量的光芒。攻击命中时，若目标持有3张“快感”书页，则造成20点伤害并使其所有“快感”书页销毁。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405312">
+    <Name>脑袋爆炸时间</Name>
+    <Desc>存在持有至少2张“快感”书页的司书时，使用特殊战斗书页。该书页使用1次后，下一幕不使用</Desc>
+  </PassiveDesc>
+
+  <!-- 알리우네 -->
+  <PassiveDesc ID="405415">
+    <Name>泥土捏成的人偶</Name>
+    <Desc>不会受到“流血”和“烧伤”效果的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405412">
+    <Name>绽放的芬芳</Name>
+    <Desc>此角色的攻击仅对司书造成混乱伤害。本次战斗中司书陷入混乱状态时，该司书立即死亡，下一幕开始时召唤1名“生于尘土者”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405411">
+    <Name>无暇喘息的赎罪</Name>
+    <Desc>本次战斗期间，此角色只受到持有“月桂冠”效果的司书造成的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405413">
+    <Name>永不凋零的花</Name>
+    <Desc>从第2幕起，每幕开始时在本体身后生成1片花瓣。花瓣达到3片时，幕开始时移除所有花瓣并使用群体攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405414">
+    <Name>花瓣之泪</Name>
+    <Desc>陷入混乱状态时，下一幕开始时所有花瓣消失，体力减少40。此外，为所有司书恢复其混乱抗性上限50%的混乱抗性。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405421">
+    <Name>归于太初之土……</Name>
+    <Desc>陷入混乱状态时，自身死亡。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405423">
+    <Name>泥土捏成的人偶</Name>
+    <Desc>不会受到“流血”和“烧伤”效果的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405422">
+    <Name>绽放的芬芳</Name>
+    <Desc>此角色的攻击仅对司书造成混乱伤害。本次战斗中司书陷入混乱状态时，该司书立即死亡，下一幕开始时召唤1名“生于尘土者”。</Desc>
+  </PassiveDesc>
+
+ 
+  <!-- 고케 -->
+  <PassiveDesc ID="405511">
+    <Name>世上最美的演奏</Name>
+    <Desc>战斗持续5幕，第6幕进入下一阶段。每幕使用不同的特殊战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405512">
+    <Name>Ensemble</Name>
+    <Desc>幕开始时，每有1名能够行动的其他友方，威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405521">
+    <Name>寂静的演奏</Name>
+    <Desc>不使用战斗书页。陷入混乱状态时，本阶段无法行动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405611">
+    <Name>世上最美的演奏</Name>
+    <Desc>每6幕重复一次专有攻击模式。每幕改变抗性信息和速度骰子数量</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405612">
+    <Name>循环往复的演奏</Name>
+    <Desc>使用Curtain Call书页后的下一幕，为包括自身在内的所有友方恢复体力，恢复量与当前循环次数成反比。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405613">
+    <Name>热烈的感动</Name>
+    <Desc>对陷入混乱状态的司书施加“热烈的感动”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405614">
+    <Name>Ensemble</Name>
+    <Desc>幕开始时，每有1名能够行动的其他友方，威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="405621">
+    <Name>沉默的高潮</Name>
+    <Desc>第5和第6种行动模式时不行动</Desc>
+  </PassiveDesc>
+
+  <!-- Tiphereth Final-->
+  <!-- Hatred -->
+  <PassiveDesc ID="505101">
+    <Name>逆变</Name>
+    <Desc>歇斯底里槽蓄满时变为另一形态。拼点失败或受到持有“坏蛋”的目标的攻击时歇斯底里槽上升；拼点胜利或对持有“坏蛋”的目标造成伤害时下降。歇斯底里槽越高，背景越红。幕结束时将光芒恢复至最大值，并抽取2张书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505102">
+    <Name>以憎恶之名</Name>
+    <Desc>每2幕使用将目标标记为“坏蛋”的书页。持有“坏蛋”的目标的所有抗性变为“脆弱”，并成为罗兰的攻击目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505103">
+    <Name>阿尔卡那奴隶</Name>
+    <Desc>每4幕使用以所有司书为目标的群体攻击书页。使用的书页的所有骰子点数之和不低于群体攻击的骰子点数时，可以挡住群体攻击。</Desc>
+  </PassiveDesc>
+
+  <!-- Despair -->
+  <PassiveDesc ID="505211">
+    <Name>守护</Name>
+    <Desc>无法行动，且无法被指定为目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505212">
+    <Name>悲伤</Name>
+    <Desc>每3幕对随机1把剑施加“泪水”。陷入混乱状态时，下一幕发动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505213">
+    <Name>绝望</Name>
+    <Desc>带有“泪水”的剑受到致命伤害时，下一幕进入绝望状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505214">
+    <Name>绝望的加护</Name>
+    <Desc>进入绝望状态时，所有剑的体力和混乱抗性恢复至最大值，所有剑使用特殊战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505215">
+    <Name>破碎的心</Name>
+    <Desc>绝望状态下所有剑均刺入自身时，下一幕陷入混乱状态，且可被指定为目标。</Desc>
+  </PassiveDesc>
+  <!-- Despair : Sword-->
+  <PassiveDesc ID="505221">
+    <Name>泪水</Name>
+    <Desc>持有“泪水”效果期间，速度骰子增加1颗，使用加护专用书页，抗性信息改变</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505222">
+    <Name>休息</Name>
+    <Desc>受到致命伤害时进入假死状态，2幕后复活</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505223">
+    <Name>刺穿绝望之剑</Name>
+    <Desc>绝望状态下若未能造成伤害，则对罗兰造成伤害并刺入</Desc>
+  </PassiveDesc>
+
+  <!-- Greed-->
+  <PassiveDesc ID="505311">
+    <Name>蠢动的欲望</Name>
+    <Desc>体力不高于50%时，下一幕变身为贪婪国王。变身前体力不会降至50%以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505312">
+    <Name>黄金之路</Name>
+    <Desc>每3幕生成“闪耀的幸福”，进入无法被指定为目标且无法行动的状态。下一幕使用以所有司书为目标的特殊战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505313">
+    <Name>自我陶醉</Name>
+    <Desc>挡住特殊战斗书页攻击的司书不超过3名时，下一幕获得3层“强壮”和3层“迅捷”（存活司书不超过2名时按1名判定）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505314">
+    <Name>刹那的幸福</Name>
+    <Desc>若所有司书挡住特殊战斗书页的攻击，则下一幕陷入混乱状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505321">
+    <Name>贪婪国王</Name>
+    <Desc>使用的战斗书页改变。攻击命中时，目标每有1层“流血”，造成的伤害量+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505322">
+    <Name>黄金之路</Name>
+    <Desc>每3幕生成“闪耀的幸福”，进入无法被指定为目标且无法行动的状态。下一幕使用以1名司书为目标的特殊战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505323">
+    <Name>暴食</Name>
+    <Desc>司书只要有一次未能挡住特殊战斗书页的攻击，便对所有司书造成15点伤害，恢复25点体力</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505324">
+    <Name>刹那的幸福</Name>
+    <Desc>司书挡住特殊战斗书页的所有攻击时，陷入混乱状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505331">
+    <Name>闪耀的幸福</Name>
+    <Desc>存在1幕。将特殊战斗书页加入击杀自身的司书手中</Desc>
+  </PassiveDesc>
+
+
+  <PassiveDesc ID="505411">
+    <Name>今日的戏剧</Name>
+    <Desc>只有愤怒侍从能击杀隐士。击杀隐士时进入下一阶段。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505412">
+    <Name>盲目的愤怒</Name>
+    <Desc>隐士之杖存活时攻击隐士之杖；所有隐士之杖死亡时攻击隐士。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505413">
+    <Name>异界的罪人们！</Name>
+    <Desc>隐士之杖存活时，若自身累计受到的伤害不低于30，则下一幕开始时使用群体攻击书页“你们这群邪恶的化身！！！”并重置累计伤害量。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505414">
+    <Name>沸腾的愤怒</Name>
+    <Desc>开始攻击隐士的行动模式时，使用群体攻击书页“你们这群邪恶的化身！！！”。此后每2幕使用群体攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505421">
+    <Name>被利用者</Name>
+    <Desc>司书的攻击无法使自身的体力降至30点以下；幕结束时，若体力不高于30点，则下一幕恢复等于体力上限50%的体力。</Desc>  
+  </PassiveDesc>
+  <PassiveDesc ID="505422">
+    <Name>亲爱的挚友</Name>
+    <Desc>与愤怒侍从拼点时威力+5，不受“烧伤”、“流血”和“腐蚀”的效果造成的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505423">
+    <Name>异界访客</Name>
+    <Desc>木偶存活时，每2幕使用群体攻击书页“休得妄动”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505424">
+    <Name>两个世界的相遇</Name>
+    <Desc>所有隐士之杖死亡时，行动模式改变。改变后的第1幕攻击愤怒侍从。
+此后第2幕攻击愤怒侍从，再使用召唤隐士之杖的群体攻击书页“起来吧！”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505431">
+    <Name>隐士之杖</Name>
+    <Desc>攻击愤怒侍从。</Desc>
+  </PassiveDesc>
+  
+  
+  <!-- Nihil -->
+  <PassiveDesc ID="505500">
+    <Name>一切归于空虚</Name>
+    <Desc>按照虚无－贪婪－憎恶－绝望－愤怒的顺序反复使用行动模式。每次改变模式时，使用的战斗书页与被动能力随之改变。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505501">
+    <Name>徒劳之举</Name>
+    <Desc>进入愤怒模式前，受到的所有混乱伤害（包括反震伤害）均为0，不受“流血”、“烧伤”和“腐蚀”造成的伤害。此角色的速度骰子不会被封印。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505502">
+    <Name>无意义的贪婪</Name>
+    <Desc>幸福之魔法少女以外的目标对自身使用书页时，该书页的威力-5。
+每次拼点失败时，将“幸福的碎片”书页加入随机司书手中。第2幕使用“黄金之路”书页。
+若全体友方角色挡住“黄金之路”的攻击，则自身体力减少50，下一幕进入憎恶模式。
+只要有1名角色未能挡住，就对所有司书造成10点伤害，并使自身恢复20点体力。
+攻击命中时，目标每有1层“流血”，造成的伤害量+1。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505503">
+    <Name>无意义的憎恶</Name>
+    <Desc>博爱之魔法少女以外的目标对自身使用书页时，该书页的威力-5。
+拼点胜利10次时，下一幕使用“阿尔卡那奴隶”书页。
+博爱之魔法少女使用“阿尔卡那奴隶”书页时，自身体力减少50，下一幕进入绝望模式。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505504">
+    <Name>无意义的绝望</Name>
+    <Desc>正义之魔法少女以外的目标对自身使用书页时，该书页的威力-5。
+书页的骰子全部拼点失败或平局时，从下一幕起不再使用该书页。
+3张书页全部无法使用时，自身体力减少50，下一幕开始时进入愤怒模式。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505505">
+    <Name>无意义的愤怒</Name>
+    <Desc>勇气之魔法少女以外的目标对自身使用书页时，该书页的威力-5。
+每2幕使用群体攻击书页。陷入混乱状态时自身体力减少50，混乱状态解除时进入虚无模式。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505511">
+    <Name>凝固的憎恶</Name>
+    <Desc>摧毁此雕像时，下一幕开始时摧毁雕像的司书被替换为博爱之魔法少女。
+若摧毁者是魔法少女，则替换剩余司书中体力最低的一名。
+被替换为魔法少女时，当前属性、战斗书页、核心书页及被动能力均变为魔法少女的配置。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505521">
+    <Name>凝固的绝望</Name>
+    <Desc>摧毁此雕像时，下一幕开始时摧毁雕像的司书被替换为正义之魔法少女。
+若摧毁者是魔法少女，则替换剩余司书中体力最低的一名。
+被替换为魔法少女时，当前属性、战斗书页、核心书页及被动能力均变为魔法少女的配置。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505531">
+    <Name>凝固的贪婪</Name>
+    <Desc>摧毁此雕像时，下一幕开始时摧毁雕像的司书被替换为幸福之魔法少女。
+若摧毁者是魔法少女，则替换剩余司书中体力最低的一名。
+被替换为魔法少女时，当前属性、战斗书页、核心书页及被动能力均变为魔法少女的配置。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505541">
+    <Name>凝固的愤怒</Name>
+    <Desc>摧毁此雕像时，下一幕开始时摧毁雕像的司书被替换为勇气之魔法少女。
+若摧毁者是魔法少女，则替换剩余司书中体力最低的一名。
+被替换为魔法少女时，当前属性、战斗书页、核心书页及被动能力均变为魔法少女的配置。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505561">
+    <Name>无主之剑</Name>
+    <Desc>攻击正义之魔法少女以外的所有角色。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505600">
+    <Name>魔法少女</Name>
+    <Desc>幕开始时，抽取3张书页，并恢复全部光芒。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505611">
+    <Name>爱！</Name>
+    <Desc>使用特殊核心书页和战斗书页。拼点胜利10次时，“阿尔卡那奴隶”的费用变为0。（使用书页时重置）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505621">
+    <Name>正义！</Name>
+    <Desc>使用特殊核心书页和战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505631">
+    <Name>幸福！</Name>
+    <Desc>使用特殊核心书页和战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="505641">
+    <Name>勇气！</Name>
+    <Desc>使用特殊核心书页和战斗书页。</Desc>
+  </PassiveDesc>
+
+
+  <!-- 게부라 최종 -->
+  <!-- 용병 -->
+  <PassiveDesc ID="605111">
+    <Name>噩梦的尽头</Name>
+    <Desc>亲手击杀噩梦中的狼时进入下一阶段，先于狼死亡时战斗失败</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605112">
+    <Name>复仇之心</Name>
+    <Desc>体力不高于50%时，每幕获得1层“强壮”（愤怒、无处宣泄的愤怒状态除外）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605113">
+    <Name>毫不犹豫的一击</Name>
+    <Desc>每2幕对所有角色使用“毫不犹豫的一击”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605114">
+    <Name>愤怒</Name>
+    <Desc>愤怒槽蓄满时进入“愤怒”状态。受到狼造成的伤害时愤怒槽上升，对狼造成伤害时愤怒槽下降。愤怒槽越高，背景越红。“愤怒”：持续2幕，每幕获得2层“强壮”，使用群体攻击书页“乱射”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605115">
+    <Name>无处宣泄的愤怒</Name>
+    <Desc>司书击杀狼时进入“无处宣泄的愤怒”状态，恢复50%体力上限的体力，并将混乱抗性恢复至最大值。（“无处宣泄的愤怒”：永久持续。每幕获得4层“强壮”，使用群体攻击书页“乱射”）</Desc>
+  </PassiveDesc>
+  <!-- 용병 전투 늑대 -->
+  <PassiveDesc ID="605120">
+    <Name>锋利兽爪</Name>
+    <Desc>攻击命中时对目标施加1层“伤痕”。目标每有1层“伤痕”，造成的伤害量+1。目标的“伤痕”不少于4层时，威力+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605121">
+    <Name>咆哮</Name>
+    <Desc>体力高于最大体力的50%时，每4幕使用群体攻击书页“咆哮”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605122">
+    <Name>嚎叫的噩梦</Name>
+    <Desc>体力不高于50%时，速度骰子+2，每2幕使用“咆哮”。</Desc>
+  </PassiveDesc>
+
+	<!-- 커다랗고 나쁠 늑대 -->
+  <!-- 605120 그대로 쓰기 때문에 이 패시브는 제거 -->
+  <!--<PassiveDesc ID="605211">
+    <Name>날카로운 발톱</Name>
+    <Desc>공격 적중시 대상에게 상처 1 부여. 대상의 상처 수치만큼 피해량 증가. 대상의 상처 수치가 4 이상이면 위력 +2</Desc>
+  </PassiveDesc-->&gt;
+  <!-- 바로 위의 605211 제거했으므로 아래부터 다시 605211 시작-->
+  <PassiveDesc ID="605211">
+    <Name>狼的角色</Name>
+    <Desc>战斗开始时吞食指定司书以外的1名司书。被吞食的司书死亡或被吐出时，2幕后再次吞食司书。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605212">
+    <Name>惩恶扬善之时</Name>
+    <Desc>吞食司书后，下一幕混乱抗性变为2倍并恢复至最大值，混乱抗性等级变为“致命”，速度骰子数量和使用的书页也会改变。若该幕陷入混乱状态，则吐出被吞食的司书。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605213">
+    <Name>羊皮</Name>
+    <Desc>被吞食后归来的司书受到最大体力25%的伤害，并陷入混乱状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605214">
+    <Name>本能</Name>
+    <Desc>若吞食司书的幕内未陷入混乱状态，则在下一幕开始时击杀该司书。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605215">
+    <Name>毕竟是又大又坏的狼</Name>
+    <Desc>幕开始时，若已吞食并击杀2名司书，或体力不高于50%，则变身。变身前体力不会降至最大体力的50%以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605221">
+    <Name>变身</Name>
+    <Desc>变身时最大混乱抗性增加，混乱抗性恢复至最大值</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605222">
+    <Name>遁入黑暗</Name>
+    <Desc>变身后，每次受到相当于变身时体力25%的伤害，接下来的2幕进入影子状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605223">
+    <Name>阴影</Name>
+    <Desc>影子状态期间，除被此角色指定的司书外，其他司书无法指定此角色为目标。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605224">
+    <Name>力竭</Name>
+    <Desc>脱离影子状态时，使用群体攻击书页“咆哮”，且本幕混乱抗性变为“致命”。</Desc>
+  </PassiveDesc>
+
+	<!-- 웃시산 -->
+ <PassiveDesc ID="605301">
+    <Name>寻找尸体</Name>
+    <Desc>不分敌我地使用“凄厉尖叫”和“作呕”以外的书页。击杀友方时恢复当前体力的30%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605302">
+    <Name>融化的尸体</Name>
+    <Desc>每失去25%体力上限（62／87／112）的体力，下一幕开始时生成1具“融化的尸体”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605311">
+    <Name>分裂</Name>
+    <Desc>体力降至0时分裂为尸体。3幕内摧毁所有尸体时进入下一阶段；未能摧毁时以第1阶段形态复活。（复活时恢复的体力等于剩余尸体的体力之和。）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605312">
+    <Name>生成</Name>
+    <Desc>体力恢复至最大值时变为第2阶段形态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605321">
+    <Name>分裂与生成</Name>
+    <Desc>体力降至0时变为第1阶段形态，体力恢复至最大值时变为第3阶段形态。</Desc>
+  </PassiveDesc>  
+  <PassiveDesc ID="605322">
+    <Name>毛骨悚然的笑声</Name>
+    <Desc>幕开始时获得1层“强壮”，每2幕使用“凄厉尖叫”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605331">
+    <Name>分裂</Name>
+    <Desc>体力降至0时变为第2阶段形态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605332">
+    <Name>恶心的干呕</Name>
+    <Desc>幕开始时获得2层“强壮”，每3幕使用“作呕”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605341">
+    <Name>腐烂</Name>
+    <Desc>受到攻击时，对攻击自身的司书造成8点伤害，并施加1层“易损”。</Desc>
+  </PassiveDesc>
+	
+	<!-- 노스페라투 -->
+  <PassiveDesc ID="605411">
+    <Name>恐水症</Name>
+    <Desc>“血”低于5层时，获得与“血”的层数成反比的“强壮”（最多3层）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605412">
+    <Name>干渴</Name>
+    <Desc>“血”不超过2层时使用“干渴”书页。（冷却时间2幕）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605413">
+    <Name>血宴</Name>
+    <Desc>“血”不少于5层时使用群体攻击书页“血宴”。
+战斗开始后若连续4幕未使用此书页，则第5幕开始时使用。（冷却时间3幕）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605414">
+    <Name>变身</Name>
+    <Desc>体力降至最大体力的50%时，本幕体力不再减少，下一幕开始时变身。
+变身时击杀所有血蝙蝠，获得5层“血”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605431">
+    <Name>变身</Name>
+    <Desc>变身时击杀所有血蝙蝠，获得5层“血”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605432">
+    <Name>恐水症</Name>
+    <Desc>“血”低于5层时，获得与“血”的层数成反比的“强壮”（最多3层）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605433">
+    <Name>流淌的血</Name>
+    <Desc>每幕开始时失去1层“血”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605434">
+    <Name>难以忍受的干渴</Name>
+    <Desc>“血”不超过2层时使用“难以忍受的干渴”书页。（冷却时间2幕）</Desc>
+  </PassiveDesc>	
+  <PassiveDesc ID="605435">
+    <Name>血之渴望</Name>
+    <Desc>“血”为0层时使用群体攻击书页“血之渴望”。
+变身后若连续3幕未使用此书页，则第4幕开始时使用。（冷却时间3幕）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605421">
+    <Name>恐水症</Name>
+    <Desc>“血”不超过1层时，获得2层“强壮”。</Desc>
+  </PassiveDesc>
+
+	
+	<!-- 아무것도 없는 -->
+ <PassiveDesc ID="605511">
+    <Name>躯壳</Name>
+    <Desc>每2幕对指定司书以外的1名司书使用“披上躯壳”书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605512">
+    <Name>进化</Name>
+    <Desc>体力降至0时，下一幕开始时变为第2阶段形态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605521">
+    <Name>进化</Name>
+    <Desc>2幕后变为第3阶段形态。变化时，根据剩余体力的比例决定当前体力。（最少70%）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605522">
+    <Name>再生</Name>
+    <Desc>幕开始时，恢复等于体力上限50%的体力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605531">
+    <Name>坚硬</Name>
+    <Desc>不会受到不高于5点的伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="605532">
+	<Name>再生</Name>
+	<Desc>若本幕受到的伤害不高于80点，则幕结束时恢复等于体力上限10%的体力。</Desc>
+  </PassiveDesc>
+  
+  <!-- 헤세드 보스전-->
+  <!-- 허수아비-->
+  <PassiveDesc ID="705111">
+    <Name>丰收</Name>
+    <Desc>攻击手中“智慧”书页最多的目标。目标手中每有1张“智慧”书页，所有骰子的威力+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705112">
+    <Name>收获</Name>
+    <Desc>每3幕使用强力战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705121">
+    <Name>收获智慧</Name>
+    <Desc>每3幕速度骰子+1，并使用命中时吸收目标的书页、恢复体力的“收获智慧”书页。命中时若没有可吸收的书页，则额外造成5-20点伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705122">
+    <Name>获得智慧后的平静</Name>
+    <Desc>“收获智慧”与“智慧”拼点时，交战结束后受到20点混乱伤害，下一幕获得3层“虚弱”和3层“束缚”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705123">
+    <Name>渴求智慧的挣扎</Name>
+    <Desc>“收获智慧”吸收了“智慧”以外的书页时，下一幕获得与吸收书页数量等量的“强壮”和“忍耐”，并使用吸收的书页中的1张</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705124">
+    <Name>脑袋空空</Name>
+    <Desc>幕开始时，使手牌为空的所有司书陷入混乱状态。</Desc>
+  </PassiveDesc>
+  
+  <!-- 나무꾼 -->
+  <PassiveDesc ID="705211">
+    <Name>葱郁的森林</Name>
+    <Desc>本阶段将所有司书的光芒恢复至最大值。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705212">
+    <Name>还不够</Name>
+    <Desc>幕开始时，指定剩余光芒最多的角色为攻击目标；攻击时，目标每剩余1点光芒，所有骰子的威力+1。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705213">
+    <Name>温暖的心</Name>
+    <Desc>幕开始时恢复与“温暖的心”层数等量的光芒，每幕结束时失去1层“温暖的心”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705214">
+    <Name>需要 心</Name>
+    <Desc>幕开始时，若“温暖的心”为0层，则攻击体力最低的树。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705215">
+    <Name>怦怦跳动的心脏</Name>
+    <Desc>击杀其他角色时，恢复20%体力上限的体力，并获得3层“温暖的心”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705216">
+    <Name>空洞的心</Name>
+    <Desc>“温暖的心”为0层的状态持续2幕后，下一幕开始时陷入混乱状态。
+混乱状态解除时，若存在存活的树，则摧毁体力最低的1棵树。</Desc>
+  </PassiveDesc>
+
+  <!-- 집으로 가는 길-->
+  <PassiveDesc ID="705311">
+    <Name>回家的路</Name>
+    <Desc>战斗开始时生成“家”。随后使用对2名司书和家施加“黄砖路”的群体攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705312">
+    <Name>朋友！我们一起回家吧～！</Name>
+  <Desc>第2幕对持有“黄砖路”效果的司书和“家”使用“朋友！我们一起回家吧～！”书页。
+该书页的攻击命中“家”时，战斗失败。
+所有持有“黄砖路”效果的司书与该书页拼点胜利时，可取消以“家”为目标的攻击。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705313">
+    <Name>你这……可恶的魔法师……！</Name>
+    <Desc>“朋友！我们一起回家吧～！”的最后一颗骰子的攻击被取消2次时，下一幕所有抗性变为“致命”，并使用强力群体攻击书页。
+该攻击只要命中至少1名司书，下一幕便生成“家”。
+所有司书均未受到伤害时，下一幕陷入混乱状态，2幕后生成“家”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705321">
+    <Name>勇气</Name>
+    <Desc>回家的路死亡前，所有抗性均为“免疫”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705322">
+    <Name>胆小鬼</Name>
+    <Desc>回家的路死亡时，所有抗性变为“致命”，最大体力减少，速度骰子的点数和使用的书页也会改变。</Desc>
+  </PassiveDesc>
+  
+  <!-- 오즈마-->
+      <!-- 오즈마-->
+  <PassiveDesc ID="705411">
+   <Name>复活</Name>
+   <Desc>第1幕使用唤醒所有杰克的书页和对特定司书施加“忘却”的书页。此后在4幕内进行相应行动模式。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705412">
+  <Name>被剥夺者的痛苦</Name>
+  <Desc>使带有“忘却”的司书恢复原状时，下一幕开始时所有抗性变为“致命”。此后重复行动模式。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705413">
+  <Name>被剥夺者的悲伤</Name>
+  <Desc>行动模式重复2次后，下一幕开始时混乱抗性变为“致命”，并使用极强的群体攻击书页。</Desc>
+</PassiveDesc>
+  <!--잭-->
+    <PassiveDesc ID="705421">
+    <Name>夺来的力量</Name>
+    <Desc>使用带有“忘却”的司书（忘却司书）的战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="705422">
+    <Name>谁才是真的？</Name>
+    <Desc>苏醒的杰克中只有1个是真杰克，其余均为假杰克。
+持有“忘却”的司书（忘却司书）每次攻击命中真杰克，便归还1张被夺走的战斗书页。
+真杰克受击时画面会闪烁。</Desc>
+  </PassiveDesc>
+   <PassiveDesc ID="705423">
+  <Name>掠夺或是被掠夺</Name>
+  <Desc>忘却司书的攻击命中真杰克9次时，所有杰克死亡。
+从进入“忘却”状态的幕起，若3幕内未满足此条件，则下一幕开始时忘却司书变为南瓜。
+此后真杰克变为复活的杰克，永久使用忘却司书的书页组和核心书页。</Desc>
+  </PassiveDesc>
+
+  
+  <!-- 거짓을 말하는 어른-->
+  <!-- 마법사 공통-->
+    <PassiveDesc ID="705510">
+    <Name>魔法师的试炼</Name>
+    <Desc>依次进行5个阶段。通过全部5个阶段后进入愤怒阶段。
+进入回家的路阶段前不受混乱伤害，进入愤怒阶段前不受体力伤害。</Desc>
+  </PassiveDesc>
+  <!-- 마법사 1막-->
+  <PassiveDesc ID="705511">
+    <Name>试炼开始</Name>
+    <Desc>阶段开始时，以最大体力复活已死亡的司书。
+向所有司书手中添加5张各不相同的特殊书页。使用特殊书页获得的效果可用于应对后续阶段。</Desc>
+  </PassiveDesc>
+  <!-- 마법사 2막-->
+  <PassiveDesc ID="705512">
+    <Name>让我看看你温暖的心吧</Name>
+    <Desc>限制持有“樵夫”效果的司书以外的所有司书的最大光芒和初始光芒。
+若2幕内摧毁全部“翡翠水晶”，则下一幕进入稻草人阶段。</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="705513">
+    <Name>真是颗空洞的心呢</Name>
+    <Desc>若未能在2幕内摧毁全部“翡翠水晶”，则下一幕使用群体攻击书页后进入稻草人阶段。</Desc>
+  </PassiveDesc>
+    <!-- 마법사 3막-->
+  <PassiveDesc ID="705514">
+    <Name>让我看看你的智慧吧</Name>
+    <Desc>将持有“稻草人”效果的司书以外的其余司书变成“闪耀的雕像”。
+向持有“稻草人”效果的司书手中添加“智慧”书页和4张特殊战斗书页。
+下一幕开始时进入狮子阶段。</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="705515">
+    <Name>真是拙劣的智慧呢</Name>
+    <Desc>幕结束时，若未能使所有司书恢复原状，则持有“稻草人”效果的司书的速度骰子变为1颗。</Desc>
+  </PassiveDesc>
+      <!-- 마법사 3막-->
+  <PassiveDesc ID="705516">
+    <Name>让我看看你的勇气吧</Name>
+    <Desc>对所有司书施加10层“虚弱”、10层“解除武装”和10层“易损”，持续2幕。
+摧毁所有“怒视的面庞”时，下一幕进入回家的路阶段。</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="705517">
+    <Name>果然是个胆小鬼</Name>
+    <Desc>未持有“狮子”效果的司书受击时，对持有“狮子”效果的司书施加5层“虚弱”、5层“解除武装”和5层“易损”，持续至战斗结束。</Desc>
+  </PassiveDesc>
+   <!-- 마법사 4막-->
+  <PassiveDesc ID="705518">
+    <Name>你们又能做什么呢</Name>
+    <Desc>陷入混乱状态时，下一幕开始时进入愤怒阶段。</Desc>
+  </PassiveDesc>
+    <!-- 마법사 4막-->
+  <PassiveDesc ID="705519">
+    <Name>愤怒</Name>
+    <Desc>体力降至0或变为其他存在时，赢得战斗。</Desc>
+  </PassiveDesc>
+  <!-- 마법사 2막 수정-->
+  <PassiveDesc ID="705521">
+    <Name>蕴含光芒的水晶</Name>
+    <Desc>受击时，对攻击者造成3点体力和混乱伤害。被摧毁时，解除司书最大光芒的1层限制</Desc>
+  </PassiveDesc>
+  <!-- 마법사 2막 당나귀-->
+    <PassiveDesc ID="705531">
+    <Name>破碎的翡翠</Name>
+    <Desc>幕结束时若未恢复原状，则受到当前体力80%的体力伤害。</Desc>
+  </PassiveDesc>
+  
+  
+  <!-- 비나 최종전 -->
+  <!-- 큰새 -->
+  <PassiveDesc ID="805111">
+    <Name>永不熄灭之灯</Name>
+    <Desc>从第1幕起，每3幕对指定司书以外的随机司书施加“蛊惑”。被施加“蛊惑”的司书人数逐渐增加（1、2、2、3）。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805112">
+    <Name>黑暗</Name>
+    <Desc>从第3幕起，每3幕使用“黑暗”战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805113">
+    <Name>沉睡之瞳</Name>
+    <Desc>每有1名友方死亡，永久获得5层“虚弱”、5层“解除武装”；若友方均已死亡，则所有混乱伤害抗性变为“致命”。</Desc>
+  </PassiveDesc>
+  
+  <!-- 작은새 -->
+  <PassiveDesc ID="805211">
+    <Name>不许干坏事！</Name>
+    <Desc>与攻击型骰子拼点时，攻击型骰子的威力+50</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805212">
+    <Name>必须惩罚！</Name>
+    <Desc>受到伤害时，对攻击自身的目标施加“惩戒”。下一幕进入“惩戒”状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805213">
+    <Name>惩戒！</Name>
+    <Desc>进入惩戒状态时，速度骰子增加至5颗，持续1幕，并对最后攻击自身的目标使用特殊战斗书页。
+此外，所有混乱抗性变为“致命”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805221">
+    <Name>守护……</Name>
+    <Desc>罗兰未处于“惩戒”状态时，每2幕获得“警戒”效果，每幕切换攻击姿态与防御姿态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805222">
+    <Name>驱逐……</Name>
+    <Desc>罗兰进入惩戒状态时，本幕转为攻击姿态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805223">
+    <Name>守林者</Name>
+    <Desc>优先指定处于混乱状态的目标，每幕速度骰子的点数固定；攻击速度低于自身的目标时，攻击型骰子的威力+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805224">
+    <Name>休息</Name>
+    <Desc>体力不会低于1点；体力降至1点时，将在3幕后恢复全部体力和混乱抗性，并恢复行动。</Desc>
+  </PassiveDesc>
+  
+  <!-- 긴새 -->
+  <PassiveDesc ID="805311">
+    <Name>破烂的绷带</Name>
+    <Desc>不受“流血”、“烧伤”和“妖精”的效果造成的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805312">
+    <Name>罪孽之痕</Name>
+    <Desc>战斗开始时获得10层“罪孽之痕”。攻击命中时向目标转移“罪孽之痕”。目标每有1层“罪孽之痕”，威力+1。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805313">
+    <Name>不公正的天平</Name>
+    <Desc>从第1幕起，每幕开始时对包括自身在内的所有角色施加1层“罪孽之痕”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805314">
+    <Name>审判</Name>
+    <Desc>幕开始时，若存在“罪孽之痕”不少于5层的角色，则对该角色使用“审判”书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805315">
+    <Name>永不停歇的审判</Name>
+    <Desc>幕开始时，若“罪孽之痕”不少于3层的角色达到3名以上，则使用群体攻击书页“永不停歇的审判”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805316">
+    <Name>满溢的恶行</Name>
+    <Desc>使用“审判”“永不停歇的审判”书页后，混乱抗性减少，数值等于最大混乱抗性的25%。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805321">
+    <Name>凄厉悲鸣</Name>
+    <Desc>受到攻击时，下一幕使用“凄厉悲鸣”书页。</Desc>
+  </PassiveDesc>
+
+  <!-- 종말새 -->
+  <PassiveDesc ID="805511">
+    <Name>黑森林的怪兽</Name>
+    <Desc>在3幕内使用8种行动模式中的3种。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805512">
+    <Name>三只鸟</Name>
+    <Desc>每2幕在幕开始时更换终末鸟之卵的效果。
+终末鸟之卵的效果按“大眼”、“小喙”、“长臂”的顺序生效。
+罗兰的抗性根据当前生效的终末鸟之卵效果改变。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805521">
+    <Name>碎裂的卵</Name>
+    <Desc>持有终末鸟之卵效果时陷入混乱状态，会失去1颗速度骰子和体力，当前生效的终末鸟之卵效果永久消失。
+下一幕开始时解除混乱状态和所有异常状态，获得2层“强壮”和2层“忍耐”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805513">
+    <Name>永远的和平</Name>
+    <Desc>体力不会降至75%以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805514">
+    <Name>永远的和平</Name>
+    <Desc>体力不会降至50%以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805515">
+    <Name>永远的和平</Name>
+    <Desc>体力不会降至25%以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805516">
+    <Name>大鸟的记忆</Name>
+    <Desc>使用指定的书页。“大眼”效果消失时不使用此行动模式</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805517">
+    <Name>审判鸟的记忆</Name>
+    <Desc>使用指定的书页。“长臂”效果消失时不使用此行动模式</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805518">
+    <Name>惩戒鸟的记忆</Name>
+    <Desc>使用指定的书页。“小喙”效果消失时不使用此行动模式</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805519">
+    <Name>终末鸟</Name>
+    <Desc>使用指定的书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="805520">
+    <Name>终末鸟</Name>
+    <Desc>使用指定的书页。</Desc>
+  </PassiveDesc>
+  
+  
+  <!-- 백야-->
+  <PassiveDesc ID="9055111">
+    <Name>先知</Name>
+    <Desc>无法被指定为目标。体力和混乱抗性不会降至1以下，不会被施加“烧伤”、“流血”和“腐蚀”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055112">
+    <Name>请您赐予我信仰</Name>
+    <Desc>幕开始时，使用与已死亡使徒数量等量的“洗礼”战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055113">
+    <Name>于世界的尽头</Name>
+    <Desc>12名使徒死亡时进入下一阶段</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055121">
+    <Name>时候到了</Name>
+    <Desc>第1幕使用“起身迎接我”战斗书页。从第3幕起，每3幕使用“我是你的救主”战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055122">
+    <Name>我的仆众当尽数起身迎接我</Name>
+    <Desc>第2幕召唤2名护卫使徒</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055131">
+    <Name>为何心怀不安？</Name>
+    <Desc>第1幕使所有司书陷入混乱状态。使用“切莫不认我”战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055132">
+    <Name>我必与你同在</Name>
+    <Desc>第2幕召唤2名护卫使徒，对指定司书添加“???”效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="9055133">
+    <Name>？？？</Name>
+    <Desc>移除指定司书的所有战斗书页，并添加特殊战斗书页</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905500">
+    <Name>不死</Name>
+    <Desc>体力不会降至1点以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905501">
+    <Name>假死</Name>
+    <Desc>体力不高于2时永久陷入混乱状态。安吉拉使用的书页的“复活”效果可解除此状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905502">
+    <Name>我将追随您</Name>
+    <Desc>与持有“启示”效果的司书交战时，攻击型骰子的威力+2</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905503">
+    <Name>免疫</Name>
+    <Desc>免疫“烧伤”、“流血”和“腐蚀”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905521">
+    <Name>护卫</Name>
+    <Desc>幕开始时对安吉拉施加5层“守护”和5层“混乱守护”。
+此角色进入假死状态时，下一幕安吉拉的抗性变为“致命”，且此角色复活前不再施加“守护”和“混乱守护”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905522">
+    <Name>我将守护您</Name>
+    <Desc>指定上一幕攻击过安吉拉的司书为目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905523">
+    <Name>重获新生之人</Name>
+    <Desc>自身抗性与指定司书的核心书页抗性相同</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905531">
+    <Name>镰刀使徒</Name>
+    <Desc>指定体力最低的司书为攻击目标</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="905551">
+    <Name>长枪使徒</Name>
+    <Desc>指定处于异常状态的司书为目标</Desc>
+  </PassiveDesc>
+  
+  <!-- 케테르 완전개방-->
+  <!-- 플레이어블 앤젤라 -->
+  <PassiveDesc ID="1005011">
+    <Name>直面过去</Name>
+    <Desc>自身死亡时，战斗失败</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005012">
+    <Name>安吉拉</Name>
+    <Desc>无法更换战斗书页和核心书页，也无法继承被动</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005013">
+    <Name>图书馆馆长</Name>
+    <Desc>舞台开始时，额外抽取2张书页；幕开始时，恢复1点光芒，并抽取1张书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005014">
+    <Name>光之种</Name>
+    <Desc>全体友方积累情感的速度翻倍。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005015">
+    <Name>？？？</Name>
+    <Desc>每次进入下一阶段时获得E.G.O书页。使用9张不同的E.G.O书页后，获得特殊E.G.O书页</Desc>
+  </PassiveDesc>
+  
+  
+  <!-- 피의 욕조 -->
+  <PassiveDesc ID="1005111">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005112">
+    <Name>疤痕</Name>
+    <Desc>受到的斩击伤害量减少1-5点</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005113">
+    <Name>血</Name>
+    <Desc>防御骰子的威力+3</Desc>
+  </PassiveDesc>
+  
+  <!-- 심장-->
+  <PassiveDesc ID="1005211">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005212">
+    <Name>脉动</Name>
+    <Desc>每4幕进行一次攻击行动。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005213">
+    <Name>召唤</Name>
+    <Desc>攻击行动后的幕结束时，失去30点体力并召唤渴望之肺，直到自身以外的友方达到4名。若处于混乱状态，则在混乱解除时召唤。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005214">
+    <Name>消失的愿望</Name>
+    <Desc>若累计死亡的友方数量不少于8名，则陷入混乱状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005215">
+    <Name>散落的愿望</Name>
+    <Desc>陷入混乱状态时，“心愿”的层数和行动模式重置。</Desc>
+  </PassiveDesc>
+  
+  <!-- 폐 -->
+  <PassiveDesc ID="1005221">
+    <Name>渴望</Name>
+    <Desc>拥有与热望的“心愿”效果相关的专有能力。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005222">
+    <Name>汹涌的搏动</Name>
+    <Desc>除热望以外的友方不超过2名时，“渴望”效果消失，获得“汹涌的搏动”效果。</Desc>
+  </PassiveDesc>
+  
+  <!-- 피노키오 앤젤라-->
+  <PassiveDesc ID="1005311">
+    <Name>摇曳</Name>
+    <Desc>复制并使用指定司书的书页组。每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。（不受“谎言之歌”效果影响）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005312">
+    <Name>谎言</Name>
+    <Desc>从第3幕起，每3幕获得10层“束缚”，并使用1-2张包含谎言的书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005313">
+    <Name>败露的谎言</Name>
+    <Desc>包含谎言的书页与“说谎不好！”拼点时，该书页的骰子威力-8</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005314">
+    <Name>愉快的谎言</Name>
+    <Desc>包含谎言的书页未与“说谎不好！”拼点时，该书页的骰子威力+8</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005315">
+    <Name>为什么说这不好呢？</Name>
+    <Desc>“谎言”被揭穿时，下一幕全体友方获得4层“虚弱”和4层“解除武装”，混乱抗性变为“致命”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005316">
+    <Name>啦啦啦～</Name>
+    <Desc>“谎言”未被揭穿时，下一幕全体友方获得4层“强壮”和4层“忍耐”。</Desc>
+  </PassiveDesc>
+  
+  <!-- 피노키오 잡-->
+  <PassiveDesc ID="1005321">
+    <Name>谎言之歌</Name>
+    <Desc>复制并使用第1名助理司书的书页组；自身存活期间，幕开始时，随机变更所有角色手牌中初始费用不高于3的书页的费用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005322">
+    <Name>倒着唱的歌</Name>
+    <Desc>复制并使用第2名助理司书的书页组。
+此角色存活期间，全体友方额外获得被复制书页的目标持有的所有效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005323">
+    <Name>献给所有人的歌</Name>
+    <Desc>复制并使用第3名助理司书的书页组；自身存活期间，幕开始时，全体友方获得2层“强壮”或2层“忍耐”中的1种效果。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005324">
+    <Name>好奇心之歌</Name>
+    <Desc>复制并使用第4名助理司书的书页组；自身存活期间，幕开始时，所有司书将战斗书页洗入牌堆，再抽取3张书页。</Desc>
+  </PassiveDesc>
+
+  
+  <!-- 눈의 여왕 -->
+  <PassiveDesc ID="1005411">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005412">
+    <Name>刺骨寒风</Name>
+    <Desc>幕开始时，所有司书的体力减少各自体力上限的5%</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005413">
+    <Name>孤高的寒气</Name>
+    <Desc>摧毁所有冰之牢笼前，受击时不受伤害。不受“流血”和“烧伤”效果造成的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005414">
+    <Name>霜柱</Name>
+    <Desc>此角色的速度骰子数量和最大光芒随被摧毁的冰之牢笼数量增加。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005415">
+    <Name>知晓寒冬严酷与玫瑰芬芳之人</Name>
+    <Desc>摧毁所有冰之牢笼时，下一幕开始时所有司书恢复50%体力上限的体力。该幕冰雪女皇使用群体攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005416">
+    <Name>冷酷</Name>
+    <Desc>免疫“无法行动”状态</Desc>
+  </PassiveDesc>
+  
+  <!-- 눈의 여왕 : 얼음 -->
+  <PassiveDesc ID="1005421">
+    <Name>凯与格尔达</Name>
+    <Desc>此角色体力降至0时，被困的司书在下一幕开始时苏醒。</Desc>
+  </PassiveDesc>
+  
+  
+  <!-- 아무 말 없는 소녀 -->
+  <PassiveDesc ID="1005511">
+    <Name>……</Name>
+    <Desc>钉和锤均被摧毁时进入下一阶段。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005512">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005513">
+    <Name>异常状态免疫</Name>
+    <Desc>不会受到异常状态的伤害。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005514">
+    <Name>微笑</Name>
+    <Desc>免疫“无法行动”状态</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005515">
+    <Name>眼神</Name>
+    <Desc>受到的伤害减少，数值等于目标的“罪恶感”书页费用。</Desc>
+  </PassiveDesc>
+ 
+  
+  <!-- 아무 말 없는 소녀 : 못 손 -->
+  <PassiveDesc ID="1005521">
+    <Name>钉</Name>
+    <Desc>每幕恢复全部光芒。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005522">
+    <Name>罪恶感</Name>
+    <Desc>骰子的威力增加，数值等于当前使用书页的费用</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005523">
+    <Name>心之间隙</Name>
+    <Desc>此角色攻击命中时，对目标手中费用最高的书页中的1张施加费用减少效果。</Desc>
+  </PassiveDesc>
+  
+  <!-- 아무 말 없는 소녀 : 망치 손 -->
+  <PassiveDesc ID="1005531">
+    <Name>锤</Name>
+    <Desc>奇数幕恢复全部光芒。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005532">
+    <Name>心之裂痕</Name>
+    <Desc>此角色攻击命中时，对目标手中费用最高的书页中的1张施加费用增加效果。</Desc>
+  </PassiveDesc>
+  
+  <!-- 아무 말 없는 소녀 : 검은 손 - 공격 -->
+  <PassiveDesc ID="1005541">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005542">
+    <Name>绽放的欲望</Name>
+    <Desc>受到攻击时，下一幕所有骰子的威力+10</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005543">
+    <Name>黑色羽毛</Name>
+    <Desc>受到的异常状态伤害量减半</Desc>
+  </PassiveDesc>
+  
+  <!-- 아무 말 없는 소녀 : 검은 손 - 반격 -->
+  <PassiveDesc ID="1005551">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005552">
+    <Name>压迫的本能</Name>
+    <Desc>所有骰子的威力增加，数值等于目标的“罪恶感”书页费用（没有“罪恶感”书页时按0计算）。若连续3幕未受到攻击，则使用强力攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1005553">
+    <Name>黑色羽毛</Name>
+    <Desc>受到的异常状态伤害量减半</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

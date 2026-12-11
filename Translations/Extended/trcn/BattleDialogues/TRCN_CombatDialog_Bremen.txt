@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Bremen</GroupName>
+  <Character ID="Meow">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">來吧～讓你們見識一下，貓咪的爪子有多鋒利！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">大家的歡呼聲還挺熱烈的嘛？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">哼哼，姆姆！準備好登臺演出了嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這場演出，我還挺滿意的～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這種貨色，就算拿來當樂器，也奏不出什麼好聽的聲音吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">啊啊……就是這個聲音。我苦苦追尋的……就是這個聲音……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">團員的離去……還真有些感傷呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">沒關係的。因為你在最後奏出了最棒的聲音！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">本來還想聽點更婉轉動聽的聲音呢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">聽見了嗎？剛才那聲音還挺不錯的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">哈哈！到處都是各種各樣的音色！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mumu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">躍如脫兔，刺如蜜蜂～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">喲，有幾個傢伙好像能發出挺有趣的聲音呢？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">準備完畢～那麼，先來段熱身演奏吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">雖然算不上完美的和聲～但也別有一番風味嘛。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次演出很成功呢～</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">就是這個聲音……你們也聽到了吧？那貫穿我的音色……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">謝謝你，直到最後都在熱情地發出聲音。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">好吧，你最後那聲倒還挺柔和的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">這個也不對……根本比不上那個聲音。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">啊，剛才那聲聽著還不錯吧～？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">咴咴以前特別喜歡這種聲音。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Oink">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我們，真的還能再一起演奏嗎……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">姆姆和喵嗚都讓我鼓起勇氣嘛……加油吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我準備好了。現在直接開始嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這下，終於能去我最喜歡的大型超市了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這次演奏，我表現得還不錯吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">沒想到……直到最後，我才發出這樣的聲音……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……我明明，不想聽見同伴最後的演奏啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">以後再也不能一起演奏了呢……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">剛才那個聲音……要是再多磨一點骨頭，會變成什麼樣？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">唔……這種演奏方式……根本不行啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">能發出這麼美妙的聲音，你應該感到榮幸。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1301011">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301012">
+    <Name>炽烈之剑</Name>
+    <Desc>过热状态期间，攻击命中时对目标施加1层“烧伤”，受击时对攻击者施加1层“烧伤”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301013">
+    <Name>炽烈之剑</Name>
+    <Desc>过热状态期间，攻击命中时对目标施加1层“烧伤”，受击时对攻击者施加1层“烧伤”</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301014">
+    <Name>灼热之剑</Name>
+    <Desc>攻击命中时，对目标施加1层“烧伤”；被攻击命中时，对攻击者施加1层“烧伤”</Desc>
+  </PassiveDesc>
+
+  <!--공용-->
+  <PassiveDesc ID="1301015">
+    <Name>冷却之心</Name>
+    <Desc>不受“烧伤”造成的伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301016">
+    <Name>残火之剑</Name>
+    <Desc>使用战斗书页施加“烧伤”时，施加的“烧伤”层数+1</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301017">
+    <Name>激情</Name>
+    <Desc>情感等级每提升1级，对包括自身在内的所有角色施加3层“烧伤”。
+所有骰子的威力增加，数值等于情感等级÷2（向下取整）</Desc>
+  </PassiveDesc>
+    <PassiveDesc ID="1301018">
+    <Name>过热</Name>
+    <Desc>幕开始时，若自身“烧伤”不少于15层，则进入混乱抗性变弱、造成伤害量增加的过热状态</Desc>
+  </PassiveDesc>
+
+  <!--1페이즈에 나옴-->
+  <PassiveDesc ID="1301019">
+    <Name>沸腾之心</Name>
+    <Desc>体力不会低于60%。陷入混乱状态时下一幕进入下一阶段；阶段改变时抗性改变，解除自身所有异常状态。</Desc>
+  </PassiveDesc>
+  
+  <!--2페이즈에 나옴-->
+  <PassiveDesc ID="1301030">
+    <Name>消逝之心</Name>
+    <Desc>不言之子死亡时，下一幕所有骰子的威力减少，数值等于已死亡的不言之子数量。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1301032">
+    <Name>沸腾之心</Name>
+    <Desc>体力不会低于30%。陷入混乱状态时下一幕进入下一阶段；阶段改变时抗性改变，解除自身所有异常状态。</Desc>
+  </PassiveDesc>
+  
+  <!-- 잡몹 -->
+  <PassiveDesc ID="1301021">
+    <Name>燃起之心</Name>
+    <Desc>受到的“烧伤”伤害量减半，从生成的下一幕起，每幕开始时获得1层“强壮”、1层“忍耐”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301022">
+    <Name>过热</Name>
+    <Desc>幕开始时，若自身“烧伤”不少于15层，则进入混乱抗性变弱、造成伤害量增加的过热状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1301023">
+    <Name>燃烧</Name>
+    <Desc>过热状态期间获得3层“易损”，攻击命中时对目标施加1层“烧伤”，并改变使用的战斗书页。</Desc>
+  </PassiveDesc>&gt;
+  
+  
+  <!--뒤틀림-->
+  <PassiveDesc ID="1401011">
+    <Name>火种借威</Name>
+    <Desc>存活期间，友方每张书页的第1颗攻击型骰子施加的“烧伤”层数+1；死亡后，友方被攻击命中时获得1层“烧伤”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1401012">
+    <Name>过热</Name>
+    <Desc>幕开始时，若自身“烧伤”不少于10层，则进入造成伤害量增加的过热状态。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1401014">
+    <Name>灼热渴望</Name>
+    <Desc>每3幕将“灼热渴望”添加至手中并使用。</Desc>
+  </PassiveDesc>&gt;
+  <PassiveDesc ID="1401017">
+    <Name>拘束</Name>
+    <Desc>命中“拘束”不少于3层的对手时，下一幕使其无法行动</Desc>
+  </PassiveDesc>&gt;
+
+</PassiveDescRoot>

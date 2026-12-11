@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!--에일린 1차-->
+  <BattleCardAbility ID="elieenalliespower2">
+    <Desc>[使用時] 下一幕對友方齒輪信徒施加2層「強壯」</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="elieenallieshp10">
+    <Desc>[使用時] 為友方齒輪信徒恢復10點體力</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="elieenalliesquickness2">
+    <Desc>[使用時] 下一幕對友方齒輪信徒施加2層「迅捷」</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="eileen_Stun">
+    <Desc>[命中] 使目標下一幕陷入「無法行動」狀態</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="eileen_Text">
+  </BattleCardAbility>
+
+  <!--잔향악단 하층-->
+  <!--에일린-->
+  <BattleCardAbility ID="smokeSelf1">
+    <Desc>[使用時] 獲得1層「煙氣」</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smokeatkbyburnbuf">
+    <Desc>[命中] 若目標處於「燒傷」狀態，則對目標施加「煙氣」，施加層數等同於目標現有的「煙氣」層數</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smoke2addatk">
+    <Desc>[使用時] 若目標的「煙氣」層數不少於5，則本書頁攻擊型骰子獲得「[命中] 對目標施加2層『煙氣』」</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="dmgupbysmokebuf">
+    <Desc>[命中] 傷害量增加，數值等同於（目標的「煙氣」層數×0.5）</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="strength2quickness2friendbytargetsmoke">
+    <Desc>[使用時] 若目標的「煙氣」層數不少於5，則下一幕對1名友方施加2層「迅捷」、2層「強壯」</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="smoke5atkandStun">
+    <Desc>[命中] 對目標施加5層「煙氣」，並使其下一幕陷入「無法行動」狀態</Desc>
+  </BattleCardAbility>
+ 
+</BattleCardAbilityDescRoot>

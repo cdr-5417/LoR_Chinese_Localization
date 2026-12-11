@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScenarioRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Chapter ID="999">
+    <Title>异想体战斗</Title>
+  </Chapter>
+  <Group>
+    <GroupName>异想体</GroupName>
+    <Episode>
+      <EpisodeName>情节1</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆内</PlaceName>
+        <Dialog ID="0" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela1</VoiceFile>
+          <Content>跟你一开始撂下的话比起来，现在倒是在老实地干着活了啊。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland1</VoiceFile>
+          <Content>……见面礼给得那么狠，还指望我怎么回话啊？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland2</VoiceFile>
+          <Content>我也吓得够呛啊。掉进个鬼知道是哪的地方，碰见的头一个人上来就卸我手脚……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland3</VoiceFile>
+          <Content>最开始确实两眼一抹黑的，但干了几次之后，大概也知道要怎么接待来宾了。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland4</VoiceFile>
+          <Content>当然也不是完全没有怨言……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela2</VoiceFile>
+          <Content>怨言？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland5</VoiceFile>
+          <Content>又来又来，又那样瞪着我。我话都不敢讲了……</Content>
+        </Dialog>
+        <Dialog ID="7" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela3</VoiceFile>
+          <Content>……少废话，快说。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland6</VoiceFile>
+          <Content>也没啥……就是觉得，光我一个人接待还是有点吃力啊。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland7</VoiceFile>
+          <Content>单个来的还好，可要是一下子来一群，我就在想……这一大帮子人要怎么对付得过来啊。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland8</VoiceFile>
+          <Content>总会有我一个人搞不定的时候吧？现在来的都是些空架子帮派，所以我还能应付。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland9</VoiceFile>
+          <Content>再加上还得引出什么感情……你不是说不能直接把来宾杀了吗。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela4</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland10</VoiceFile>
+          <Content>……干嘛啊，那微妙的表情。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela5</VoiceFile>
+          <Content>倒也不是没有办法。虽然我不确定那能否算得上是好办法……</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland11</VoiceFile>
+          <Content>你要亲自上？</Content>
+        </Dialog>
+        <Dialog ID="16" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela6</VoiceFile>
+          <Content>不，但有可以代为提供帮助的存在。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland12</VoiceFile>
+          <Content>你说的存在是指？</Content>
+        </Dialog>
+        <Dialog ID="18" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela7</VoiceFile>
+          <Content>那些曾拥有强大力量，如今却只剩着一口气、连形体都难以维持的存在……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland13</VoiceFile>
+          <Content>这图书馆里除了你和我，我就没见过其他会喘气的。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela8</VoiceFile>
+          <Content>它们正与能协助你的司书们一同沉睡在书中，那里被建成了最适合它们生存的地方。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland14</VoiceFile>
+          <Content>司书？书里的存在？</Content>
+        </Dialog>
+        <Dialog ID="22" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela9</VoiceFile>
+          <Content>现在你只需要知道这些。重要的是，这会对图书馆的成长有所帮助。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland15</VoiceFile>
+          <Content>行吧，就当是这样……那这些“沉睡的存在”要怎么帮我们？</Content>
+        </Dialog>
+        <Dialog ID="24" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela10</VoiceFile>
+          <Content>你进入书里，把困在其中的司书带出来即可。司书们恐怕正出于不同的原因，被它们的力量侵蚀着。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela11</VoiceFile>
+          <Content>它们状态很不稳定，大概不会信任我们。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland16</VoiceFile>
+          <Content>也就是说会把我们当入侵者……</Content>
+        </Dialog>
+        <Dialog ID="27" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela12</VoiceFile>
+          <Content>没错。但如果能通过所有的试炼……它们大概也会接纳你吧。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland17</VoiceFile>
+          <Content>也太玄乎了吧……你说它们现在虚弱得很，真能派上用场吗？</Content>
+        </Dialog>
+        <Dialog ID="29" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela13</VoiceFile>
+          <Content>不是让它们去直接接待来宾。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela14</VoiceFile>
+          <Content>如果能理解并接纳它们，它们就会或直接或间接地赋予司书力量。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland18</VoiceFile>
+          <Content>还是云里雾里的，太玄乎了……</Content>
+        </Dialog>
+        <Dialog ID="32" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland19</VoiceFile>
+          <Content>反正就是，它们会给我们试炼，只有通过试炼才能获得认可，借用力量，对吧。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland20</VoiceFile>
+          <Content>进入书里……吗……简直是童话里才会有的情节啊……</Content>
+        </Dialog>
+        <Dialog ID="34" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch0_prol_ep0_Angela15-01</VoiceFile>
+          <Content>正如你所说的，为了最大程度引出来宾的感情，我们需要那份力量……希望你能成功。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch0_prol_ep0_Roland21</VoiceFile>
+          <Content>是是，我哪敢不从啊……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

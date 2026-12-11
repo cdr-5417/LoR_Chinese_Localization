@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+        
+    <!-- 엘레나 뒤틀림 -->
+    <BattleEffectText ID="ForbidRecovery">
+      <Name>無法恢復</Name>
+      <Desc>{0}幕期間，無法恢復體力和混亂抗性。</Desc>
+    </BattleEffectText>
+
+    <!-- 아르갈리아 뒤틀림 -->
+    <BattleEffectText ID="ArgaliaUpsurge">
+      <Name>高潮</Name>
+      <Desc>幕開始時獲得「強壯」和「忍耐」各{0}層</Desc>
+    </BattleEffectText>
+
+    <!-- 플루토 뒤틀림 -->
+    <BattleEffectText ID="PlutoUnfairProtect">
+      <Name>不當的契約：守護</Name>
+      <Desc>持有「不當的契約：守護」</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairAtk">
+      <Name>不當的契約：攻擊</Name>
+      <Desc>持有「不當的契約：攻擊」</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="PlutoUnfairLight">
+      <Name>不當的契約：光</Name>
+      <Desc>持有「不當的契約：光」</Desc>
+    </BattleEffectText>
+
+    <BattleEffectText ID="onlypage_eileen_Keyword">
+      <Name>艾琳專用戰鬥書頁</Name>
+      <Desc>僅可裝備在艾琳之頁上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_oswald_Keyword">
+      <Name>奧斯瓦爾德專用戰鬥書頁</Name>
+      <Desc>僅可裝備在奧斯瓦爾德之頁上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_greta_Keyword">
+      <Name>格蕾塔專用戰鬥書頁</Name>
+      <Desc>僅可裝備在格蕾塔之頁上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_bremen_Keyword">
+      <Name>不來梅專用戰鬥書頁</Name>
+      <Desc>僅可裝備在不來梅之頁上</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="onlypage_jaeheon_Keyword">
+      <Name>在憲專用戰鬥書頁</Name>
+      <Desc>僅可裝備在在憲之頁上</Desc>
+    </BattleEffectText>
+    
+  </effectTextList>  
+</BattleEffectTextRoot>

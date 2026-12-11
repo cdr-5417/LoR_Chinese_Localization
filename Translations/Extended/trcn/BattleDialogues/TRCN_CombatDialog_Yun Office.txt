@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Yun Office</GroupName>
+  <Character ID="Finn">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……我一定要向代表證明自己。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我還有很多不足之處……還請多多指教！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">很害怕……但我還是想贏。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真的贏了嗎……？……我做到了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我也有能做到的事啊……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不想……就這麼倒下……</BattleDialog>
+      <BattleDialog ID="DEATH_1">明明才剛當上收尾人……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">真、真的可以……就這麼繼續下去嗎……？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">怎麼會……這樣……感覺越來越招架不住了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">怎麼辦？我到底該怎麼辦……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……我真的做到了！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">對不起……！但我必須贏。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">開局不錯！保持這股勢頭吧。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yun">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">沒必要再拖了，乾脆地做個了斷吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">先一步到的那傢伙，被你們解決掉了？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這幫傢伙可沒表面上看著的那麼弱，得打起精神了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">芬恩連這麼點小事都辦砸了？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不管怎麼說，這兒的書我們就好好收下了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……我居然輸了……？……真難看啊。</BattleDialog>
+      <BattleDialog ID="DEATH_1">居然一個人對付了這種傢伙……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……艾莉，這段時間辛苦你了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">只是死了個人，還不至於讓我退縮。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">若無其事地帶過，顯然更有利吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">沒剩幾個了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">感覺不錯，看來能穩穩拿下了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">很好，趁這股勁把你們通通解決掉。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">這傢伙明明前不久才升了8階收尾人，高興得不得了……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Eri">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我要使全力狠狠來一下嘍～會有點痛哦。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">真以為我會栽在這種半吊子手裡？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">管好你自己吧，我自有分寸。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這也結束得太輕鬆了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這書……真能派上用場嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我憑什麼要落到這種下場啊……</BattleDialog>
+      <BattleDialog ID="DEATH_1">早知道就不跟來了……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">反正人遲早都會死的，他只是先走一步……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我只會顧好我自己。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……怎麼感覺情況越來越危險了？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">也太鬆懈了吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">看吧，我就說我不可能會輸的嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">敢小瞧我，這下吃大虧了吧～</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">之前把話說得那麼滿，現在丟下我先走算什麼啊！</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

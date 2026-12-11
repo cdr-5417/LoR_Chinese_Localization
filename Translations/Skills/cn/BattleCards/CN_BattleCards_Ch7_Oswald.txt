@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703501">
+      <LocalizedName>一起开心地玩吧～</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703502">
+      <LocalizedName>肯定会吓你一跳的哦！？&lt;color="red"&gt;♥&lt;/color&gt;</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 恢复5点体力</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 恢复5点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703503">
+      <LocalizedName>砰！～砰砰！！♣</LocalizedName>
+      <Ability>[做得真好～] 最后一颗骰子拼点失败时，下一幕对目标施加1层“迅捷”和1层“忍耐”</Ability>
+      <Behaviour ID="0">[拼点胜利] 最后一颗骰子的威力+1</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 最后一颗骰子的威力+1</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕封印目标的1颗速度骰子</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703504">
+      <LocalizedName>接好咯～！♣</LocalizedName>
+      <Ability>[做得真好～] 第一颗骰子拼点失败时，下一幕对目标施加1层“强壮”</Ability>
+      <Behaviour ID="0">[拼点胜利] 摧毁目标剩余的所有骰子</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703505">
+      <LocalizedName>试试跳过去吧？◆</LocalizedName>
+      <Ability>[做得真好～] 所有拼点均失败时，为目标恢复2点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703506">
+      <LocalizedName>我们很需要你哦～？</LocalizedName>
+      <Ability>[使用时] 使目标陷入混乱状态，下一幕对目标施加“蛊惑”。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703507">
+      <LocalizedName>CLIMAX！！！</LocalizedName>
+      <Ability>[使用时] 下一幕对目标随机施加以下一种状态：2层“易损”、2层“解除武装”、2层“虚弱”、2层“守护”、2层“强壮”或2层“忍耐”</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703511">
+      <LocalizedName>轻巧投掷</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703512">
+      <LocalizedName>X字斩击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703513">
+      <LocalizedName>断头台</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 摧毁目标的下一颗骰子</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703514">
+      <LocalizedName>连续飞刀</LocalizedName>
+      <Ability>若最后一颗骰子未能造成伤害，则下一幕获得2层“虚弱”</Ability>
+      <Behaviour ID="0">[拼点胜利] 下一颗骰子的威力+1，下一幕对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 下一颗骰子的威力+1，下一幕对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 下一颗骰子的威力+1，下一幕对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="3">[命中] 下一幕获得1层“迅捷”和1层“强壮”</Behaviour>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="703521">
+      <LocalizedName>激励的咏叹调</LocalizedName>
+      <Ability>[使用时] 为当前体力最低的友方恢复8点体力</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703522">
+      <LocalizedName>守护的咏叹调</LocalizedName>
+      <Ability>[使用时] 对当前体力最低的友方施加2层“守护”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703523">
+      <LocalizedName>勇气的咏叹调</LocalizedName>
+      <Ability>[使用时] 对当前体力最低的友方施加1层“强壮”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703524">
+      <LocalizedName>毛骨悚然的嗓音</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成8点混乱伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703525">
+      <LocalizedName>四处回荡的恐惧</LocalizedName>
+      <Behaviour ID="0">[命中] 对目标造成4点混乱伤害</Behaviour>
+      <Behaviour ID="1">[命中] 对目标造成4点混乱伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703526">
+      <LocalizedName>毛骨悚然的嗓音</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成8点混乱伤害</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1305011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305012">
+    <Name>哪有工夫陷入混亂呀！</Name>
+    <Desc>受到攻擊和反震傷害造成的混亂傷害量減半。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305013">
+    <Name>我們很需要你哦～？</Name>
+    <Desc>第2幕對當前體力最高的司書使用施加「蠱惑」的書頁。
+幕結束時若該司書的「蠱惑」已解除，則2幕後再次使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305014">
+    <Name>同臺共演</Name>
+    <Desc>幕開始時，對持有「蠱惑」的司書施加1層「強壯」、1層「忍耐」和3層「守護」。若該司書在幕結束時處於混亂狀態，則奧斯瓦爾德受到60點混亂傷害。
+「蠱惑」解除2次時，下一幕使用群體攻擊書頁。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305021">
+    <Name>和大家一起演出好開心……！</Name>
+    <Desc>此角色被擊殺時，幕結束時對奧斯瓦爾德造成40點混亂傷害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305022">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305031">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NormalInvitation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>1.1</Version>
+  <Workshop>
+    <ID>lor.chinese_localization@origin</ID>
+    <Title>【简繁中文】全文本重译及字体UI修复</Title>
+    <Description>在游戏设置中选择简体中文或繁体中文即可切换对应重译文本。
+剧情内按F6会弹出多语言浮窗，连按F6会在韩语→官方简中→日语→英语→关闭之间循环切换。
+可在设置中单独开关“Mod 汉化”与“技能翻译”。</Description>
+    <Tag />
+    <PreviewImage />
+  </Workshop>
+  <InvitationFile>
+    <Stage Exist="false" />
+    <EnemyUnit Exist="false" />
+    <EquipPage_Enemy Exist="false" />
+    <EquipPage_Librarian Exist="false" />
+    <DropBook Exist="false" />
+    <CardDropTable Exist="false" />
+    <CardInfo Exist="false" />
+    <Deck Exist="false" />
+    <Dialog Exist="false" />
+    <BookDesc Exist="false" />
+    <Passive Exist="false" />
+  </InvitationFile>
+</NormalInvitation>

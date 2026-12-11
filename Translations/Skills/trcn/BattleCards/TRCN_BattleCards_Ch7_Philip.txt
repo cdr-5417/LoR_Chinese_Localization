@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703111">
+      <LocalizedName>殘霞冷盡</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703112">
+      <LocalizedName>碰撞的情感</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼點勝利] 對雙方各施加1層「燒傷」</Behaviour>
+      <Behaviour ID="1">[拼點勝利] 對雙方各施加1層「燒傷」</Behaviour>
+      <Behaviour ID="3">[拼點勝利] 對雙方各施加1層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703113">
+      <LocalizedName>絕望烙印</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 累積3點負面情感</Behaviour>
+      <Behaviour ID="1">[命中] 累積3點負面情感</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703114">
+      <LocalizedName>熾烈的勇氣</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 對目標施加2層「燒傷」</Behaviour>
+      <Behaviour ID="1">[命中] 對目標施加1層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703115">
+      <LocalizedName>猛烈氣勢</LocalizedName>
+      <Ability>[戰鬥開始時] 下一幕獲得2層「強壯」，下一幕施加的「燒傷」層數+2</Ability>
+      <Behaviour ID="0">[拼點勝利] 對雙方各施加1層「燒傷」</Behaviour>
+      <Behaviour ID="1">[命中] 對目標施加1層「燒傷」</Behaviour>
+      <Behaviour ID="2">[命中] 對目標施加1層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703116">
+      <LocalizedName>焦灼的勇氣</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 若目標的「燒傷」不少於10層，則對所有角色施加1層「燒傷」</Behaviour>
+      <Behaviour ID="1">[命中] 若目標的「燒傷」不少於10層，則對所有角色施加1層「燒傷」</Behaviour>
+      <Behaviour ID="2">[命中] 若目標的「燒傷」不少於10層，則對所有角色施加1層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703117">
+      <LocalizedName>拘束</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕對目標施加2層「虛弱」、2層「解除武裝」、2層「束縛」</Behaviour>
+      <Behaviour ID="2">[拼點勝利] 對雙方各施加1層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703118">
+      <LocalizedName>悲傷之創</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703119">
+      <LocalizedName>復燃一擊</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 對目標施加5層「燒傷」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703110">
+      <LocalizedName>灼熱絕望</LocalizedName>
+      <Behaviour ID="1">[命中] 對目標施加3層「燒傷」</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="703121">
+      <LocalizedName>低語</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1"/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703122">
+      <LocalizedName>振翅</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕對目標施加1層「虛弱」</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703123">
+      <LocalizedName>折磨</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕對目標施加1層「解除武裝」</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕對目標施加1層「虛弱」</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

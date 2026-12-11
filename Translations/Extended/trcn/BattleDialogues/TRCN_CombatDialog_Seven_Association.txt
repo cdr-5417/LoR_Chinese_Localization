@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>SevenAssociation</GroupName>
+  <Character ID="Dante">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">做好準備，不要輕率冒進。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">別拖後腿，都聽明白了吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">別傻站著！不知道這種時候專注最重要嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">虧得這裡還是都市夢魘，實力這麼寒磣……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">怎麼可能……我居然……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">想獲得情報，得付出這麼大的代價嗎……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">快站起來！你也想落得同樣的下場嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……果然不會輕易交出來啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">不要放鬆警惕。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">哼，就算拿「試煉」這種冠冕堂皇的字眼粉飾了一番……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">真沒勁。你們就不能快點解決嗎？</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="SevenFixers">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">真的能搞到關於翼的高級情報吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這單要是能成，說不定能升上去不少。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">情報再怎麼珍貴……值得拿命去換嗎……？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">順利的話，3科也許能得到大力支援？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">還是先專心戰鬥吧……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">憑這個，能從協會那裡爭取到一點支援嗎……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">回去把剩下的收尾工作處理完吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">交給上頭的報告晚點再寫吧……已經夠累的了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我可沒想過……會這樣死掉。</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……早知道就不來這種鬼地方了……！</BattleDialog>
+      <BattleDialog ID="DEATH_2">還是太魯莽了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……對方也不打算輕易交出來啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不過是盡了本分。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">這種場面到底要看到什麼時候，日子才能好過點啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">誰叫你不管不顧地衝上來。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還真夠鬆懈的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這下任務應該能輕鬆不少了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

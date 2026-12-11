@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1309011">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309012">
+    <Name>昨日之约</Name>
+    <Desc>第2幕召唤4个复制助理司书的外形、属性及战斗书页的影子。所有影子被移除时进入下一阶段。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309013">
+    <Name>魔法结界</Name>
+    <Desc>免疫异常状态，不受反震伤害。（仅第一阶段生效）</Desc>
+  </PassiveDesc>
+  
+  <!--2페이즈에 나옴-->
+  <PassiveDesc ID="1309014">
+    <Name>变得有趣起来了呢</Name>
+    <Desc>混乱抗性改变。每5幕使用群体攻击书页，受到的混乱伤害随群体攻击书页未能造成伤害的次数增加。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1309021">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309022">
+    <Name>阴影</Name>
+    <Desc>拥有与其外形所模仿的司书相同的体力、混乱抗性、抗性及被动能力，使用该司书的战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1309023">
+    <Name>我才是真的！！！</Name>
+    <Desc>每2幕使用强力战斗书页。</Desc>
+  </PassiveDesc>
+  
+  
+</PassiveDescRoot>

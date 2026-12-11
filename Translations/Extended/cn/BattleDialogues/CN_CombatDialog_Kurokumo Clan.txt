@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Kurokumo Clan</GroupName>
+  <Character ID="Sayo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">这群可爱的小喽啰，是从哪儿凑到一块的呀～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">一口气做个了断吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">既然执意要赢过我们……各位，准备动手吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">经此一事，各位也该长点记性了吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">要是乖乖夹起尾巴做人，也不至于落得这般下场……真可惜呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">要不是因为那个狗头，事情本该顺顺利利的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">啧，就这点本事，也敢出头护着我？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这可不行……你该做的事还没做完呢，不是吗？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">局势的发展有些堪忧呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">本事不济，就该趁早下桌才是。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">各位似乎有些急躁呢～是心里没底吗？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">跟传闻中的相比，还真是差劲呢。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">这边就交给我来应付吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">看来不是什么好对付的敌人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">不到最后一刻，绝不能放松警惕。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">来之前已经打过一场了，还真是累得够呛啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">看来都解决了，赶紧回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……是我能力不足。抱歉了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">本来不该这么白白送命的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">先前耗了太多体力，这种状态……还是力不从心吗。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不能再让任何人掉队了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">就凭这点本事也想拦住我？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">动手之前，本就该量力而行。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">很遗憾，你们还是趁早死心吧。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Yang">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">呼～好累……累死人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">到底什么时候才能不弄得满身脏血啊？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">慌慌张张的，可讨不到半点好处哦～</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">那家伙还真不是随便把人送来的啊？有不少稀奇古怪的东西。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">弱成这样，真没眼看啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">该死……你们知道得罪黑云会是什么下场吗……？</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">这攻势……相当凌厉啊。得小心点了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">怎么可能……我竟然会栽在这种垃圾手里？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">再这么折损下去，情况可就不妙了……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哈，没想到我露出的破绽比预想中还多啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">干我们这行，可不是闹着玩的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">那种程度的攻击，根本用不着躲。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Normal Enemies">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">绝不会让任何刀锋碰到小夜大人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">敢找黑云会的麻烦……胆子倒是不小。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我先上了。请各位做好准备……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">做到这个份上，应该算是圆满收工了吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">真想去热乎乎的澡堂泡个澡，把这身脏血洗干净。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">没想到我居然会……犯下这种失误……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">快、快逃吧。这地方透着一股说不出的危险……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">又倒了一个……情况不太妙啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">脊背发凉。该死……怪吓人的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">接下来得更加小心行事了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">身手倒是不错……只可惜最后的判断太过轻率了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我可没打算放你们活着回去。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

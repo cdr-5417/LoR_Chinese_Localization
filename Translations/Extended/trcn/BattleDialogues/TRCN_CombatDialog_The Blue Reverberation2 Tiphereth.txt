@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Tiphereth</GroupName>
+  <Character ID="T_O_Oswald">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">噢吼吼！演出開始啦～</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">來吧，來吧！讓無盡的歡笑與掌聲響徹全場吧！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">請為陪伴我們到最後的各位小丑……獻上熱烈的掌聲！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">那束聚光燈，明明只屬於我……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">天、天哪……我們的團員……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我們只是想為大家帶去歡笑啊！為什麼這麼對我們！！！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哎呀，看來有位小丑玩得超～級開心呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">開心到想在地上打滾了吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">果然！我的演出能讓所有人都開懷大笑。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">唱得再響亮些吧！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Tiphereth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">沒事，照往常那樣來就好。大家都明白吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……大家辛苦了。先收拾一下，然後等著吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……不，我們一定做得到。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在就倒下還太早了！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">只要彼此信任，繼續前進，就一定能……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不會再讓你們得逞了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">打起精神來，我們還有希望。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">雖然會很吃力，但大家再加把勁，壓過去吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我自己應付得過來……你們還是先顧好自己吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">幹得不錯。大家都沒累著吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不會這麼快就怕了吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">唔……其他人應該也能應付得來吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">抱歉……我已經到極限了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">剩下的交給我就好。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這點程度還打不倒我。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……得全力以赴了呢！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">這邊已經搞定啦～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">雖然有些棘手……不過確實是群有趣的傢伙呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">大家狀態都還好吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">也只能由我們……親自動手了吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">還好順利結束了，對吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">還以為能多幫上點忙的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">越是這種時候……越要保持冷靜。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">無論是長相還是做派，都讓人噁心……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">其他人還能撐得住嗎？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">感覺連我都變成小丑了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我這邊還算應付得來。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">那歌聲吵得我腦袋到現在還在嗡嗡響……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">感覺像是進了馬戲團一樣……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">能為人帶去歡笑的演出嗎……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">總覺得……好像被這幫小丑耍得團團轉……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">應該會有更好的解決辦法……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">雖然有些不安……但我會連你的份一起戰鬥下去的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">可不能小看他們。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">好，就照這個勢頭繼續推進吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">感覺就像是……在登臺演出呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">看著就好噁心……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="T_O_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">和之前見過的那幫傢伙差不多。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Tiphereth大人，我們要回去了嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">別被他們牽著鼻子走，鬧大了可就不好收拾了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……不成問題。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">已經不剩多少了……再堅持一下。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我是不太喜歡這麼吵的演出。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">那小丑也就嘴上功夫厲害……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我可沒興趣奉陪你們的演出。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

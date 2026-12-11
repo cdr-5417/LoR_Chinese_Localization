@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Netzach</GroupName>
+  <Character ID="N_B_Bremen">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">汪汪！咯咯噠～咴咴～！！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">咯……咯咯噠～！！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">咴昂。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">咯……咯……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">汪！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">汪汪汪！！汪汪汪！！！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">咯～！！汪汪！！！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">咴咴～！！！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="N_B_Netzach">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">嗯……不試試怎麼知道呢。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我實在……不太喜歡啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……這次也沒能幫上忙啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">好像越來越危險了……大家再打起些精神來吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">大家都是為了活下去，才這麼拼命戰鬥的吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">現在，我不會再逃避了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">情況……好像不太妙啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">已經慢慢習慣這種事了呢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">哈啊……真是瘋了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">吵鬧的聲音好像漸漸消失了呢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">再加把勁吧……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="N_B_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">嘛，我們也沒理由擋不住吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">Netzach大人……其他樓層不要緊吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">情況不妙。再這麼下去……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這麼下去真的沒問題嗎……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">還是很有希望擋住他們的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……我們被壓著打了啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">得把剩下的也解決掉吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">照這個勢頭下去……也不是沒可能。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">該怎麼做……我心裡大致有數了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="N_B_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">那、那個，Netzach大人，我們真的沒問題嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">能平安結束真是太好了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">就算少了我……也沒問題吧……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">感覺很危險啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我們已經……不能撤退了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">大家……好像都已經筋疲力盡了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">很好……打中了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">旁邊那些傢伙看著也不太正常……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這種事，誰都想快點結束吧……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="N_B_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">嚯，居然長著三個腦袋……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真難搞……這力量還真不容小覷。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">簡直是一群怪物……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">那到底是什麼啊……到底是怎麼使出那種力量的？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">頭疼啊……想不出對策。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">總會……有辦法的吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">好險。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">再多撐一會兒吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">很好，慢慢看到點出路了吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="N_B_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">扭曲嗎……氣氛有些不太妙啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要是再拖一會兒可就危險了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">抱歉……我撐不住了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">剩下的人可得多加小心。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">該死……一點都不好對付啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">怎麼才能讓它發揮不出那股力量呢……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">好麻煩……還剩多少？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">能全部解決掉嗎……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">倒也不是完全沒有勝算……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

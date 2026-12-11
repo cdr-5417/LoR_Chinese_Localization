@@ -1,0 +1,2013 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScenarioRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Chapter ID="101">
+    <Title>Sephirah剧情</Title>
+  </Chapter>
+  <Group>
+    <GroupName>漫谈</GroupName>
+    <Episode>
+      <EpisodeName>漫谈1</EpisodeName>
+      <Place>
+        <PlaceName>地点</PlaceName>
+        <Dialog ID="0" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland1-01</VoiceFile>
+          <Content>在聊什么呢，一个个这么严肃？</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod1</VoiceFile>
+          <Content>这可是重大事件……</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod1</VoiceFile>
+          <Content>没错。这可不能就这么算了。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth1-01</VoiceFile>
+          <Content>真伤脑筋！</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉1</VoiceFile>
+          <Content>说说看，出什么事了。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth2</VoiceFile>
+          <Content>Netzach跑路了！</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod2-01</VoiceFile>
+          <Content>这次图书馆的清扫工作，轮到艺术层负责了。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland2-01</VoiceFile>
+          <Content>唔嗯？</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod3</VoiceFile>
+          <Content>您是想到什么了吗？</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland3-01</VoiceFile>
+          <Content>没，没有，怎么会。咳咳……</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod2</VoiceFile>
+          <Content>好像把所有的助理司书也全带着躲起来了……</Content>
+        </Dialog>
+        <Dialog ID="11" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉2</VoiceFile>
+          <Content>清扫？我可没命令过你们去打扫卫生吧。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod4-02</VoiceFile>
+          <Content>各层负责的区域是自行管理的，但公共走廊，我们一致认为还是轮流清扫比较好。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉3</VoiceFile>
+          <Content>你们倒挺会给自己找事做的。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod3</VoiceFile>
+          <Content>会有什么问题吗……？</Content>
+        </Dialog>
+        <Dialog ID="15" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉4</VoiceFile>
+          <Content>……没什么问题。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod4</VoiceFile>
+          <Content>太好了……</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth3-02</VoiceFile>
+          <Content>所以我们正发愁呢！Netzach到底躲到哪里去了啊！</Content>
+        </Dialog>
+        <Dialog ID="18" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉5</VoiceFile>
+          <Content>哈啊……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉6</VoiceFile>
+          <Content>喏，这是Netzach。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach1-01</VoiceFile>
+          <Content>什……什么……怎么回事……</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉7</VoiceFile>
+          <Content>在图书馆里找人再带过来，对我来说轻而易举。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth4-01</VoiceFile>
+          <Content>Netzachhh！不是说好了要按顺序轮流打扫走廊的嘛！</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod5</VoiceFile>
+          <Content>轮到自己了却逃跑，太过分了……</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod5</VoiceFile>
+          <Content>这一身的酒气。连后面的助理司书也是……</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach2</VoiceFile>
+          <Content>……这都是有原因的。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth5-02</VoiceFile>
+          <Content>什么原因？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod6-02</VoiceFile>
+          <Content>我倒想听听看。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland4-01</VoiceFile>
+          <Content>好啦好啦，Netzach下次会注意的，这事儿就这么算了吧。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod7-02</VoiceFile>
+          <Content>不，我必须要听。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth6-03</VoiceFile>
+          <Content>Netzachhhhh！</Content>
+        </Dialog>
+        <Dialog ID="31" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach3-01</VoiceFile>
+          <Content>……我是讨厌打扫，可我本来是想干的。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach4</VoiceFile>
+          <Content>但我正一个人发牢骚的时候，罗兰说他发现了一个偷懒的好地方……</Content>
+        </Dialog>
+        <Dialog ID="33" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach5</VoiceFile>
+          <Content>还说只要分他点酒就告诉我，这样就不用打扫……唔唔！！</Content>
+        </Dialog>
+        <Dialog ID="34" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland5</VoiceFile>
+          <Content>这位朋友还醉得挺厉害啊。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland6</VoiceFile>
+          <Content>酒量不行还这么爱喝，哈哈哈……</Content>
+        </Dialog>
+        <Dialog ID="36" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod6</VoiceFile>
+          <Content>……罗兰。Netzach说的，是真的吗？</Content>
+        </Dialog>
+        <Dialog ID="37" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland7</VoiceFile>
+          <Content>啊，不是……怎么会呢。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod8-01</VoiceFile>
+          <Content>这么一说，您身上也有一股淡淡的酒味呢。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth7-04</VoiceFile>
+          <Content>太让人失望了！</Content>
+        </Dialog>
+        <Dialog ID="40" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland8</VoiceFile>
+          <Content>我错了！我也会帮Netzach一起打扫的，就原谅我吧！</Content>
+        </Dialog>
+        <Dialog ID="41" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch8_Talk_ep1_安吉拉8</VoiceFile>
+          <Content>不，不光是今天。从今往后你也加入清扫轮值吧。</Content>
+        </Dialog>
+        <Dialog ID="42" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland9</VoiceFile>
+          <Content>啥？</Content>
+        </Dialog>
+        <Dialog ID="43" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Hod7</VoiceFile>
+          <Content>好主意。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Yesod9</VoiceFile>
+          <Content>那样的话，这次的事我就睁一只眼闭一只眼了。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Malkuth8-03</VoiceFile>
+          <Content>以后的清扫就拜托你啦！</Content>
+        </Dialog>
+        <Dialog ID="46" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep1_Netzach6-01</VoiceFile>
+          <Content>……罗兰，您也挺会给自己找事做呢。</Content>
+        </Dialog>
+        <Dialog ID="47" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch8_Talk_ep1_Roland10</VoiceFile>
+          <Content>哎……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈2</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-社会层</PlaceName>
+        <Dialog ID="0" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura1</VoiceFile>
+          <Content>把你这副嬉皮笑脸从我眼前拿开。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed1</VoiceFile>
+          <Content>哎～又这样。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura2</VoiceFile>
+          <Content>哈啊……你还是当个铁疙瘩的时候看着顺眼些。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed2</VoiceFile>
+          <Content>噢，真的？能被Gebura夸一句可不容易……看来今天运气挺好啊～？</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura3</VoiceFile>
+          <Content>啥？那不是在夸你……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth1</VoiceFile>
+          <Content>知道了知道了，所以你俩能不能消停会儿。不嫌烦吗？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura4</VoiceFile>
+          <Content>……是这蓝毛崽子不停地往我这塞咖啡。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura5</VoiceFile>
+          <Content>这苦得要命的玩意儿到底有啥好的，非要喝？</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed3</VoiceFile>
+          <Content>都说了，喝习惯了就好了嘛～</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura6</VoiceFile>
+          <Content>那你自己喝个够吧，我可不想习惯。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed4</VoiceFile>
+          <Content>别这样嘛～我可是特意为你们准备了甜口的……就看在这番诚意的份上，尝一口嘛～</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura7</VoiceFile>
+          <Content>那个……玛格丽特吗。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed5</VoiceFile>
+          <Content>对对，就是那个～</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed6</VoiceFile>
+          <Content>虽然它其实叫玛奇朵……</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura8</VoiceFile>
+          <Content>……都一样，不过这玩意儿的话，倒是凑合。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth2</VoiceFile>
+          <Content>我是觉得焦糖味太重了，不太喜欢……</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed7</VoiceFile>
+          <Content>所以这次，我还准备了维也纳咖啡～这款应该会好一些。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth3</VoiceFile>
+          <Content>虽然很感激你的体贴……但你为什么老是推荐咖啡啊？</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed8</VoiceFile>
+          <Content>这个嘛～我只是想着能有个懂咖啡的朋友也不错？</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth4</VoiceFile>
+          <Content>咖啡的话我也可以陪你喝啊，但你只对Gebura死缠烂打。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura9</VoiceFile>
+          <Content>这话我也想问。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed9</VoiceFile>
+          <Content>这个嘛……该怎么说呢。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed10</VoiceFile>
+          <Content>Gebura的……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed11</VoiceFile>
+          <Content>反应很有趣？</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura10</VoiceFile>
+          <Content>啥？</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth5</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed12</VoiceFile>
+          <Content>气氛好紧张啊……开玩笑的啦～</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed13</VoiceFile>
+          <Content>能借着一起喝咖啡的理由聚一聚，不也挺好的嘛～？</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed14</VoiceFile>
+          <Content>想把大家聚到一起，没有比喝杯咖啡更合适的理由了～</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth6</VoiceFile>
+          <Content>要不是这种事，大家确实都只待在自己的楼层各忙各的……</Content>
+        </Dialog>
+        <Dialog ID="30" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura11</VoiceFile>
+          <Content>那也不一定非得是咖啡吧？</Content>
+        </Dialog>
+        <Dialog ID="31" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth7</VoiceFile>
+          <Content>是因为找不到别的借口了吧？</Content>
+        </Dialog>
+        <Dialog ID="32" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed15</VoiceFile>
+          <Content>被你说中了呢～</Content>
+        </Dialog>
+        <Dialog ID="33" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Gebura12</VoiceFile>
+          <Content>行了。要是为了这个，以后我多带着Tiphereth过来露个面不就行了。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth8</VoiceFile>
+          <Content>我们倒也没熟到那种程度……</Content>
+        </Dialog>
+        <Dialog ID="35" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth9</VoiceFile>
+          <Content>非要做到这个份上来硬找个聚会的理由，也挺好笑的吧？</Content>
+        </Dialog>
+        <Dialog ID="36" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed16</VoiceFile>
+          <Content>你这么说，我深感荣幸～</Content>
+        </Dialog>
+        <Dialog ID="37" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Chesed17</VoiceFile>
+          <Content>那么，这杯咖啡……要尝尝看吗？</Content>
+        </Dialog>
+        <Dialog ID="38" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch8_Talk_ep2_Tiphereth10</VoiceFile>
+          <Content>你都特意准备了，也没理由拒绝吧！</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈3</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-哲学层</PlaceName>
+        <Dialog ID="0" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_1</VoiceFile>
+          <Content>你在这里，话倒是格外少。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_1</VoiceFile>
+          <Content>还需说些什么呢，我不过是在注视。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_2</VoiceFile>
+          <Content>注视吗……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_2</VoiceFile>
+          <Content>正是。或许会有人将此视作“视而不见”，你也是如此认为的吧。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_3</VoiceFile>
+          <Content>只是好奇。毕竟你我二人，很少有机会交谈。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_3</VoiceFile>
+          <Content>说是全无机会也不为过吧？你守着你的位置，我守着我的位置，都不曾离开过。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_4</VoiceFile>
+          <Content>都有闲暇留意我这样的人了……看来，我们确实比从前多了些余裕。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_4</VoiceFile>
+          <Content>你不喜欢这种变化吗？</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_5</VoiceFile>
+          <Content>这倒说不清呢。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_6</VoiceFile>
+          <Content>既然来了，不如喝杯热茶吧。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_5</VoiceFile>
+          <Content>……那就叨扰片刻。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_6</VoiceFile>
+          <Content>你没尝试过其他茶么？总是红茶。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_7</VoiceFile>
+          <Content>谁知道呢。红茶本就品类繁多，倒也无需刻意求新。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_8</VoiceFile>
+          <Content>啊，那位蓝发少爷，倒常向我推荐咖啡。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_7</VoiceFile>
+          <Content>如你所说，确实变了很多。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_9</VoiceFile>
+          <Content>这般下去，众人齐聚之日，或许不远了呢。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_10</VoiceFile>
+          <Content>是啊……想来，会与第一次齐聚时截然不同吧。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_8</VoiceFile>
+          <Content>众人齐聚，聊些无关紧要话题的日子，当真会到来吗。我看未必。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_11</VoiceFile>
+          <Content>但你心底，实则是期待着的吧。众人的心思想必都是这般。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_9</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Hokma_10</VoiceFile>
+          <Content>茶喝完了，我就先走了。多谢。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep3_Binah_12</VoiceFile>
+          <Content>下回得空再来吧。茶随时都备着。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈4</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-哲学层</PlaceName>
+        <Dialog ID="0" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_1-01</VoiceFile>
+          <Content>在重拾记忆的你们眼中，我是何种存在呢。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_1-01</VoiceFile>
+          <Content>啥？那种事现在怎么样都无所谓吧。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_2-01</VoiceFile>
+          <Content>比想象中更泰然自若啊。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_2-01</VoiceFile>
+          <Content>虽然是挺别扭，但你现在跟我处境一样了。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_1</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_3-01</VoiceFile>
+          <Content>Hod，把胸挺起来。畏畏缩缩的像什么样子……</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_4</VoiceFile>
+          <Content>那家伙已经不是过去的她了。以后的事说不准，但至少眼下不会伤害我们。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_2</VoiceFile>
+          <Content>啊……嗯。是啊……！对不起，Gebura。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_3-01</VoiceFile>
+          <Content>甚是有趣。虽然那副模样着实可怜，倒让我想再戏弄一番……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_4-01</VoiceFile>
+          <Content>但正如Gebura所言，我已不再是那个存在。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_5</VoiceFile>
+          <Content>看似终结，却又重获生机……倒也并非全然不同的存在。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_6</VoiceFile>
+          <Content>不过，即便我已无法再加害于你，你眼中的恐惧却丝毫未减呢。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_7-01</VoiceFile>
+          <Content>孩子啊，有何可惧？如今你我已身处相同境地。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_3</VoiceFile>
+          <Content>只是……好像还是第一次像这样面对面坐着聊天，有点紧张。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_8</VoiceFile>
+          <Content>不必忧虑。唤你们前来，不过是……想共饮一杯茶而已。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_9-02</VoiceFile>
+          <Content>趁茶未凉，饮上一杯如何。香气正暖，此时饮用最佳。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_4-01</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_5_a</VoiceFile>
+          <Content>红茶的汤色很清亮呢……还带点淡淡的甜味。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_10-01</VoiceFile>
+          <Content>放了些柠檬和蜂蜜。特意准备的。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_6</VoiceFile>
+          <Content>完全没闻到蜂蜜的香味呢，我还以为是放了糖。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_11</VoiceFile>
+          <Content>蜜香不显，是因与红茶相遇之时，香气便已逸散。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_12</VoiceFile>
+          <Content>糖若多了，茶便发腻。虽说这只是个人口味。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_5-01</VoiceFile>
+          <Content>……还不赖。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_13-01</VoiceFile>
+          <Content>你可知晓？红茶在不同地域，称呼亦有不同。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_7</VoiceFile>
+          <Content>啊……我听说过。有的地方看茶叶颜色叫黑茶，有的地方看茶汤颜色叫红茶。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_6</VoiceFile>
+          <Content>就是看重本质和看重结果的区别吧。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_14</VoiceFile>
+          <Content>或许也可这般理解。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_15-01</VoiceFile>
+          <Content>那么，你们想如何称呼这杯茶呢。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Hod_8-01</VoiceFile>
+          <Content>……好难的问题。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Gebura_7-01</VoiceFile>
+          <Content>谁管那个？怎么顺口怎么叫呗。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_16-02</VoiceFile>
+          <Content>既然你这么说，那便是如此吧。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep4_Binah_17_b</VoiceFile>
+          <Content>与你们交谈甚是愉悦。若想起了这茶香，下次再来便是。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈5</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-自然层</PlaceName>
+        <Dialog ID="0" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_1-01</VoiceFile>
+          <Content>元素起源……有效核电荷……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_2-01</VoiceFile>
+          <Content>……啊，是放这里吗？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_1-01</VoiceFile>
+          <Content>对，就放那儿，按顺序排好。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_1-01</VoiceFile>
+          <Content>这本放这边……Malkuth，能把那边的书拿过来吗？</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_1</VoiceFile>
+          <Content>知道了！好多深奥的书啊～</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_1</VoiceFile>
+          <Content>……为什么我们要大老远跑上来帮忙啊。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_2</VoiceFile>
+          <Content>没办法啊！突然来了一大堆要整理的书，现在就只剩那么高的地方还有空位……</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_3</VoiceFile>
+          <Content>要我自己一个人把书搬到那上面去……也太难了。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_4</VoiceFile>
+          <Content>本来Chesed和Gebura会帮忙的，可他俩今天都看着没空。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_5</VoiceFile>
+          <Content>罗兰也不知道跑哪儿去了，连个人影都没见到！</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_3-01</VoiceFile>
+          <Content>啊，罗兰的话，我刚才看见他去楼上了。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_6-01</VoiceFile>
+          <Content>看来是楼上有什么事了……</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_2</VoiceFile>
+          <Content>所以，就我们几个看上去很闲是吧……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_7</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_2-01</VoiceFile>
+          <Content>Netzach你真没眼力见！这可是Tiphereth头一回主动找我们帮忙！</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_3-01</VoiceFile>
+          <Content>以前Tiphereth都不怎么上来，想见一面都难。所以我还挺开心的？</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_2-01</VoiceFile>
+          <Content>Malkuth是在最上层部门的，更没机会见到了。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_4-02</VoiceFile>
+          <Content>是啊，大家以前都在各忙各的嘛。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_4-01</VoiceFile>
+          <Content>话说回来，那两位究竟是在忙些什么？</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_8</VoiceFile>
+          <Content>Chesed嘛，其他层的司书也经常去他那儿喝咖啡，就没见他闲下来过……</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_9</VoiceFile>
+          <Content>Gebura从刚才起就一直闭着眼睛，不知道是在睡觉还是冥想，一动不动。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_3</VoiceFile>
+          <Content>Gebura来了这里之后，确实经常冥想呢。是不是要思考的事情变多了？</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_10</VoiceFile>
+          <Content>是啊。所以总是因为需要帮忙就打搅她的私人时间，我也挺过意不去的……</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_11</VoiceFile>
+          <Content>但我也不是因为看不起你们才叫你们的！实在不行……不帮就算了。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_5</VoiceFile>
+          <Content>别担心啦，Netzach就是嘴上爱抱怨，干活还是很靠谱的。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_5-01</VoiceFile>
+          <Content>正如罗兰所说的，您确实在读很难的书呢。有些书连我都难以理解。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_12</VoiceFile>
+          <Content>哈？你也和那家伙一样，把我当小孩看吗？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_6-01</VoiceFile>
+          <Content>我并没有轻视您的意思。只是……</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_13</VoiceFile>
+          <Content>是在担心我能不能看懂吧？因为我没像你们那样正经学过。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Yesod_7-01</VoiceFile>
+          <Content>……是的，没错。虽然我并没有同情的意思……但您真的不介意吗。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_14</VoiceFile>
+          <Content>确实有点不甘心啦。要是往坏处想，可能会觉得你是在瞧不起我吧。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_15</VoiceFile>
+          <Content>但我知道Yesod你不是那种人，所以不会放在心上，就这么算了。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Malkuth_6-01</VoiceFile>
+          <Content>可是Tiphereth不是从以前开始就很讨厌我们吗？</Content>
+        </Dialog>
+        <Dialog ID="33" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Netzach_3-01</VoiceFile>
+          <Content>“上层病”之类的……</Content>
+        </Dialog>
+        <Dialog ID="34" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_16</VoiceFile>
+          <Content>……那件事我也觉得很抱歉啦！我那时候想法还很幼稚……总觉得自己才是最正确的。</Content>
+        </Dialog>
+        <Dialog ID="35" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_17</VoiceFile>
+          <Content>现在不这么想了。虽然我的工作确实做得挺好，但你们也一样做得很好。</Content>
+        </Dialog>
+        <Dialog ID="36" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_18</VoiceFile>
+          <Content>当然了，这也不是说我现在就想跟你们套近乎，可别误会了！</Content>
+        </Dialog>
+        <Dialog ID="37" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_19</VoiceFile>
+          <Content>别把跟我的关系当成负担，就这样挺好的。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_4</VoiceFile>
+          <Content>想法变了不少呢？</Content>
+        </Dialog>
+        <Dialog ID="39" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_20-01</VoiceFile>
+          <Content>哼，你就当我是比以前成熟了吧。</Content>
+        </Dialog>
+        <Dialog ID="40" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_21</VoiceFile>
+          <Content>总之……Yesod你的话并没有让我不高兴。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_22-01</VoiceFile>
+          <Content>不如说，感觉自己的努力被认可了，我还挺开心的？</Content>
+        </Dialog>
+        <Dialog ID="42" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_23-01</VoiceFile>
+          <Content>毕竟，把这儿的书全都读完、理解透彻，再命名分类的人，就是我啊。</Content>
+        </Dialog>
+        <Dialog ID="43" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Hod_5-03</VoiceFile>
+          <Content>真是积极乐观啊。</Content>
+        </Dialog>
+        <Dialog ID="44" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_24-01</VoiceFile>
+          <Content>不。换作别人说的，我早发火了。</Content>
+        </Dialog>
+        <Dialog ID="45" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_25-01</VoiceFile>
+          <Content>……这是最后一本了，麻烦帮我放好。还有……</Content>
+        </Dialog>
+        <Dialog ID="46" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep5_Tiphereth_26-01</VoiceFile>
+          <Content>谢谢你们帮忙。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈6</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-艺术层</PlaceName>
+        <Dialog ID="0" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_1-01</VoiceFile>
+          <Content>独自一人喝成这样，是想什么想得如此入神。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_2-01</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_2</VoiceFile>
+          <Content>……看来您没有交谈的意愿呢。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_3</VoiceFile>
+          <Content>我现在可没那个心情好声好气地对您……</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_3</VoiceFile>
+          <Content>您是在为独处被打扰而生气，还是被困在过去无法自拔了呢。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_4-01</VoiceFile>
+          <Content>都有点吧。两样我都不太喜欢。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_5-01</VoiceFile>
+          <Content>现在也好，那时候也好，总有些属于我自己的东西被挡着。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_6-01</VoiceFile>
+          <Content>不过……我偶尔也会喜欢跟人一块喝酒的。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_4-01</VoiceFile>
+          <Content>前提是，对方不是我吗？</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_7</VoiceFile>
+          <Content>意思是，倒也不是完全讨厌。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_8</VoiceFile>
+          <Content>……虽然觉得不太可能，但出于礼貌我还是问一句。来一杯吗？</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_5</VoiceFile>
+          <Content>明知故问呢。如您所想的，我并无兴趣。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_9-01</VoiceFile>
+          <Content>那您专程跑到这没什么可看的地方来，又是为了什么呢。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_6</VoiceFile>
+          <Content>……就当是在四处走动，打个招呼吧。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_10-01</VoiceFile>
+          <Content>跟以前可不一样啊。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_7</VoiceFile>
+          <Content>既然大家都在改变，或许我也在改变吧。</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_8</VoiceFile>
+          <Content>对了。既然说到这了……指定司书们似乎都各自理清了思绪。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_9</VoiceFile>
+          <Content>您怎么样？</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_11</VoiceFile>
+          <Content>还不知道。要把想法确定下来，还挺可怕的。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_12-01</VoiceFile>
+          <Content>再说，万一我选的不是真正的答案……可就真不知道该怎么办了。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_10</VoiceFile>
+          <Content>哪有人能只选正确的路呢，无非是相信自己所走的路没错。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_11</VoiceFile>
+          <Content>所谓真实便是如此。如同信仰一般。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_12</VoiceFile>
+          <Content>亲自选择的路，亲身所在的场所……亲眼所见、亲手所触、亲耳所闻的一切，皆是通往真实之路。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_13</VoiceFile>
+          <Content>必须怀有对“自己正通向真实”的信仰。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_13-01</VoiceFile>
+          <Content>……虽然不太懂，但谢谢您的安慰。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_14</VoiceFile>
+          <Content>可我还是不知道您在说什么，只觉得难懂。跟以前一样。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Netzach_15-01</VoiceFile>
+          <Content>您决定好了吗？</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_14-01</VoiceFile>
+          <Content>谁知道呢。待到大家意见都定下的那天，再谈也不迟。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep6_Hokma_15_b-01</VoiceFile>
+          <Content>不再占用您的时间了。虽然短暂，但很愉快。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈7</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-艺术层</PlaceName>
+        <Dialog ID="0" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_1</VoiceFile>
+          <Content>Netzach～我有点事想问问……</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_2-01</VoiceFile>
+          <Content>嗯？连Gebura和罗兰都在啊～什么情况？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_1-01</VoiceFile>
+          <Content>这还用问吗。肯定是在集体偷懒啊。还有，这都是些什么……酒？</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_2-02</VoiceFile>
+          <Content>给我清醒点！一个个的，都被那个无可救药的酒鬼带成什么样了！</Content>
+        </Dialog>
+        <Dialog ID="4" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_1-01</VoiceFile>
+          <Content>你好啊，Tiphereth。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_3-01</VoiceFile>
+          <Content>好你个头啊！要是安吉拉看到这副样子，能饶得了你们？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_1</VoiceFile>
+          <Content>上次可是被狠狠收拾了一顿啊……</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_1</VoiceFile>
+          <Content>我正和Netzach随便聊两句，这黑漆漆的家伙就摸进来了。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_2</VoiceFile>
+          <Content>唔……说了嘛，我就是来喝一杯的……</Content>
+        </Dialog>
+        <Dialog ID="9" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_3</VoiceFile>
+          <Content>话说回来，你们这是一块约好了？怎么全跑这层来了。人气挺高嘛，Netzach～</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_4-01</VoiceFile>
+          <Content>谁会约这种酒啊！跟Netzach的话就更不可能了！</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_3-01</VoiceFile>
+          <Content>是Tiphereth说有事想问，我们才来的～</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_2-04</VoiceFile>
+          <Content>那就问完赶紧走呗……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_5</VoiceFile>
+          <Content>你现在这副鬼样，能回答才怪了！算了！下次再说！</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_6_b</VoiceFile>
+          <Content>酒气熏死人了……你给我适可而止！</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_3-01</VoiceFile>
+          <Content>……好痛。别打了。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_2-03</VoiceFile>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_4-02</VoiceFile>
+          <Content>Gebura～不能在这种地方抽烟哦～司书们还要从这经过呢～</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile/>
+          <Content>……</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_7-03</VoiceFile>
+          <Content>Chesed说得对！怎么能在书堆上抽烟。而且这里到处都是木头！</Content>
+        </Dialog>
+        <Dialog ID="20" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_8-01</VoiceFile>
+          <Content>虽然不知道会不会着火，但看着就不好吧。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_4</VoiceFile>
+          <Content>……知道了。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_4</VoiceFile>
+          <Content>怎么感觉是更听Tiphereth的话呢。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_5-02</VoiceFile>
+          <Content>习惯了～</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_4-01</VoiceFile>
+          <Content>难得聚得这么齐……你们也喝一杯再走吧。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_9-03</VoiceFile>
+          <Content>真讨厌啊！谁要加入你们这种酒局！！</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_10-03</VoiceFile>
+          <Content>还以为我最近总算看你没那么不顺眼了……果然把你换掉才是对的！</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_5</VoiceFile>
+          <Content>这话有点过分啊……</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_6</VoiceFile>
+          <Content>别往心里去，Netzach～Tiphereth不是真心这么想的～</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Chessed_7-01</VoiceFile>
+          <Content>我们楼上还有事要忙。谢谢你的好意，不过还是算啦～</Content>
+        </Dialog>
+        <Dialog ID="30" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Angela_1</VoiceFile>
+          <Content>你们大喊大叫的声音，我在楼下都听到了。</Content>
+        </Dialog>
+        <Dialog ID="31" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_1-01</VoiceFile>
+          <Content>为什么这么吵。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_5</VoiceFile>
+          <Content>……呃，没啥，我们在联络感情呢。</Content>
+        </Dialog>
+        <Dialog ID="33" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_2-01</VoiceFile>
+          <Content>……所以地上才滚着这么多空啤酒罐。</Content>
+        </Dialog>
+        <Dialog ID="34" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Roland_6</VoiceFile>
+          <Content>哈哈……</Content>
+        </Dialog>
+        <Dialog ID="35" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_11-01</VoiceFile>
+          <Content>你俩怎么在一块儿？</Content>
+        </Dialog>
+        <Dialog ID="36" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Angela_2</VoiceFile>
+          <Content>我请他帮忙找几本需要的书。</Content>
+        </Dialog>
+        <Dialog ID="37" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Yesod_3-01</VoiceFile>
+          <Content>我认为，语言层的书里或许会有相关内容，所以正准备一起上去。</Content>
+        </Dialog>
+        <Dialog ID="38" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_5</VoiceFile>
+          <Content>哦，是吗？那我也得走了。酒不错，Netzach。你说的那些事儿也挺有意思的。</Content>
+        </Dialog>
+        <Dialog ID="39" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Gebura_7</VoiceFile>
+          <Content>所以Yesod，是什么书？</Content>
+        </Dialog>
+        <Dialog ID="40" Model="Netzach">
+          <Teller>Netzach</Teller>
+          <Title>艺术层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Netzach_6</VoiceFile>
+          <Content>居然没挨骂呢。</Content>
+        </Dialog>
+        <Dialog ID="41" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep7_Tiphereth_12</VoiceFile>
+          <Content>还不如挨顿骂呢……</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈8</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-宗教层</PlaceName>
+        <Dialog ID="0" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_1</VoiceFile>
+          <Content>给，这是您要的书。</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_1</VoiceFile>
+          <Content>Tiphereth！罗兰！你们俩怎么来了？</Content>
+        </Dialog>
+        <Dialog ID="2" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_1</VoiceFile>
+          <Content>啊，我看Tiphereth一个人搬太重了。我带的书都已经够多了，怎么还要这么多书啊……</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_1</VoiceFile>
+          <Content>您当着本人的面说这话吗。</Content>
+        </Dialog>
+        <Dialog ID="4" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_2</VoiceFile>
+          <Content>……这还是你头一回跟我说话这么客气吧？</Content>
+        </Dialog>
+        <Dialog ID="5" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_2</VoiceFile>
+          <Content>只是想读的书有些多。也是为了不让时光在无聊中虚度。</Content>
+        </Dialog>
+        <Dialog ID="6" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_3</VoiceFile>
+          <Content>我瞅瞅……到底是些什么书这么想看，还特地让Tiphereth帮你挑？</Content>
+        </Dialog>
+        <Dialog ID="7" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_4</VoiceFile>
+          <Content>生命的延续性……生物工程技术……全是生物学啊。</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_2</VoiceFile>
+          <Content>化学类的都读完了。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_3</VoiceFile>
+          <Content>既然书这么多，您早些告诉我便好了……每回都很感谢。</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_3</VoiceFile>
+          <Content>本来正打算拜托您的……正好罗兰来帮忙，就直接过来了。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_4</VoiceFile>
+          <Content>这些内容，我还以为Hokma大人您早都知道了，有些意外。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Hokma">
+          <Teller>Hokma</Teller>
+          <Title>宗教层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Hokma_4</VoiceFile>
+          <Content>是为了不致遗忘，才反复阅读、反复咀嚼。</Content>
+        </Dialog>
+        <Dialog ID="13" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_1</VoiceFile>
+          <Content>读一遍是远远不够的，对于求知者来说更是如此。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_5</VoiceFile>
+          <Content>同一句话每次读感受都会不同呢，我能理解。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_5</VoiceFile>
+          <Content>唔……是我不知道的文人世界啊。</Content>
+        </Dialog>
+        <Dialog ID="16" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_6</VoiceFile>
+          <Content>所以你们几个又是在干嘛？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_1</VoiceFile>
+          <Content>不过是在闲谈，聊些与馆中职责相关之事。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_2</VoiceFile>
+          <Content>没错。工作久了，总会积攒各种各样的情绪嘛！</Content>
+        </Dialog>
+        <Dialog ID="19" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_7</VoiceFile>
+          <Content>……合着你们是在说上司的坏话？！</Content>
+        </Dialog>
+        <Dialog ID="20" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_8</VoiceFile>
+          <Content>安吉拉虽然装作没看见，但图书馆里发生的所有事她可都盯着呢……没准连这段对话也在哪儿听着。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_9</VoiceFile>
+          <Content>然后冷不丁冒出来……</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Tiphereth">
+          <Teller>Tiphereth</Teller>
+          <Title>自然层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Tiphereth_6</VoiceFile>
+          <Content>我看是你在说上司坏话吧？</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_3</VoiceFile>
+          <Content>我们在聊关于接待的事。嗯……啊，Yesod确实抱怨过安吉拉！</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_2</VoiceFile>
+          <Content>Malkuth，别说这种容易引起误解的话。</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_3</VoiceFile>
+          <Content>我只是抱怨走廊内堆积的书籍太多，看着很乱。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="Malkuth">
+          <Teller>Malkuth</Teller>
+          <Title>历史层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Malkuth_4</VoiceFile>
+          <Content>说来说去，不就是对图书馆的整理情况不满意嘛？</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Yesod">
+          <Teller>Yesod</Teller>
+          <Title>科技层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Yesod_4</VoiceFile>
+          <Content>那是大家的错，我并没有责怪安吉拉。</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_2</VoiceFile>
+          <Content>不过，每回接待形形色色的来客，着实辛苦了。</Content>
+        </Dialog>
+        <Dialog ID="29" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Binah_3</VoiceFile>
+          <Content>这话，也是说与你们听的。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="罗兰">
+          <Teller>罗兰</Teller>
+          <Title>侍从</Title>
+          <VoiceFile>ch100_Smallstory_ep8_Roland_11</VoiceFile>
+          <Content>嘛，现在也都习惯了，倒也没那么累就是。</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+    <Episode>
+      <EpisodeName>漫谈9</EpisodeName>
+      <Place>
+        <PlaceName>地点：图书馆-哲学层</PlaceName>
+        <Dialog ID="0" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_1</VoiceFile>
+          <Content>不管怎么说，还是咖啡最棒啊～</Content>
+        </Dialog>
+        <Dialog ID="1" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_1</VoiceFile>
+          <Content>很遗憾呢。许是那过于浓烈刺激的香气与滋味，令你的舌头麻木了。</Content>
+        </Dialog>
+        <Dialog ID="2" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_1</VoiceFile>
+          <Content>都快分不清这里是图书馆还是咖啡馆了。</Content>
+        </Dialog>
+        <Dialog ID="3" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_1</VoiceFile>
+          <Content>啊，是安吉拉呀。有什么事吗？</Content>
+        </Dialog>
+        <Dialog ID="4" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_2</VoiceFile>
+          <Content>……正好有些空闲，就随便逛逛。</Content>
+        </Dialog>
+        <Dialog ID="5" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_3</VoiceFile>
+          <Content>你们呢？是在开什么读书会吗？</Content>
+        </Dialog>
+        <Dialog ID="6" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_2</VoiceFile>
+          <Content>那样倒也有趣……不过此刻，指定司书们只是在亲切地闲聊。</Content>
+        </Dialog>
+        <Dialog ID="7" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_2</VoiceFile>
+          <Content>我们几个，算是被这边的助理司书们给半拖半拽过来的呢～</Content>
+        </Dialog>
+        <Dialog ID="8" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_3</VoiceFile>
+          <Content>这么说可真叫人伤心啊。</Content>
+        </Dialog>
+        <Dialog ID="9" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_4</VoiceFile>
+          <Content>助理司书们？</Content>
+        </Dialog>
+        <Dialog ID="10" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_3</VoiceFile>
+          <Content>是啊～助理司书们偶尔会来我这喝杯咖啡再走，毕竟能好好喝点东西的楼层可不多嘛。</Content>
+        </Dialog>
+        <Dialog ID="11" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_4</VoiceFile>
+          <Content>我和Hod、Gebura正喝着咖啡～他们突然说要回礼，居然就把我们领到这儿来了呢。</Content>
+        </Dialog>
+        <Dialog ID="12" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Gebura_1</VoiceFile>
+          <Content>看他们穿一身黑的时候就该察觉了……</Content>
+        </Dialog>
+        <Dialog ID="13" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_5</VoiceFile>
+          <Content>看来你们和助理司书们相处得挺融洽。</Content>
+        </Dialog>
+        <Dialog ID="14" Model="Gebura">
+          <Teller>Gebura</Teller>
+          <Title>语言层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Gebura_2</VoiceFile>
+          <Content>既然得一块儿干活，就也没必要摆着副冷脸吧。</Content>
+        </Dialog>
+        <Dialog ID="15" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_5</VoiceFile>
+          <Content>没错～对了安吉拉？你现在有空吗？</Content>
+        </Dialog>
+        <Dialog ID="16" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_6</VoiceFile>
+          <Content>大概有吧。什么事？</Content>
+        </Dialog>
+        <Dialog ID="17" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_6</VoiceFile>
+          <Content>就是想问你要不要喝杯茶再走。</Content>
+        </Dialog>
+        <Dialog ID="18" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_7</VoiceFile>
+          <Content>来都来了，喝一杯再走嘛～可惜咖啡只有我自己的份了，抱歉啦。</Content>
+        </Dialog>
+        <Dialog ID="19" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_2</VoiceFile>
+          <Content>能像这样说说话的机会可不多呢。</Content>
+        </Dialog>
+        <Dialog ID="20" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_7</VoiceFile>
+          <Content>……既然你们都邀请了，好吧。</Content>
+        </Dialog>
+        <Dialog ID="21" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_8</VoiceFile>
+          <Content>其他助理司书也在一起喝呢。</Content>
+        </Dialog>
+        <Dialog ID="22" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_4</VoiceFile>
+          <Content>不必苛责他们。偶尔，也需要这般闲暇吧。</Content>
+        </Dialog>
+        <Dialog ID="23" Model="Binah">
+          <Teller>Binah</Teller>
+          <Title>哲学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Binah_5</VoiceFile>
+          <Content>大家都被工作追赶着。</Content>
+        </Dialog>
+        <Dialog ID="24" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_8</VoiceFile>
+          <Content>嘛，虽然大家是聚在一块儿，倒也没亲密到那种程度就是了～</Content>
+        </Dialog>
+        <Dialog ID="25" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_3</VoiceFile>
+          <Content>但能像这样面对面聚在一起，我觉得已经很了不起了。</Content>
+        </Dialog>
+        <Dialog ID="26" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_10</VoiceFile>
+          <Content>……你们特意招待我喝茶，我却尝不出味道和香气，实在抱歉。</Content>
+        </Dialog>
+        <Dialog ID="27" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_4</VoiceFile>
+          <Content>能享受这种氛围就足够了吧？</Content>
+        </Dialog>
+        <Dialog ID="28" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_9</VoiceFile>
+          <Content>当然，下次要是能一起品尝就更好了～</Content>
+        </Dialog>
+        <Dialog ID="29" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_11</VoiceFile>
+          <Content>……无论如何，谢谢你们跟我聊这么多。我先走了。</Content>
+        </Dialog>
+        <Dialog ID="30" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_10</VoiceFile>
+          <Content>偶尔也来我们层坐坐吧～罗兰也时不时会来喝咖啡，要是觉得不自在，可以跟他一块来的～</Content>
+        </Dialog>
+        <Dialog ID="31" Model="安吉拉">
+          <Teller>安吉拉</Teller>
+          <Title>图书馆馆长</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Angela_12</VoiceFile>
+          <Content>之后还有空的话，我会去的。</Content>
+        </Dialog>
+        <Dialog ID="32" Model="Hod">
+          <Teller>Hod</Teller>
+          <Title>文学层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Hod_5</VoiceFile>
+          <Content>安吉拉还会再来吗？</Content>
+        </Dialog>
+        <Dialog ID="33" Model="Chesed">
+          <Teller>Chesed</Teller>
+          <Title>社会层指定司书</Title>
+          <VoiceFile>ch100_Smallstory_ep9_Chessed_11</VoiceFile>
+          <Content>我觉得会哦～</Content>
+        </Dialog>
+      </Place>
+    </Episode>
+  </Group>
+</ScenarioRoot>

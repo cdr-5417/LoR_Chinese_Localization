@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Wedge</GroupName>
+  <Character ID="Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我能做到。為了前輩和師父……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這次不會再像上次那樣了……我不想再逃跑了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我必須證明，這間事務所的人是錯的……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">能順利收尾，真是太好了。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">腿不聽使喚……沒法再往前走了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">又只剩下我一個了，但……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">什麼忙都沒幫上……我……又因為害怕……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">難道這次，我也只能眼睜睜看著同伴們死去嗎……？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">憑我的力量，還是阻止不了這一切嗎……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">只要沉住氣邁出腳步，我也能做到……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">是啊……只要再果斷一點就好。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">不能因為這點成績就驕傲自滿……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Philip2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這一次，我一定要了結這場戰鬥。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我會去做只有現在的我才能做到……也必須去做的事。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我不會再逃跑了……我已經無法再袖手旁觀了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">為什麼要等到失去所有人之後，我才能鼓起這樣的勇氣……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">等等……為什麼……我還沒了結這一切啊！！！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我真的……在向正確的方向前進嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這一次，我絕不放棄……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">一味猶豫，是沒法向前邁進的吧。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Oscar">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">你們兩個都給我住手。疏忽大意會招來什麼後果，到現在還不明白嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">看來上次的事還沒讓你們長記性啊。專心對付敵人。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這場戰鬥的火力未免弱了些。收個尾，準備回去吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">看來，我的精力還沒比那老傢伙差啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我的力量也開始衰退了嗎……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我都再三叮囑要留意前方了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這一切，都是疏忽大意所致。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">猶豫不決只會招致死亡。自作自受。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">抱著那種心態就敢挑起這場廝殺，實在太欠考慮。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">他們終究不是我們的對手。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Pameli">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">非要找茬到底是吧……先保住你自己的身子吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">混賬東西……是想跟我打一架是吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哈……頭疼。這幫傢伙還挺難纏。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這片空間到底是怎麼回事，我到現在還是搞不明白。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">居然做出這麼蠢的行動……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……情況棘手，也只能撐過去了。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">那傢伙剛才還一個勁地嘚瑟，活該……我才懶得管呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">你以為我會栽在這種地方？我要把你們全捅穿。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">沒費多大工夫就把他們的底細摸清楚了嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">加油吧，也沒剩多少敵人了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Pamela">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">希望這回別再出上次那種岔子了，我也嫌麻煩。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">別在這礙事，守好你自己的位置。還是說，你這副身體也想被拆成碎片？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這單委託結束之後，稍微休息一下怎麼樣？我也有點累了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">既然接下了，就得乾脆利落地解決。光顧著害怕可不行。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">這種失誤……我本來不想犯的。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這種事，不是隨時都該做好心理準備嗎。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我有種不好的預感……都提高警惕。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">動作太好預判了，對付起來不算難。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好，還剩多少？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">處理是處理掉了，但也不能小看對方的戰鬥力。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

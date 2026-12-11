@@ -1,0 +1,2391 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="1100000">
+      <LocalizedName/>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1110000">
+      <LocalizedName/>
+      <Ability/>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="1">
+      <LocalizedName>闪避</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="2">
+      <LocalizedName>轻巧攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="3">
+      <LocalizedName>轻巧防御</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="4">
+      <LocalizedName>攻击和防守</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="5">
+      <LocalizedName>集中攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="11">
+      <LocalizedName>收割内脏</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="12">
+      <LocalizedName>耗子的生存之道</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="13">
+      <LocalizedName>卑鄙的一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="14">
+      <LocalizedName>撕咬</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="15">
+      <LocalizedName>后巷突围</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="16">
+      <LocalizedName>快溜</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="100001">
+      <LocalizedName>闪避攻击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="100002">
+      <LocalizedName>刺击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="100003">
+      <LocalizedName>殴打</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="100004">
+      <LocalizedName>先攻</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="100005">
+      <LocalizedName>敏捷</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101001">
+      <LocalizedName>收割内脏</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101002">
+      <LocalizedName>耗子的生存之道</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 对目标施加1层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101003">
+      <LocalizedName>卑鄙的一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101004">
+      <LocalizedName>撕咬</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101005">
+      <LocalizedName>后巷突围</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="101006">
+      <LocalizedName>快溜</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102001">
+      <LocalizedName>阵前指挥</LocalizedName>
+      <Ability/>
+      
+    </BattleCardDesc>
+    <BattleCardDesc ID="102002">
+      <LocalizedName>太慢了</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102003">
+      <LocalizedName>奋斗</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102004">
+      <LocalizedName>稍微试试吧</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102005">
+      <LocalizedName>感觉不错呢</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="102006">
+      <LocalizedName>准备</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103001">
+      <LocalizedName>爆、爆破</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103002">
+      <LocalizedName>放、放手一搏</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103003">
+      <LocalizedName>充、充电</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103004">
+      <LocalizedName>往、往死里熬</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103005">
+      <LocalizedName>干、干巴巴</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="103006">
+      <LocalizedName>切、切断</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104001">
+      <LocalizedName>压倒</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104002">
+      <LocalizedName>先走一步</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104003">
+      <LocalizedName>给我接好了</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104004">
+      <LocalizedName>狂乱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104005">
+      <LocalizedName>追踪</LocalizedName>
+      <Ability>[使用时] 恢复1点体力</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="104006">
+      <LocalizedName>胡乱劈砍</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200001">
+      <LocalizedName>乱揍</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200002">
+      <LocalizedName>连续防御</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200003">
+      <LocalizedName>连续打击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200004">
+      <LocalizedName>速攻</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="200005">
+      <LocalizedName>强击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201001">
+      <LocalizedName>保持新鲜</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201002">
+      <LocalizedName>备菜</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201003">
+      <LocalizedName>什么都能做成菜哦</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201004">
+      <LocalizedName>烹饪准备</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201005">
+      <LocalizedName>食材狩猎</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201006">
+      <LocalizedName>残忍</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="201007">
+      <LocalizedName>干渴</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202001">
+      <LocalizedName>招架</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202002">
+      <LocalizedName>心态</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 获得1层“忍耐”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202003">
+      <LocalizedName>点燃</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202004">
+      <LocalizedName>吃我火棍！！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202005">
+      <LocalizedName>业务处理</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202006">
+      <LocalizedName>宁静的夜晚</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202007">
+      <LocalizedName>连续攻击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202008">
+      <LocalizedName>敏捷步伐</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202009">
+      <LocalizedName>资料搜集</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202010">
+      <LocalizedName>点燃</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202011">
+      <LocalizedName>吃我火棍！！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="202012">
+      <LocalizedName>心态</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="300001">
+      <LocalizedName>牵制</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="300002">
+      <LocalizedName>锐利一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="300003">
+      <LocalizedName>背击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="300004">
+      <LocalizedName>对峙</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="300005">
+      <LocalizedName>炸裂</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301001">
+      <LocalizedName>业务处理</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301002">
+      <LocalizedName>宁静的夜晚</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301003">
+      <LocalizedName>栅栏</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301004">
+      <LocalizedName>您的盾牌</LocalizedName>
+      <Ability/>&gt;
+    </BattleCardDesc>
+    <BattleCardDesc ID="301005">
+      <LocalizedName>战斗准备</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301006">
+      <LocalizedName>回旋斩击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301007">
+      <LocalizedName>守护者</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301008">
+      <LocalizedName>压制</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301009">
+      <LocalizedName>顺势一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301010">
+      <LocalizedName>反攻</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="301011">
+      <LocalizedName>治安维持</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302001">
+      <LocalizedName>猛袭</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302002">
+      <LocalizedName>等等！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302003">
+      <LocalizedName>赌一把</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302004">
+      <LocalizedName>当机立断</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302005">
+      <LocalizedName>沉住气</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302006">
+      <LocalizedName>迅捷步法</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="302007">
+      <LocalizedName>劈砍</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303001">
+      <LocalizedName>够了！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303002">
+      <LocalizedName>乱斗</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303003">
+      <LocalizedName>看我怎么弄死你</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303004">
+      <LocalizedName>稍微来两下</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303005">
+      <LocalizedName>强烈一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303006">
+      <LocalizedName>破坏一击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303007">
+      <LocalizedName>乱入</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303008">
+      <LocalizedName>砸碎</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="303009">
+      <LocalizedName>热身</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="1100001">
+      <LocalizedName>学习</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="401001">
+      <LocalizedName>裁剪</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401002">
+      <LocalizedName>进食</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401003">
+      <LocalizedName>会纺出漂亮的线哟</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401004">
+      <LocalizedName>会好吃吗？</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401005">
+      <LocalizedName>谨遵指令</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401006">
+      <LocalizedName>怪异打击</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="401007">
+      <LocalizedName>漂亮的面料</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="402001">
+      <LocalizedName>只瞄准一点</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402002">
+      <LocalizedName>应射</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402003">
+      <LocalizedName>无差别射击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402004">
+      <LocalizedName>讨厌打近身战</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402005">
+      <LocalizedName>别过来</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402006">
+      <LocalizedName>开火</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402007">
+      <LocalizedName>爆头</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402008">
+      <LocalizedName>目标锁定</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402009">
+      <LocalizedName>命之句点</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="402010">
+      <LocalizedName>影之彼端</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="403001">
+      <LocalizedName>拂晓</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403002">
+      <LocalizedName>破晓一闪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403003">
+      <LocalizedName>蝶斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403004">
+      <LocalizedName>弹射</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403005">
+      <LocalizedName>暮霞之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403006">
+      <LocalizedName>委托处理</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="403007">
+      <LocalizedName>烙印</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- (Gaze Office)-->
+    <BattleCardDesc ID="404001">
+      <LocalizedName>观测</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404002">
+      <LocalizedName>抓住机会</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404003">
+      <LocalizedName>拘束之臂</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404004">
+      <LocalizedName>真烦人</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404005">
+      <LocalizedName>噼啪噼啪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404006">
+      <LocalizedName>电击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404007">
+      <LocalizedName>构造分析</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="404008">
+      <LocalizedName>无法回避的视线</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- Tomerry -->
+    <BattleCardDesc ID="405001">
+      <LocalizedName>朦胧记忆</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405002">
+      <LocalizedName>痛苦之怒</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- Tomerry enemy only -->
+    <BattleCardDesc ID="405003">
+      <LocalizedName>锋利袭击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405004">
+      <LocalizedName>蛮重袭击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405005">
+      <LocalizedName>锐利袭击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405006">
+      <LocalizedName>锋利突击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405007">
+      <LocalizedName>蛮重突击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405008">
+      <LocalizedName>锐利突击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405009">
+      <LocalizedName>方块挺不错的吧？</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405010">
+      <LocalizedName>还是三角更好！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405011">
+      <LocalizedName>来玩吧！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405012">
+      <LocalizedName>大家的爱之小镇</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405013">
+      <LocalizedName>骚乱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405014">
+      <LocalizedName>爱之鞭</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- Equal to 405001, 405002 -->
+    <BattleCardDesc ID="405015">
+      <LocalizedName>朦胧记忆</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="405016">
+      <LocalizedName>痛苦之怒</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- Kurokumo clan -->
+    <BattleCardDesc ID="406001">
+      <LocalizedName>泼墨</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406002">
+      <LocalizedName>锋利刀刃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406003">
+      <LocalizedName>云之屏障</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406004">
+      <LocalizedName>晴空斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406005">
+      <LocalizedName>飞散剑击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406006">
+      <LocalizedName>静谧之雾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406007">
+      <LocalizedName>后巷规矩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406008">
+      <LocalizedName>善后</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="406009">
+      <LocalizedName>黑云</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- Bremen -->
+    <BattleCardDesc ID="407001">
+      <LocalizedName>厚重之音</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407002">
+      <LocalizedName>难忘的旋律</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407003">
+      <LocalizedName>猛练</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407004">
+      <LocalizedName>音乐圣地</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407005">
+      <LocalizedName>尽兴演奏</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407006">
+      <LocalizedName>筋腱之音</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="407007">
+      <LocalizedName>血红音符</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 쐐기 -->
+    <BattleCardDesc ID="408001">
+      <LocalizedName>贯穿</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408002">
+      <LocalizedName>闪光之枪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408003">
+      <LocalizedName>冲撞</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408004">
+      <LocalizedName>长枪横扫</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408005">
+      <LocalizedName>迅疾突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408006">
+      <LocalizedName>悔恨</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="408007">
+      <LocalizedName>燃烧一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408008">
+      <LocalizedName>炽烈之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408009">
+      <LocalizedName>猛烈突进</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408010">
+      <LocalizedName>羽盾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408011">
+      <LocalizedName>落霞余哀</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="408012">
+      <LocalizedName>炽烈之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="408013">
+      <LocalizedName>羽盾</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 녹슨 사슬파 -->
+    <BattleCardDesc ID="409001">
+      <LocalizedName>想尝尝锁链的滋味吗？</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409002">
+      <LocalizedName>太软弱了吧</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409003">
+      <LocalizedName>正面闪避</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409004">
+      <LocalizedName>迂回攻击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409005">
+      <LocalizedName>就是现在</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409006">
+      <LocalizedName>正面交锋</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="409007">
+      <LocalizedName>去死吧</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 공방 소속 해결사 -->
+    <BattleCardDesc ID="410001">
+      <LocalizedName>武器保养</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410002">
+      <LocalizedName>穿刺引爆</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410003">
+      <LocalizedName>研磨</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="410004">
+      <LocalizedName>冶炼</LocalizedName>
+    </BattleCardDesc>
+
+   
+
+
+    <!-- shi -->
+    <BattleCardDesc ID="501001">
+      <LocalizedName>死之境界</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501002">
+      <LocalizedName>极剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501003">
+      <LocalizedName>闪击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501004">
+      <LocalizedName>飞剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501005">
+      <LocalizedName>无尽鏖战</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501006">
+      <LocalizedName>殊死搏斗</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="501007">
+      <LocalizedName>危机克服</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- seven -->
+    <BattleCardDesc ID="511001">
+      <LocalizedName>交剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511002">
+      <LocalizedName>回刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511003">
+      <LocalizedName>飞刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511004">
+      <LocalizedName>划圆劈</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="511005">
+      <LocalizedName>击剑预备</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- sword -->
+    <BattleCardDesc ID="512001">
+      <LocalizedName>拔剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512002">
+      <LocalizedName>刺法</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512003">
+      <LocalizedName>肉斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512004">
+      <LocalizedName>弑主</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512005">
+      <LocalizedName>处决</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="512006">
+      <LocalizedName>骨断</LocalizedName>
+    </BattleCardDesc>
+    
+    <!--매우 강한 1급 해결사-->
+    <BattleCardDesc ID="513001">
+      <LocalizedName>调整呼吸</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513002">
+      <LocalizedName>捣烂成泥</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513003">
+      <LocalizedName>猛力刺入</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513004">
+      <LocalizedName>绝妙瞬间</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="513005">
+      <LocalizedName>开膛破肚</LocalizedName>
+    </BattleCardDesc>
+
+
+    
+
+    <!-- puppet -->
+    <BattleCardDesc ID="502001">
+      <LocalizedName>自动移动</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502002">
+      <LocalizedName>提线木偶</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502003">
+      <LocalizedName>受压迫的肉体</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502004">
+      <LocalizedName>厚重一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502005">
+      <LocalizedName>嘎吱吱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502006">
+      <LocalizedName>吱嘎</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="502007">
+      <LocalizedName>人偶盾</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- circus -->
+    <BattleCardDesc ID="503001">
+      <LocalizedName>锐利尖爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503002">
+      <LocalizedName>马戏之刃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503003">
+      <LocalizedName>抛接杂耍</LocalizedName> <!-- Juggling -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="503004">
+      <LocalizedName>万能牌</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503005">
+      <LocalizedName>狮子利爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503006">
+      <LocalizedName>独轮车杂技</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503007">
+      <LocalizedName>蛮重突进</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503008">
+      <LocalizedName>演出开始</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="503009">
+      <LocalizedName>抛接杂耍</LocalizedName> <!-- Juggling -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="503010">
+      <LocalizedName>万能牌</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 성냥불 -->
+    <BattleCardDesc ID="1100003">
+      <LocalizedName>火柴之光</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 청소부 -->
+    <BattleCardDesc ID="504001">
+      <LocalizedName>333…1973</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504002">
+      <LocalizedName>垃圾处理</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504003">
+      <LocalizedName>后巷清扫</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504004">
+      <LocalizedName>为了家人</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504005">
+      <LocalizedName>燃料抽取</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="504006">
+      <LocalizedName>后巷深夜</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="505001">
+      <LocalizedName>指令所向之处</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505002">
+      <LocalizedName>奉行指令</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505003">
+      <LocalizedName>处刑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505004">
+      <LocalizedName>指令的意志</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505005">
+      <LocalizedName>信念</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505006">
+      <LocalizedName>目标锁定</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="505007">
+      <LocalizedName>奉行者之剑</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910001">
+      <LocalizedName>第四根火柴之光</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910002">
+      <LocalizedName>忘却</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910003">
+      <LocalizedName>振翅</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910004">
+      <LocalizedName>黄蜂</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910005">
+      <LocalizedName>翠绿茎蔓</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="506001">
+      <LocalizedName>空间切割</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506002">
+      <LocalizedName>次元裂隙</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506003">
+      <LocalizedName>波动</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506004">
+      <LocalizedName>过度充能</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506005">
+      <LocalizedName>回溯</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506006">
+      <LocalizedName>跳跃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="506007">
+      <LocalizedName>能量循环</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="507001">
+      <LocalizedName>深长气息</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507002">
+      <LocalizedName>片肉</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507003">
+      <LocalizedName>烟气吸入</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507004">
+      <LocalizedName>烟气轨迹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507005">
+      <LocalizedName>暗藏刀刃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507006">
+      <LocalizedName>烟管</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="507007">
+      <LocalizedName>感官丧失</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100002">
+      <LocalizedName>学习</LocalizedName>
+      <Ability>[拼点开始时] 将所有骰子替换为目标书页的骰子</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100004">
+      <LocalizedName>火柴之光</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100005">
+      <LocalizedName>委托</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910011">
+      <LocalizedName>悔恨</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910012">
+      <LocalizedName>研削机Mk5-2</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910013">
+      <LocalizedName>和声</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910014">
+      <LocalizedName>庄严哀悼</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910015">
+      <LocalizedName>魔弹</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="508010">
+      <LocalizedName>燃烧一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508011">
+      <LocalizedName>猛烈突进</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 우는 아이 -->
+    <BattleCardDesc ID="508001">
+      <LocalizedName>深切的悲伤</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508002">
+      <LocalizedName>悲伤之创</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508003">
+      <LocalizedName>扭曲幻影</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508004">
+      <LocalizedName>往昔幻影</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508005">
+      <LocalizedName>拘束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508006">
+      <LocalizedName>低语</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508007">
+      <LocalizedName>振翅</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="508008">
+      <LocalizedName>折磨</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="601001">
+      <LocalizedName>情感激荡</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601002">
+      <LocalizedName>满腔热血</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601003">
+      <LocalizedName>剑势如流</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601004">
+      <LocalizedName>牢不可破</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601005">
+      <LocalizedName>速剑</LocalizedName> <!-- 속도 + 검-->
+    </BattleCardDesc>
+    <BattleCardDesc ID="601006">
+      <LocalizedName>连环猛攻</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601007">
+      <LocalizedName>正面突破</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="601008">
+      <LocalizedName>横扫千军</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601009">
+      <LocalizedName>铁山靠</LocalizedName> <!-- 鉄山靠 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="601010">
+      <LocalizedName>疾风脚</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601011">
+      <LocalizedName>上踢腿</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601012">
+      <LocalizedName>铁壁</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601013">
+      <LocalizedName>全面交锋</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="601014">
+      <LocalizedName>横扫千军-一击</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910016">
+      <LocalizedName>今日的神色</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910017">
+      <LocalizedName>血色欲望</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910018">
+      <LocalizedName>赤瞳</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910019">
+      <LocalizedName>蕾蒂西娅</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910020">
+      <LocalizedName>黑天鹅</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="910117">
+      <LocalizedName>小礼物</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="602001">
+      <LocalizedName>装填</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602002">
+      <LocalizedName>刺刀术</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602003">
+      <LocalizedName>牵制射击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602004">
+      <LocalizedName>冲击弹</LocalizedName> <!-- '탄환'에 포함되는 카드가 아닙니다-->
+    </BattleCardDesc>
+    <BattleCardDesc ID="602005">
+      <LocalizedName>奇袭射击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602006">
+      <LocalizedName>火力集中</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602007">
+      <LocalizedName>铁之防御</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602008">
+      <LocalizedName>钢铁指套</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602009">
+      <LocalizedName>即决审判</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602010">
+      <LocalizedName>断罪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602011">
+      <LocalizedName>规矩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602012">
+      <LocalizedName>阶级与尊重</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="602020">
+      <LocalizedName>穿甲弹</LocalizedName> <!-- 철갑(徹甲) -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="602021">
+      <LocalizedName>冰冻弹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="602022">
+      <LocalizedName>火焰弹</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="603001">
+      <LocalizedName>能量射线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603002">
+      <LocalizedName>冲击吸收</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603003">
+      <LocalizedName>机会来了！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603004">
+      <LocalizedName>破坏连打</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603005">
+      <LocalizedName>准备上吧！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603006">
+      <LocalizedName>能量护盾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603007">
+      <LocalizedName>能量转换</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="603008">
+      <LocalizedName>悚然一击</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="604001">
+      <LocalizedName>蒸汽</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604002">
+      <LocalizedName>防御命令</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604003">
+      <LocalizedName>自动突击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604004">
+      <LocalizedName>奇袭命令</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604005">
+      <LocalizedName>顺着齿轮的指引</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="604021">
+      <LocalizedName>苍蓝轨迹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604022">
+      <LocalizedName>前奏</LocalizedName> <!-- 전주 : 前奏 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="604023">
+      <LocalizedName>静候</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604024">
+      <LocalizedName>侦察</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="604025">
+      <LocalizedName>乱舞</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- EGO -->
+    <BattleCardDesc ID="910021">
+      <LocalizedName>某处的碎片</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910022">
+      <LocalizedName>我们的银河</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910023">
+      <LocalizedName>欢愉</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910024">
+      <LocalizedName>残香</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910025">
+      <LocalizedName>Da Capo</LocalizedName>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="1100006">
+      <LocalizedName>循环往复的演奏</LocalizedName>
+      <Ability>[使用时] 强制结束本幕。下一幕开始时，将体力和混乱抗性恢复至获得本书页时的数值，光芒恢复至最大值</Ability>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="605001">
+      <LocalizedName>铲除</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605002">
+      <LocalizedName>刑罚</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605003">
+      <LocalizedName>斩首</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605004">
+      <LocalizedName>严穆代行</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605005">
+      <LocalizedName>歼灭</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605006">
+      <LocalizedName>锁链束缚</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605007">
+      <LocalizedName>多重斩击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605008">
+      <LocalizedName>解禁-Ⅰ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605009">
+      <LocalizedName>解禁-Ⅱ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605010">
+      <LocalizedName>解禁-Ⅲ</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- Enemy only -->
+    <BattleCardDesc ID="605021">
+      <LocalizedName>厚重轨迹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="605022">
+      <LocalizedName>迅捷轨迹</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- 환상체 카드용 -->
+    <BattleCardDesc ID="1100007">
+      <LocalizedName>无意义的憎恶</LocalizedName>
+      <Ability>[使用时] 销毁本书页，并恢复1点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100008">
+      <LocalizedName>无意义的绝望</LocalizedName>
+      <Ability>[使用时] 销毁本书页，并恢复1点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100009">
+      <LocalizedName>无意义的贪婪</LocalizedName>
+      <Ability>[使用时] 销毁本书页，并恢复1点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100010">
+      <LocalizedName>无意义的愤怒</LocalizedName>
+      <Ability>[使用时] 销毁本书页，并恢复1点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100011">
+      <LocalizedName>一切归于空虚</LocalizedName>
+      <Ability>[战斗开始时] 销毁手牌中的所有书页；从下一幕起，每幕获得“强壮”和“忍耐”，获得层数均等同于销毁的书页数量。</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="606001">
+      <LocalizedName>横扫千军-爱</LocalizedName> <!-- 샤오 카드.  애(愛) -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="606002">
+      <LocalizedName>焰龙拳</LocalizedName> <!-- 염룡권(焰龍拳)-->
+    </BattleCardDesc>
+    <BattleCardDesc ID="606003">
+      <LocalizedName>燃烧的情感</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606004">
+      <LocalizedName>炽焰轮舞</LocalizedName> <!--윤무(輪舞) -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="606005">
+      <LocalizedName>狂烈炽焰</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606006">
+      <LocalizedName>一点突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606007">
+      <LocalizedName>火炎一闪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="606008">
+      <LocalizedName>内心的热情</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910026">
+      <LocalizedName>以爱与憎之名</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910027">
+      <LocalizedName>泪锋之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910028">
+      <LocalizedName>淘金潮</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910029">
+      <LocalizedName>盲目的愤怒</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910030">
+      <LocalizedName>虚无</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- the red mist -->
+    <BattleCardDesc ID="607001">
+      <LocalizedName>大切断-横</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607002">
+      <LocalizedName>大切断-纵</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607003">
+      <LocalizedName>纵劈</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607004">
+      <LocalizedName>刺击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607005">
+      <LocalizedName>横斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607006">
+      <LocalizedName>气合</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607007">
+      <LocalizedName>突进</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607008">
+      <LocalizedName>E.G.O展现</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607021">
+      <LocalizedName>大切断-横</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607022">
+      <LocalizedName>大切断-纵</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- binah -->
+    <BattleCardDesc ID="607201">
+      <LocalizedName>劣化之锁</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607202">
+      <LocalizedName>劣化妖精</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607203">
+      <LocalizedName>劣化冲击波</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607204">
+      <LocalizedName>劣化之柱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="607205">
+      <LocalizedName>劣化之链</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100012 ">
+      <LocalizedName>沉默</LocalizedName>
+      <Ability>[出牌时立即触发] 其他所有角色的速度减少5点，自身受到等于体力上限15%的伤害</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100013">
+      <LocalizedName>增幅</LocalizedName>
+      <Ability>[出牌时立即触发] 自身速度增加5点，自身受到等于体力上限10%的伤害</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="608001">
+      <LocalizedName>狂暴之刃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608002">
+      <LocalizedName>精神粉碎</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608003">
+      <LocalizedName>大地强击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608004">
+      <LocalizedName>扑杀</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608005">
+      <LocalizedName>精神之鞭</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608006">
+      <LocalizedName>犀牛突进</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608007">
+      <LocalizedName>集中射击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608008">
+      <LocalizedName>单点射击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608009">
+      <LocalizedName>战斗指挥</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608010">
+      <LocalizedName>能量强击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608011">
+      <LocalizedName>蛮重冲撞</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608012">
+      <LocalizedName>连续切割</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608013">
+      <LocalizedName>迅捷压制</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608014">
+      <LocalizedName>吃草</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608015">
+      <LocalizedName>专注</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608016">
+      <LocalizedName>复制</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="608017">
+      <LocalizedName>狂暴化</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="910031">
+      <LocalizedName>猩红创痕</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910032">
+      <LocalizedName>郁蓝创痕</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910033">
+      <LocalizedName>笑靥</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910034">
+      <LocalizedName>干渴</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910035">
+      <LocalizedName>拟态</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920001">
+      <LocalizedName>同化解除</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920002">
+      <LocalizedName>倾泻之弹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920003">
+      <LocalizedName>魔法之弹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920004">
+      <LocalizedName>沉默之弹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920005">
+      <LocalizedName>必然之弹</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920101">
+      <LocalizedName>同化解除</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920102">
+      <LocalizedName>毫不犹豫的一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920103">
+      <LocalizedName>乱射</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920104">
+      <LocalizedName>猎杀野兽</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920105">
+      <LocalizedName>爆裂弹</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="609001">
+      <LocalizedName>蛇剑术</LocalizedName> <!-- 사(巳)검술-->
+    </BattleCardDesc>
+    <BattleCardDesc ID="609002">
+      <LocalizedName>紫剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609003">
+      <LocalizedName>蛇裂斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609004">
+      <LocalizedName>蛇之猎物</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609005">
+      <LocalizedName>裂伤</LocalizedName> <!-- 열상(裂傷) -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="609006">
+      <LocalizedName>毒牙</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609007">
+      <LocalizedName>下劈</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609008">
+      <LocalizedName>巨蛇冲击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609009">
+      <LocalizedName>决斗</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609010">
+      <LocalizedName>蛇之障壁</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609011">
+      <LocalizedName>卸力</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609012">
+      <LocalizedName>弱点掌握</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609013">
+      <LocalizedName>幻影乱舞</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="609020">
+      <LocalizedName>斩击架势</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609021">
+      <LocalizedName>突刺架势</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609022">
+      <LocalizedName>打击架势</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="609023">
+      <LocalizedName>防御架势</LocalizedName>
+    </BattleCardDesc>
+  
+  <!-- chesed ego -->
+    <BattleCardDesc ID="910036">
+      <LocalizedName>收获</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910037">
+      <LocalizedName>砍伐</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910038">
+      <LocalizedName>归巢本能</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910039">
+      <LocalizedName>褪色记忆</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910040">
+      <LocalizedName>虚伪王座</LocalizedName>
+    </BattleCardDesc>
+  
+    <!-- chesed special card-->
+    <BattleCardDesc ID="1100014">
+      <LocalizedName>忘却</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100015">
+      <LocalizedName>翡翠</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100016">
+      <LocalizedName>魔术</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 샤오 -->
+    <BattleCardDesc ID="610001">
+      <LocalizedName>蒲牢</LocalizedName> <!-- 蒲牢 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610002">
+      <LocalizedName>狴犴</LocalizedName> <!-- 狴犴 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610003">
+      <LocalizedName>椒图</LocalizedName> <!-- 椒圖 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610004">
+      <LocalizedName>赑屃</LocalizedName> <!-- 贔屭 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610005">
+      <LocalizedName>睚眦</LocalizedName> <!-- 睚眦 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610006">
+      <LocalizedName>狻猊</LocalizedName> <!-- 金猊, 산예(狻猊)라고도 한다 -->
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="610008">
+      <LocalizedName>螭吻</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610009">
+      <LocalizedName>饕餮</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="610010">
+      <LocalizedName>火龙斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610011">
+      <LocalizedName>夹击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610012">
+      <LocalizedName>逆鳞</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="610013">
+      <LocalizedName>逆鳞</LocalizedName>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="610021">
+      <LocalizedName>睚眦</LocalizedName> <!-- 睚眦 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="610022">
+      <LocalizedName>饕餮</LocalizedName>
+    </BattleCardDesc>
+    
+  <!-- binah ego -->
+    <BattleCardDesc ID="910041">
+      <LocalizedName>目灯</LocalizedName> <!-- big bird -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="910042">
+      <LocalizedName>正义裁决</LocalizedName> <!-- long bird -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="910043">
+      <LocalizedName>尖喙</LocalizedName> <!-- small bird -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="910044">
+      <LocalizedName>薄暝</LocalizedName>  <!-- boss bird 1 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="910045">
+      <LocalizedName>终末</LocalizedName> <!-- boss bird 2 -->
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100017">
+      <LocalizedName>小喙</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- yan only card -->
+    <BattleCardDesc ID="611001">
+      <LocalizedName>扭曲之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611002">
+      <LocalizedName>不祥烙印</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611003">
+      <LocalizedName>闭锁</LocalizedName>
+    </BattleCardDesc>
+    <!-- yan player card -->
+    <BattleCardDesc ID="611004">
+      <LocalizedName>不祥之力</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611005">
+      <LocalizedName>意志之剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611006">
+      <LocalizedName>盲目的信念</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611007">
+      <LocalizedName>都市的意志</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- enemy only -->
+    <BattleCardDesc ID="611008">
+      <LocalizedName>扭曲之剑</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- yan hand card -->
+    <BattleCardDesc ID="611021">
+      <LocalizedName>巨拳</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611022">
+      <LocalizedName>压缩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611023">
+      <LocalizedName>连续拳</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611024">
+      <LocalizedName>警戒</LocalizedName> <!-- 경계(警戒) -->
+    </BattleCardDesc>
+
+    <!-- yan enemy buf card -->
+    <BattleCardDesc ID="611031">
+      <LocalizedName>攻击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611032">
+      <LocalizedName>守护</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611033">
+      <LocalizedName>警戒</LocalizedName> <!-- 경계(警戒) -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="611034">
+      <LocalizedName>修复</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611035">
+      <LocalizedName>固守</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611036">
+      <LocalizedName>全体修复</LocalizedName>
+    </BattleCardDesc>
+  
+    <!-- yan passive card -->
+    <BattleCardDesc ID="611041">
+      <LocalizedName>指令-Ⅰ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611042">
+      <LocalizedName>指令-Ⅱ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611043">
+      <LocalizedName>指令-Ⅲ</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="611044">
+      <LocalizedName>指令-Ⅳ</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100018">
+      <LocalizedName>殉道</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100019">
+      <LocalizedName>洗礼</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100020">
+      <LocalizedName>真实的洗礼</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- hokma ego -->
+    <BattleCardDesc ID="910046">
+      <LocalizedName>天堂</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910047">
+      <LocalizedName>静寂</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910048">
+      <LocalizedName>星之声</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910049">
+      <LocalizedName>忏悔</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910050">
+      <LocalizedName>失乐园</LocalizedName>
+    </BattleCardDesc>
+    
+  <!-- white night card-->
+    <BattleCardDesc ID="920201">
+      <LocalizedName>不要惧怕</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920202">
+      <LocalizedName>祝福</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920203">
+      <LocalizedName>我是你的救主</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920204">
+      <LocalizedName>我将展现权能</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920205">
+      <LocalizedName>洗礼</LocalizedName>
+    </BattleCardDesc>
+    
+  <!-- 사도 -->
+    <BattleCardDesc ID="920301">
+      <LocalizedName>您是祂的圣子</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920302">
+      <LocalizedName>您是君王</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920303">
+      <LocalizedName>您欲降下毁灭吗</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920401">
+      <LocalizedName>我将追随您</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920402">
+      <LocalizedName>愿您旨意成就</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920403">
+      <LocalizedName>我将守护您</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="920501">
+      <LocalizedName>必将得着光</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920502">
+      <LocalizedName>听见您的圣言</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920503">
+      <LocalizedName>请您赐下安息</LocalizedName>
+    </BattleCardDesc>
+    
+    <BattleCardDesc ID="920601">
+      <LocalizedName>您何等圣洁</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920602">
+      <LocalizedName>愿照您的意思成全</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920603">
+      <LocalizedName>谨献予您</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="920604">
+      <LocalizedName>请您引领我</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="701001">
+      <LocalizedName>真-卦</LocalizedName> <!-- 眞 卦(괘 of '팔괘') -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701002">
+      <LocalizedName>最后的攻击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701003">
+      <LocalizedName>交锋</LocalizedName> <!-- it is '합' of '합 승리' or '합 패배' -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701004">
+      <LocalizedName>卦击</LocalizedName> <!-- 卦擊 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701005">
+      <LocalizedName>卦脚</LocalizedName> <!-- 卦脚 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701006">
+      <LocalizedName>天之枪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701007">
+      <LocalizedName>迅捷</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701008">
+      <LocalizedName>强击</LocalizedName> <!-- 强擊 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701009">
+      <LocalizedName>残像</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701010">
+      <LocalizedName>对峙</LocalizedName> <!-- 對峙 -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="701011">
+      <LocalizedName>进军</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701012">
+      <LocalizedName>定神</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="701021">
+      <LocalizedName>乾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701022">
+      <LocalizedName>坤</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701023">
+      <LocalizedName>坎</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="701024">
+      <LocalizedName>离</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="702001">
+      <LocalizedName>阿拉斯工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702002">
+      <LocalizedName>轮盘重工</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702003">
+      <LocalizedName>榉树工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702004">
+      <LocalizedName>老男孩工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702005">
+      <LocalizedName>墨工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702006">
+      <LocalizedName>琅琊工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702007">
+      <LocalizedName>水晶工作室</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702008">
+      <LocalizedName>逻辑工作室</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="702009">
+      <LocalizedName>杜兰达尔</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702010">
+      <LocalizedName>Furioso</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704001">
+      <LocalizedName>苍蓝轨迹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704002">
+      <LocalizedName>剁碎食材</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704003">
+      <LocalizedName>永不停歇的齿轮</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704004">
+      <LocalizedName>可疑契约书</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704005">
+      <LocalizedName>一起开心地玩吧～</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704006">
+      <LocalizedName>咯吱吱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704007">
+      <LocalizedName>血液扩散</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704008">
+      <LocalizedName>复燃一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704009">
+      <LocalizedName>击倒</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704010">
+      <LocalizedName>合唱</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- argalia cards -->
+    <BattleCardDesc ID="704011">
+      <LocalizedName>Allegro</LocalizedName> <!-- Allegro -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="704012">
+      <LocalizedName>Largo</LocalizedName> <!-- Largo -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="704013">
+      <LocalizedName>共鸣之镰</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704014">
+      <LocalizedName>乱舞</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704015">
+      <LocalizedName>红爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704016">
+      <LocalizedName>超速</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704017">
+      <LocalizedName>威慑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704018">
+      <LocalizedName>鸡的怪叫</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="704101">
+      <LocalizedName>人偶线</LocalizedName>
+    </BattleCardDesc>
+  
+    <BattleCardDesc ID="704102">
+      <LocalizedName>未签署的契约书：自由</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704103">
+      <LocalizedName>未签署的契约书：增幅</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704104">
+      <LocalizedName>未签署的契约书：迅捷</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704105">
+      <LocalizedName>未签署的契约书：力量</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="704106">
+      <LocalizedName>未签署的契约书：光</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- 검은침묵 2페이즈 카드 -->
+    <BattleCardDesc ID="702101">
+      <LocalizedName>挥击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702102">
+      <LocalizedName>撕扯肉片</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702103">
+      <LocalizedName>甩尾</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702104">
+      <LocalizedName>粘连肉块</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702105">
+      <LocalizedName>棘刺触须</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702106">
+      <LocalizedName>烟气喷射</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702107">
+      <LocalizedName>挥击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702108">
+      <LocalizedName>撕扯吞食</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702109">
+      <LocalizedName>触须突刺</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 검은침묵 3페이즈 전투 책장-->
+    <BattleCardDesc ID="705201">
+      <LocalizedName>漆黑之束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705202">
+      <LocalizedName>不稳定之束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705203">
+      <LocalizedName>连携：榉树工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705204">
+      <LocalizedName>连携：阿拉斯工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705205">
+      <LocalizedName>连携：逻辑工作室</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705206">
+      <LocalizedName>警戒状态</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705207">
+      <LocalizedName>狂乱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705208">
+      <LocalizedName>暴怒</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705209">
+      <LocalizedName>漆黑华尔兹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705211">
+      <LocalizedName>纯白之束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705212">
+      <LocalizedName>不稳定之束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705213">
+      <LocalizedName>榉树工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705214">
+      <LocalizedName>阿拉斯工坊</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705215">
+      <LocalizedName>逻辑工作室</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705216">
+      <LocalizedName>轮盘重工</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705217">
+      <LocalizedName>纯白圆舞曲</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="705218">
+      <LocalizedName>警戒状态</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 검은침묵 4페이즈 전투 책장-->
+    <BattleCardDesc ID="702301">
+      <LocalizedName>记忆 - 润事务所</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702302">
+      <LocalizedName>记忆 - 黎明事务所</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702303">
+      <LocalizedName>记忆 - Zwei</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702304">
+      <LocalizedName>记忆 - 爱之小镇</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702305">
+      <LocalizedName>记忆 - 六协会</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702306">
+      <LocalizedName>记忆 - し协会</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702307">
+      <LocalizedName>记忆 - 하나协会</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702308">
+      <LocalizedName>记忆 - 堇紫泪滴</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702309">
+      <LocalizedName>记忆 - 苍蓝残响</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702310">
+      <LocalizedName>愤怒</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702311">
+      <LocalizedName>悲伤</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702312">
+      <LocalizedName>空虚</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702313">
+      <LocalizedName>Furioso</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702314">
+      <LocalizedName>绝叫</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702320">
+      <LocalizedName>意志</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702321">
+      <LocalizedName>学习</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702315">
+      <LocalizedName>纠葛</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="702316">
+      <LocalizedName>痛苦</LocalizedName>
+    </BattleCardDesc>
+
+    <!--필립 1차-->
+    <BattleCardDesc ID="707101">
+      <LocalizedName>扭曲的勇气</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707102">
+      <LocalizedName>燃烧一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707103">
+      <LocalizedName>拘束</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707104">
+      <LocalizedName>悲伤之创</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707105">
+      <LocalizedName>灼热绝望</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 뒤틀린 오스왈드-->
+    <BattleCardDesc ID="707501">
+      <LocalizedName>我们开始演出吧～？</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707502">
+      <LocalizedName>给大家介绍新团员！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707503">
+      <LocalizedName>砰！～砰砰！！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707504">
+      <LocalizedName>肯定会吓你一跳的哦！？♥</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707505">
+      <LocalizedName>接好咯～！♣</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707506">
+      <LocalizedName>试试跳过去吧？♦</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707507">
+      <LocalizedName>我们很需要你哦～？！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707508">
+      <LocalizedName>可别反抗哟～！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707509">
+      <LocalizedName>CLIMAX！！！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707510">
+      <LocalizedName>FANFARE！！！</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 뒤틀린 재헌-->
+    <BattleCardDesc ID="707701">
+      <LocalizedName>拘束之线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707702">
+      <LocalizedName>操控之线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707703">
+      <LocalizedName>融合之线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707704">
+      <LocalizedName>休想得逞</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707705">
+      <LocalizedName>缝纫</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707706">
+      <LocalizedName>缉缝</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707707">
+      <LocalizedName>无力化</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707708">
+      <LocalizedName>人偶操控</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707709">
+      <LocalizedName>人偶操控</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707710">
+      <LocalizedName>被操控的肉体</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707711">
+      <LocalizedName>被操控的肉体</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707712">
+      <LocalizedName>红线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707713">
+      <LocalizedName>红线</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 뒤틀린 타냐-->
+    <BattleCardDesc ID="707604">
+      <LocalizedName>威慑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707611">
+      <LocalizedName>狼之猛袭</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707601">
+      <LocalizedName>挥拳</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707602">
+      <LocalizedName>脚踢</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707603">
+      <LocalizedName>超速</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707612">
+      <LocalizedName>殴打</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707613">
+      <LocalizedName>漆黑强击</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- claw -->
+    <BattleCardDesc ID="706001">
+      <LocalizedName>轨迹</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706002">
+      <LocalizedName>摘除</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706003">
+      <LocalizedName>血清R</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706004">
+      <LocalizedName>血清W</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706005">
+      <LocalizedName>3 血清</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706006">
+      <LocalizedName>血清K</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- head -->
+    <BattleCardDesc ID="706011">
+      <LocalizedName>细线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706012">
+      <LocalizedName>线</LocalizedName><!-- line -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="706013">
+      <LocalizedName>粗线</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706014">
+      <LocalizedName>冲击波</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706015">
+      <LocalizedName>鸟笼</LocalizedName>
+    </BattleCardDesc>
+
+
+
+    <!-- 밤의 송곳 -->
+    <BattleCardDesc ID="612001">
+      <LocalizedName>乘隙攻击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612002">
+      <LocalizedName>短剑突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612003">
+      <LocalizedName>佯攻</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612004">
+      <LocalizedName>把握时机</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612005">
+      <LocalizedName>弱点突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="612006">
+      <LocalizedName>锥刺</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 정사무소 해결사 -->
+    <BattleCardDesc ID="411101">
+      <LocalizedName>夜一昼十</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411102">
+      <LocalizedName>居中公证</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411103">
+      <LocalizedName>掀牌桌</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411104">
+      <LocalizedName>打乱手牌</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="411105">
+      <LocalizedName>樱花</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 우제트 -->
+    <BattleCardDesc ID="613001">
+      <LocalizedName>镰剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613002">
+      <LocalizedName>沙尘斩击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613003">
+      <LocalizedName>沙尘打击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613004">
+      <LocalizedName>骑术武艺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613005">
+      <LocalizedName>拳刃</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="613006">
+      <LocalizedName>瓦吉特之眼</LocalizedName>
+    </BattleCardDesc>
+    
+    <!-- 미래생명 -->
+    <BattleCardDesc ID="614001">
+      <LocalizedName>置换</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614002">
+      <LocalizedName>保险赔付</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614003">
+      <LocalizedName>等价交换</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614004">
+      <LocalizedName>分散赔付</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614005">
+      <LocalizedName>终结一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="614006">
+      <LocalizedName>人寿保险</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 공방소속 -->
+    <BattleCardDesc ID="615001">
+      <LocalizedName>使用示范</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615002">
+      <LocalizedName>烟气打击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615003">
+      <LocalizedName>烟气强击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615004">
+      <LocalizedName>烟气突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615005">
+      <LocalizedName>临场改造</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="615006">
+      <LocalizedName>烟气喷吐</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- 베이야드 -->
+    <BattleCardDesc ID="616001">
+      <LocalizedName>楔子突刺</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616002">
+      <LocalizedName>横斩</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616003">
+      <LocalizedName>完美打击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616004">
+      <LocalizedName>击退</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616005">
+      <LocalizedName>抡击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616006">
+      <LocalizedName>准备架势</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="616007">
+      <LocalizedName>一点突破</LocalizedName>
+    </BattleCardDesc>
+      
+    <!-- binah upgrade -->
+    <BattleCardDesc ID="706201">
+      <LocalizedName>锁</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706202">
+      <LocalizedName>妖精</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706203">
+      <LocalizedName>冲击波</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706204">
+      <LocalizedName>柱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="706205">
+      <LocalizedName>链</LocalizedName>
+    </BattleCardDesc>
+
+    <!-- keter ego -->
+    <BattleCardDesc ID="910006">
+      <LocalizedName>割腕者</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910007">
+      <LocalizedName>热望</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910008">
+      <LocalizedName>提线木偶</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910009">
+      <LocalizedName>霜雕碎片</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="910010">
+      <LocalizedName>罪恶感</LocalizedName>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="1100023">
+      <LocalizedName>涌现勇气的药水</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100024">
+      <LocalizedName>装着锯末的袋子</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100025">
+      <LocalizedName>铅制的心脏</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100026">
+      <LocalizedName>回不去的家</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="1100027">
+      <LocalizedName>变异</LocalizedName>
+    </BattleCardDesc>
+
+  </cardDescList>
+</BattleCardDescRoot>

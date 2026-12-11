@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1305011">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305012">
+    <Name>哪有工夫陷入混乱呀！</Name>
+    <Desc>受到攻击和反震伤害造成的混乱伤害量减半。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305013">
+    <Name>我们很需要你哦～？</Name>
+    <Desc>第2幕对当前体力最高的司书使用施加“蛊惑”的书页。
+幕结束时若该司书的“蛊惑”已解除，则2幕后再次使用。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305014">
+    <Name>同台共演</Name>
+    <Desc>幕开始时，对持有“蛊惑”的司书施加1层“强壮”、1层“忍耐”和3层“守护”。若该司书在幕结束时处于混乱状态，则奥斯瓦尔德受到60点混乱伤害。
+“蛊惑”解除2次时，下一幕使用群体攻击书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305021">
+    <Name>和大家一起演出好开心……！</Name>
+    <Desc>此角色被击杀时，幕结束时对奥斯瓦尔德造成40点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305022">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1305031">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

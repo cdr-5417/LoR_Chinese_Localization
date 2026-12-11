@@ -1,0 +1,1133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="900101">
+      <LocalizedName>忧郁</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加3层“麻痹”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900102">
+      <LocalizedName>苍白之手</LocalizedName>
+      <Ability>所有攻击命中时，使目标陷入混乱状态</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900103">
+      <LocalizedName>沉沦</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900201">
+      <LocalizedName>脉动</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900202">
+      <LocalizedName>热望的悸动</LocalizedName>
+      <Ability>[命中] 对其他全体友方施加3层“强壮”、3层“迅捷”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900203">
+      <LocalizedName>汹涌的搏动</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900204">
+      <LocalizedName>瑟缩的搏动</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900301">
+      <LocalizedName>破灭的希望</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900302">
+      <LocalizedName>残火</LocalizedName>
+      <Ability>[使用时] 自身体力减少5点</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900303">
+      <LocalizedName>第四根火柴之光</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900401">
+      <LocalizedName>示爱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900402">
+      <LocalizedName>羞怯的示爱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900403">
+      <LocalizedName>怀念已久的拥抱</LocalizedName>
+      <Ability>每使用其他书页拼点1次，本书页的费用-1</Ability>
+      <Behaviour ID="0">[命中] 使目标陷入混乱状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900501">
+      <LocalizedName>受缚的愤怒</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900502">
+      <LocalizedName>金属回响</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900601">
+      <LocalizedName>充能</LocalizedName>
+      <Ability>[使用时] 下一幕获得4层“强壮”、1层“忍耐”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900602">
+      <LocalizedName>清扫</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900603">
+      <LocalizedName>休息</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900701">
+      <LocalizedName>今日的神色</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900702">
+      <LocalizedName>害羞</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">攻击处于混乱状态的目标时，威力+5</Behaviour>
+      <Behaviour ID="2">攻击处于混乱状态的目标时，威力+5</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900801">
+      <LocalizedName>血色欲望</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900802">
+      <LocalizedName>执着</LocalizedName>
+      <Behaviour ID="0">攻击处于“流血”状态的目标时，威力+6</Behaviour>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900803">
+      <LocalizedName>迸发的欲望</LocalizedName>
+      <Behaviour ID="0">[命中] 恢复等同于目标“流血”层数的体力</Behaviour>
+      <Behaviour ID="1">[命中] 恢复等同于目标“流血”层数的体力</Behaviour>
+      <Behaviour ID="2">[命中] 恢复等同于目标“流血”层数的体力</Behaviour>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900901">
+      <LocalizedName>贯穿</LocalizedName>
+      <Behaviour ID="0">[命中] 对目标添加“顿悟”</Behaviour>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900902">
+      <LocalizedName>异界彼方的回声</LocalizedName>
+      <Ability>若目标手中有“顿悟”，则造成的伤害为0</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="900903">
+      <LocalizedName>顿悟</LocalizedName>
+      <Ability>持有本书页时，混乱抗性上限降低50%</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901001">
+      <LocalizedName>等待</LocalizedName>
+      <Ability>[使用时] 恢复1点光芒</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901002">
+      <LocalizedName>倾泻的群星</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901003">
+      <LocalizedName>摇曳</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 对目标施加2层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901101">
+      <LocalizedName>女王的命令</LocalizedName>
+      <Ability>[使用时] 对友方施加“备好的肉块”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901102">
+      <LocalizedName>饥饿振翅</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901103">
+      <LocalizedName>捕食</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901104">
+      <LocalizedName>振翅</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901105">
+      <LocalizedName>贪食</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901201">
+      <LocalizedName>喜笑颜开</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 向目标手中添加1张“快感”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901202">
+      <LocalizedName>脑袋爆炸时间</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 向目标手中添加2张“快感”</Behaviour>
+      <Behaviour ID="1">[命中] 向目标手中添加1张“快感”</Behaviour>
+      <Behaviour ID="2">[命中] 向目标手中添加1张“快感”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901203">
+      <LocalizedName>信赖游戏</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 向目标手中添加2张“快感”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901204">
+      <LocalizedName>快感</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901301">
+      <LocalizedName>猎食</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 使目标进入“茧”状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901302">
+      <LocalizedName>赤瞳</LocalizedName>
+      <Ability>[使用时] 对其他全体友方施加2层“守护”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901303">
+      <LocalizedName>纤细蛛丝</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901304">
+      <LocalizedName>刺痛尖牙</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901401">
+      <LocalizedName>瑟瑟发抖</LocalizedName>
+      <Behaviour ID="0">[拼点失败] 下一幕获得1层“虚弱”</Behaviour>
+      <Behaviour ID="1">[拼点失败] 下一幕获得1层“解除武装”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901402">
+      <LocalizedName>颤抖一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901403">
+      <LocalizedName>听听这美妙的声音！</LocalizedName>
+      <Ability>“我需要歌！”发动期间使用；若未能造成伤害，则陷入混乱状态</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901404">
+      <LocalizedName>我想听歌！！</LocalizedName>
+      <Ability>“我需要歌！”发动期间使用</Ability>
+      <Behaviour ID="0">[命中] 将目标放入机器</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901501">
+      <LocalizedName>说谎不好！</LocalizedName>
+      <Ability>[拼点开始时] 所有骰子替换为包含“谎言”的书页的骰子</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901502">
+      <LocalizedName>学习</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="901601">
+      <LocalizedName>阿尔卡那节拍</LocalizedName>
+      <Ability>[使用时] 将目标标记为“坏蛋”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901602">
+      <LocalizedName>用爱！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901603">
+      <LocalizedName>以正义之名！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[单方面攻击时] 威力+5</Behaviour>
+      <Behaviour ID="1">[单方面攻击时] 威力+5</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901604">
+      <LocalizedName>以爱与正义之名～</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 最后一颗骰子的最大值-3</Behaviour>
+      <Behaviour ID="1">[拼点失败] 最后一颗骰子的最大值-3</Behaviour>
+      <Behaviour ID="2">[命中] 对目标施加3层“束缚”；下一幕获得2层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901605">
+      <LocalizedName>阿尔卡那奴隶！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901606">
+      <LocalizedName>憎恶之光</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 恢复等同于骰子点数的体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901607">
+      <LocalizedName>以爱与憎之名</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901608">
+      <LocalizedName>阿尔卡那奴隶</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901609">
+      <LocalizedName>阿尔卡那节拍</LocalizedName>
+      <Ability>[使用时] 将目标标记为“坏蛋”</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901701">
+      <LocalizedName>泪锋之剑</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901702">
+      <LocalizedName>凝聚悲痛之剑</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="2">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901703">
+      <LocalizedName>褪色的信念</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901704">
+      <LocalizedName>磨损的自尊</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901705">
+      <LocalizedName>贯穿心灵之剑</LocalizedName>
+      <Ability>若未能造成伤害，则对绝望骑士造成伤害并刺入</Ability>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901706">
+      <LocalizedName>撕裂心灵之剑</LocalizedName>
+      <Ability>若未能造成伤害，则对绝望骑士造成伤害并刺入</Ability>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="1">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901707">
+      <LocalizedName>粉碎心灵之剑</LocalizedName>
+      <Ability>若未能造成伤害，则对绝望骑士造成伤害并刺入</Ability>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="1">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="2">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902001">
+      <LocalizedName>警戒</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902002">
+      <LocalizedName>好战性强化</LocalizedName>
+      <Ability>若自身未陷入混乱状态，则下一幕对全体友方施加5层“迅捷”、5层“强壮”</Ability>
+      <Behaviour ID="0">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902003">
+      <LocalizedName>忠诚心强化</LocalizedName>
+      <Ability>若自身未陷入混乱状态，则下一幕对全体友方施加5层“忍耐”</Ability>
+      <Behaviour ID="0">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 对目标施加1层“孢子”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902004">
+      <LocalizedName>养分供给</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 蜂后恢复10点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902005">
+      <LocalizedName>护卫</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“孢子”</Behaviour>
+      <Behaviour ID="2">[命中] 对目标施加1层“孢子”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902006">
+      <LocalizedName>幼虫搬运</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 对目标施加3层“孢子”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902007">
+      <LocalizedName>促进生长</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 造成等同于目标“孢子”层数的额外伤害</Behaviour>
+      <Behaviour ID="1">[命中] 造成等同于目标“孢子”层数的额外伤害</Behaviour>
+      <Behaviour ID="2">[命中] 造成等同于目标“孢子”层数的额外伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902008">
+      <LocalizedName>死亡拥抱</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 使目标陷入混乱状态</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901801">
+      <LocalizedName>调整呼吸</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 本书页所有骰子的威力+2</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 恢复6点体力</Behaviour>
+      <Behaviour ID="2">[拼点胜利] 恢复6点混乱抗性</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901802">
+      <LocalizedName>猎杀野兽</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[拼点胜利] 下一幕对目标施加5层“解除武装”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901803">
+      <LocalizedName>爆裂弹</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 对目标造成10点混乱伤害，并摧毁目标的所有骰子；下一幕对目标施加3层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901804">
+      <LocalizedName>毫不犹豫的一击</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 每命中1名目标，下一幕获得1层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901805">
+      <LocalizedName>乱射</LocalizedName>
+      <Ability/>
+      <!--<Behaviour ID="0">[적중] 다음 막에 출혈 1 부여</Behaviour>
+      <Behaviour ID="1">[적중] 다음 막에 출혈 1 부여</Behaviour>
+      <Behaviour ID="2">[적중] 다음 막에 출혈 1 부여</Behaviour>-->
+    </BattleCardDesc>
+    <BattleCardDesc ID="901806">
+      <LocalizedName>骇人利爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901807">
+      <LocalizedName>凶猛的獠牙</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 恢复10点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901808">
+      <LocalizedName>染血的狩猎</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901809">
+      <LocalizedName>咆哮</LocalizedName>
+      <Ability>若命中雇佣兵，则雇佣兵的愤怒槽大幅上升</Ability>
+      <Behaviour ID="0">[命中] 对目标造成5点混乱伤害</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="901901">
+      <LocalizedName>收获智慧</LocalizedName>
+      <Ability>若未与“智慧”拼点，则威力+4；若与“智慧”拼点，则下一幕获得弱化效果</Ability>
+      <Behaviour ID="0">[命中] 吸收目标手中的1张书页（优先吸收“智慧”），恢复5-10点体力</Behaviour>
+      <Behaviour ID="1">[命中] 吸收目标手中的1张书页（优先吸收“智慧”），恢复5-10点体力</Behaviour>
+      <Behaviour ID="2">[命中] 吸收目标手中的1张书页（优先吸收“智慧”），恢复5-10点体力</Behaviour>
+      <Behaviour ID="3">[命中] 吸收目标手中的1张书页（优先吸收“智慧”），恢复5-10点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901902">
+      <LocalizedName>智慧</LocalizedName>
+      <Ability>使用时销毁</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901903">
+      <LocalizedName>耕作</LocalizedName>
+      <Ability/>
+      <Behaviour ID="2">[命中] 下一幕对目标施加2层“解除武装”、2层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901904">
+      <LocalizedName>寻觅智慧的钉耙</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[被防御] 向目标手中添加1张“智慧”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加2层“解除武装”、2层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="901905">
+      <LocalizedName>渴求智慧的挣扎</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[被防御] 向目标手中添加1张“智慧”</Behaviour>
+      <Behaviour ID="2">[被防御] 向目标手中添加1张“智慧”</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902101">
+      <LocalizedName>空洞的心</LocalizedName>
+      <Ability>若与本书页拼点的目标陷入混乱状态，则直接将其击杀。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902102">
+      <LocalizedName>挥斧</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902103">
+      <LocalizedName>猛烈的轰鸣</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[拼点失败] 下一幕失去1层“温暖的心”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902104">
+      <LocalizedName>温暖的悸动</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 下一幕失去1层“温暖的心”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902105">
+      <LocalizedName>不要夺走我的心……</LocalizedName>
+      <Ability/>
+      <Behaviour ID="2">[命中] 下一幕获得1层“温暖的心”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902106">
+      <LocalizedName>砍伐</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 最后一颗骰子的威力-2</Behaviour>
+      <Behaviour ID="1">[拼点失败] 最后一颗骰子的威力-2</Behaviour>
+      <Behaviour ID="2">[拼点失败] 最后一颗骰子的威力-2</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902107">
+      <LocalizedName>救命！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902201">
+      <LocalizedName>宁静</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902202">
+      <LocalizedName>引导之手</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 封印目标的1颗速度骰子，持续至下一幕结束
+[拼点失败] 封印自身的1颗速度骰子，持续至下一幕结束</Behaviour>
+      <Behaviour ID="1">[命中] 若目标有速度骰子被封印，则伤害量+4</Behaviour>
+      <Behaviour ID="2">[命中] 若目标有速度骰子被封印，则伤害量+4</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902203">
+      <LocalizedName>步入安乐</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 封印目标的1颗速度骰子，持续至下一幕结束
+[拼点失败] 封印自身的1颗速度骰子，持续至下一幕结束</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902204">
+      <LocalizedName>哀悼</LocalizedName>
+      <Behaviour ID="0">[命中] 若目标处于混乱状态，则额外造成等于目标当前体力100%的伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902211">
+      <LocalizedName>平静</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902212">
+      <LocalizedName>从愤怒中解脱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902213">
+      <LocalizedName>从痛苦中解脱</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902214">
+      <LocalizedName>从专注中解脱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="902301">
+      <LocalizedName>尖锐利爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902302">
+      <LocalizedName>呜噜噜……</LocalizedName>
+      <Behaviour ID="1">[命中] 恢复6点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902303">
+      <LocalizedName>我要把你吃掉！！</LocalizedName>
+      <Behaviour ID="0">[命中] 吞食目标</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902304">
+      <LocalizedName>狼来啦！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902311">
+      <LocalizedName>骇人利爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902312">
+      <LocalizedName>凶猛的獠牙</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902313">
+      <LocalizedName>染血的狩猎</LocalizedName>
+      <Behaviour ID="2">[命中] 恢复10点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902314">
+      <LocalizedName>偷袭</LocalizedName>
+      <Behaviour ID="0">[命中] 恢复6点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902315">
+      <LocalizedName>咆哮</LocalizedName>
+      <Behaviour ID="0">[命中] 额外造成10点混乱伤害</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902501">
+      <LocalizedName>为了幸福</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902502">
+      <LocalizedName>闪耀一击</LocalizedName>
+      <Behaviour ID="0">[拼点胜利] 摧毁目标的所有骰子；[命中] 下一幕对目标施加2层“解除武装”、2层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902503">
+      <LocalizedName>胜利的迷醉</LocalizedName>
+      <Behaviour ID="0">[拼点胜利] 目标下一颗骰子的威力-2</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 摧毁目标的下一颗骰子</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕获得2层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902504">
+      <LocalizedName>压倒性的光彩</LocalizedName>
+      <Behaviour ID="0">[拼点胜利] 自身下一颗骰子的威力+2</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕摧毁目标的1颗速度骰子，并对目标施加2层“虚弱”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902505">
+      <LocalizedName>黄金之路</LocalizedName>
+      <Behaviour ID="0">[命中] 使目标陷入混乱状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902511">
+      <LocalizedName>饥饿</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902512">
+      <LocalizedName>贪食</LocalizedName>
+      <Behaviour ID="0">[拼点胜利] 摧毁目标的所有骰子，并在本幕对目标施加5层“易损”</Behaviour>
+      <Behaviour ID="1">[命中] 恢复7点体力；下一幕对目标施加3层“流血”</Behaviour>
+      <Behaviour ID="2">[命中] 恢复7点体力；下一幕对目标施加3层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902513">
+      <LocalizedName>渴望</LocalizedName>
+      <Behaviour ID="0">[拼点失败] 最后一颗骰子的威力+2</Behaviour>
+      <Behaviour ID="1">[拼点失败] 最后一颗骰子的威力+2</Behaviour>
+      <Behaviour ID="2">[命中] 恢复12点体力；下一幕对目标施加5层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902514">
+      <LocalizedName>执着</LocalizedName>
+      <Behaviour ID="0">[拼点失败] 自身下一颗骰子的威力+2</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加7层“流血”，并获得2层“强壮”。</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902515">
+      <LocalizedName>黄金之路</LocalizedName>
+      <Behaviour ID="2">[命中] 击杀目标，并恢复25点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902522">
+      <LocalizedName>幸福的碎片</LocalizedName>
+      <Ability>摧毁“闪耀的幸福”时获得，本书页仅在本幕可用</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902523">
+      <LocalizedName>幸福的碎片</LocalizedName>
+      <Ability>摧毁“闪耀的幸福”时获得，本书页仅在本幕可用</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902411">
+      <LocalizedName>是礼物哦～</LocalizedName>
+      <Behaviour ID="0">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902412">
+      <LocalizedName>不痛不痛哦！</LocalizedName>
+      <Ability>[使用时] 为体力最低的友方恢复10点体力</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902413">
+      <LocalizedName>一起开心地玩吧！</LocalizedName>
+      <Ability>[使用时] 对随机2名友方施加1层“强壮”、3层“守护”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902414">
+      <LocalizedName>是礼物哦～</LocalizedName>
+      <Behaviour ID="0">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902421">
+      <LocalizedName>礻..乚..牛..勿</LocalizedName>
+      <Behaviour ID="0">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902422">
+      <LocalizedName>丩.攵..下..口.巴..</LocalizedName>
+      <Behaviour ID="0">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+      <Behaviour ID="1">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+      <Behaviour ID="2">[命中] 向目标手中添加1张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902423">
+      <LocalizedName>火..暴..火..乍..</LocalizedName>
+      <Ability>使用本书页后，自身死亡</Ability>
+      <Behaviour ID="0">[命中] 向目标手中添加3张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902431">
+      <LocalizedName>#$@!#*#$@</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902432">
+      <LocalizedName>!?$%@!?!!</LocalizedName>
+      <Behaviour ID="0">[命中] 本幕对目标施加3层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902433">
+      <LocalizedName>抢走礼物</LocalizedName>
+      <Behaviour ID="0">[命中] 销毁目标手中的1张“礼物”书页</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902451">
+      <LocalizedName>礼物</LocalizedName>
+      <Ability>2幕后爆炸。爆炸时对司书造成15点伤害并施加1层“扑通扑通”；若“扑通扑通”达到3层，则司书死亡。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902452">
+      <LocalizedName>礼物</LocalizedName>
+      <Ability>2幕后爆炸。爆炸时对司书造成15点伤害并施加1层“扑通扑通”；若“扑通扑通”达到3层，则司书死亡。</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902601">
+      <LocalizedName>盛开</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+      <Behaviour ID="3">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902602">
+      <LocalizedName>春之诞生</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对全体友方施加1层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902603">
+      <LocalizedName>秋之将暮</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 对目标造成6点混乱伤害，并恢复6点体力</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 对目标造成6点混乱伤害，并恢复6点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902604">
+      <LocalizedName>冬之起始</LocalizedName>
+      <Ability>[使用时] 下一幕施加“月桂冠”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902605">
+      <LocalizedName>迷醉的终局</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902611">
+      <LocalizedName>花丛</LocalizedName>
+      <Behaviour ID="0">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕对目标施加1层“残香”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902612">
+      <LocalizedName>心之裂痕</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕将目标的所有混乱伤害抗性变为“致命”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902613">
+      <LocalizedName>萦绕的绝望</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 使目标下一幕陷入“无法行动”状态</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902701">
+      <LocalizedName>蛊惑</LocalizedName>
+      <Ability>[使用时] 下一幕对目标施加“蛊惑”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902702">
+      <LocalizedName>救赎</LocalizedName>
+      <Ability>与“摇篮曲”书页拼点时威力减少</Ability>
+      <Behaviour ID="0">[命中] 若目标持有“蛊惑”，则将其击杀</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902703">
+      <LocalizedName>侦察</LocalizedName>
+      <Ability>与“摇篮曲”书页拼点时威力减少</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902704">
+      <LocalizedName>剜眼</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对目标施加4层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902705">
+      <LocalizedName>啄击</LocalizedName>
+      <Ability>攻击速度低于自身的目标时，威力+3</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902706">
+      <LocalizedName>紧盯</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕使目标攻击自身（持有“蛊惑”时除外）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902707">
+      <LocalizedName>奔跑</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 下一幕获得2层“束缚”</Behaviour>
+      <Behaviour ID="1">[拼点失败] 下一幕获得2层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902708">
+      <LocalizedName>吸引</LocalizedName>
+      <Ability>指定大鸟为目标</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902709">
+      <LocalizedName>鸟笼</LocalizedName>
+      <Ability>本书页的效果仅对司书生效</Ability>
+      <Behaviour ID="0">[命中] 摧毁目标的1颗速度骰子，下一幕使其陷入“无法行动”状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902710">
+      <LocalizedName>摇篮曲</LocalizedName>
+      <Ability>[使用时] 若本书页的目标为大鸟，则下一幕对其施加“睡眠”（“睡眠”：本幕陷入混乱状态）</Ability>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="980101">
+      <LocalizedName>渗透的视线</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980102">
+      <LocalizedName>枯瘦之翼</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980103">
+      <LocalizedName>血色之翼</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980104">
+      <LocalizedName>只为你而存在的天堂</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 本幕对目标施加3层“易损”</Behaviour>
+      <Behaviour ID="1">[命中] 恢复等同于这颗骰子所造成伤害的体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980111">
+      <LocalizedName>枯瘦荆棘</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980112">
+      <LocalizedName>血色荆棘</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980113">
+      <LocalizedName>蔓延的荆棘</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="902901">
+      <LocalizedName>冰之碎片</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902902">
+      <LocalizedName>最初的吻</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加3层“寒意”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902903">
+      <LocalizedName>第二次的吻</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“寒意”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加1层“寒意”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902904">
+      <LocalizedName>冰冷的眼神</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点胜利] 下一幕获得2层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902905">
+      <LocalizedName>第三次的吻</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“寒意”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 对目标施加2层“寒意”</Behaviour>
+      <Behaviour ID="2">[命中] 造成等同于目标当前“寒意”层数的额外伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902906">
+      <LocalizedName>暴风雪</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加3层“寒意”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加3层“寒意”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902911">
+      <LocalizedName>结晶化</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 自身受到4点伤害</Behaviour>
+      <Behaviour ID="1">[拼点失败] 自身受到4点伤害</Behaviour>
+      <Behaviour ID="2">[拼点失败] 自身受到4点伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="902912">
+      <LocalizedName>寒气</LocalizedName>
+      <Ability/>
+      <!--<Ability>[사용 시] 2막동안 '피격 시 대상에게 피해 5를 줌' 효과를 자신에게 부여한다.</Ability>-->
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="960301">
+      <LocalizedName>吞食殆尽</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 恢复7点体力</Behaviour>
+      <Behaviour ID="1">[命中] 恢复7点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960302">
+      <LocalizedName>凄厉尖叫</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成4点混乱伤害</Behaviour>
+      <Behaviour ID="1">[命中] 对目标造成8点混乱伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960303">
+      <LocalizedName>作呕</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 本幕对目标施加5层“易损”、3层“虚弱”、3层“解除武装”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960304">
+      <LocalizedName>瘫坐</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成10点混乱伤害并施加“混乱抗性降低”效果，自身恢复20点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960311">
+      <LocalizedName>痛苦呻吟</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成2点混乱伤害</Behaviour>
+      <Behaviour ID="1">[命中] 对目标造成2点混乱伤害</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="970321">
+      <LocalizedName>我们一起走吧……</LocalizedName>
+      <Ability>[使用时] 下一幕对特定的2名司书施加“黄砖路”效果</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970322">
+      <LocalizedName>朋友！我们一起回家吧～！</LocalizedName>
+      <Ability>无法更改目标</Ability>
+      <Behaviour ID="0">[命中] 使目标陷入混乱状态。此攻击若命中“家”，则战斗失败</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970323">
+      <LocalizedName>你这……可恶的魔法师！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">若命中至少1名司书，则下一幕生成“家”；若未能生成“家”，则下一幕陷入混乱状态，并在再下一幕生成“家”。</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970324">
+      <LocalizedName>躲猫猫！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970331">
+      <LocalizedName>嗷呜——！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970332">
+      <LocalizedName>吼——！</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970333">
+      <LocalizedName>呜噜噜……</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970334">
+      <LocalizedName>警戒</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 本幕对目标施加2层“易损”</Behaviour>
+      <Behaviour ID="1">[命中] 本幕对目标施加3层“易损”</Behaviour>
+      <Behaviour ID="2">[命中] 本幕对目标施加4层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970335">
+      <LocalizedName>瑟瑟发抖</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[拼点失败] 自身受到10点混乱伤害</Behaviour>
+      <Behaviour ID="1">[拼点失败] 自身受到10点混乱伤害</Behaviour>
+      <Behaviour ID="2">[拼点失败] 自身受到10点混乱伤害</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="950411">
+      <LocalizedName>唔唔唔！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“腐蚀”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加1层“腐蚀”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950412">
+      <LocalizedName>啊啊啊啊！！</LocalizedName>
+      <Ability>[使用时] 自身受到10点伤害；下一幕获得2层“强壮”</Ability>
+      <Behaviour ID="0">[命中] 对目标施加2层“腐蚀”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加2层“腐蚀”</Behaviour>
+      <Behaviour ID="2">[命中] 对目标施加1层“腐蚀”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950413">
+      <LocalizedName>啊啊啊！</LocalizedName>
+      <Behaviour ID="0">[命中] 对目标施加1层“腐蚀”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加1层“腐蚀”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950414">
+      <LocalizedName>你们这群邪恶的化身！！！</LocalizedName>
+      <Behaviour ID="0">[命中] 对目标施加2层“腐蚀”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加2层“腐蚀”</Behaviour>
+      <Behaviour ID="2">[命中] 对目标施加6层“腐蚀”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950421">
+      <LocalizedName>休得妄动</LocalizedName>
+      <Ability>[使用时] 为“隐士之杖”恢复8点体力和混乱抗性</Ability>
+      <Behaviour ID="1">[命中] 对目标造成8点混乱伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950422">
+      <LocalizedName>呵呵呵……</LocalizedName>
+      <Ability>[使用时] 下一幕对随机2个“隐士之杖”施加2层“强壮”、2层“忍耐”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950423">
+      <LocalizedName>退下</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950424">
+      <LocalizedName>挚友啊……！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标施加1层“手杖”，使目标陷入混乱状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950425">
+      <LocalizedName>你终将崩溃……！</LocalizedName>
+      <Ability>若目标持有“手杖”效果，则目标每有1层“手杖”，威力+3</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950426">
+      <LocalizedName>起来吧！</LocalizedName>
+      <Ability>[使用时] 下一幕生成3个“隐士之杖”。</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950431">
+      <LocalizedName>嘎吱</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="950432">
+      <LocalizedName>咔嚓</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="990201">
+      <LocalizedName>必然的毁灭</LocalizedName>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="1">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+      <Behaviour ID="2">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990202">
+      <LocalizedName>时间的反冲</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990203">
+      <LocalizedName>时间的激流</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990204">
+      <LocalizedName>沉默</LocalizedName>
+      <Ability>[使用时] 下一幕开始时，所有司书失去25%体力上限的体力。接下来的1幕期间解除时间限制</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="980211">
+      <LocalizedName>啄击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980212">
+      <LocalizedName>惩戒！</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980221">
+      <LocalizedName>痛击</LocalizedName>
+      <Behaviour ID="0">[命中] 摧毁目标的所有骰子，并使其陷入混乱状态</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980222">
+      <LocalizedName>鸣响</LocalizedName>
+      <Behaviour ID="0">[命中] 下一幕对目标施加1层“麻痹”、1层“束缚”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加1层“麻痹”、1层“束缚”</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕对目标施加1层“麻痹”、1层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980223">
+      <LocalizedName>弹开</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980224">
+      <LocalizedName>守林者之锁</LocalizedName>
+      <Ability>与“惩戒！”书页拼点时摧毁1条链</Ability>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="980311">
+      <LocalizedName>审判</LocalizedName>
+      <Ability>[使用时] 若目标的“罪”不少于5层，则立即击杀目标</Ability>
+      <Behaviour ID="0">[命中] 对其他所有角色造成等于各自体力上限20%的伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980312">
+      <LocalizedName>永不停歇的审判</LocalizedName>
+      <Ability>[使用时] 若目标的“罪”不少于3层，则立即击杀目标</Ability>
+      <Behaviour ID="0">这颗骰子的伤害量等于（目标的体力上限×骰子点数×2%）（无视抗性）</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980313">
+      <LocalizedName>凝视</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980321">
+      <LocalizedName>惊恐振翅</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="980322">
+      <LocalizedName>凄厉悲鸣</LocalizedName>
+      <Behaviour ID="0">[命中] 对目标造成5点混乱伤害</Behaviour>
+      <Behaviour ID="1">[命中] 对目标造成5点混乱伤害</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="960411">
+      <LocalizedName>高洁的休憩</LocalizedName>
+      <Ability>[使用时] 若下一幕不存在蝙蝠，则召唤1只蝙蝠</Ability>
+      <Behaviour ID="0">[未受到攻击时] 恢复5点体力</Behaviour>
+      <Behaviour ID="1">[未受到攻击时] 恢复5点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960412">
+      <LocalizedName>优雅的用餐</LocalizedName>
+      <Ability>[使用时] 下一幕获得1层“血”</Ability>
+      <Behaviour ID="0">[命中] 下一幕获得1层“血”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕获得1层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960413">
+      <LocalizedName>猩红的食粮</LocalizedName>
+      <Ability>[使用时] 下一幕对2名其他友方施加3层“守护”、3层“迅捷”</Ability>
+      <Behaviour ID="1">[拼点胜利] 目标下一颗骰子的威力-1</Behaviour>
+      <Behaviour ID="2">[命中] 下一幕获得1层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960414">
+      <LocalizedName>干渴</LocalizedName>
+      <Ability>[使用时] 下一幕获得2层“血”</Ability>
+      <Behaviour ID="0">[命中] 摧毁目标的所有骰子</Behaviour>
+      <Behaviour ID="1">[命中] 恢复5点体力，下一幕获得2层“血”</Behaviour>
+      <Behaviour ID="2">[命中] 恢复5点体力，下一幕获得2层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960415">
+      <LocalizedName>血宴</LocalizedName>
+      <Ability>[使用时] 下一幕失去5层“血”</Ability>
+      <Behaviour ID="0">[命中] 对目标施加“恐水症”，为包括自身在内的友方恢复（7+命中的目标数）点体力</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960431">
+      <LocalizedName>骇人的气息</LocalizedName>
+      <Behaviour ID="0">[拼点胜利] 对目标施加1层“虚弱”</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 对目标施加1层“虚弱”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960432">
+      <LocalizedName>无情之手</LocalizedName>
+      <Ability>[使用时] 下一幕失去1层“血”</Ability>
+      <Behaviour ID="0">[命中] 下一幕获得1层“血”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕获得1层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960433">
+      <LocalizedName>猛烈挥手</LocalizedName>
+      <Ability>[使用时] 下一幕失去2层“血”</Ability>
+      <Behaviour ID="0">[拼点胜利] 目标下一颗骰子的威力-1</Behaviour>
+      <Behaviour ID="1">[拼点胜利] 目标下一颗骰子的威力-1</Behaviour>
+      <Behaviour ID="2">[命中] 恢复5点体力，对目标施加8层“易损”，下一幕获得3层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960434">
+      <LocalizedName>难以忍受的干渴</LocalizedName>
+      <Behaviour ID="0">[命中] 摧毁目标的所有骰子</Behaviour>
+      <Behaviour ID="1">[命中] 恢复8点体力，下一幕获得2层“血”</Behaviour>
+      <Behaviour ID="2">[命中] 恢复8点体力，下一幕获得2层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960435">
+      <LocalizedName>血之渴望</LocalizedName>
+      <Ability>[使用时] 下一幕对全体友方施加1层“强壮”</Ability>
+      <Behaviour ID="0">[命中] 对目标施加“恐水症”；下一幕对目标施加2层“虚弱”、2层“易损”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960421">
+      <LocalizedName>吸血</LocalizedName>
+      <Ability>若速度不低于5，则这颗骰子的威力+2</Ability>
+      <Behaviour ID="2">[命中] 对目标施加1层“流血”，下一幕获得1层“血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960422">
+      <LocalizedName>刺入的尖牙</LocalizedName>
+      <Ability>若速度不低于5，则这颗骰子的威力+2</Ability>
+      <Behaviour ID="0">[命中] 对目标施加1层“流血”</Behaviour>
+      <Behaviour ID="1">[命中] 对目标施加1层“流血”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="960423">
+      <LocalizedName>干渴</LocalizedName>
+      <Ability>若速度不低于5，则这颗骰子的威力+2</Ability>
+      <Behaviour ID="1">[命中] 恢复5点体力，下一幕对目标施加2层“易损”，并获得3层“血”</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="970411">
+      <LocalizedName>生命之粉</LocalizedName>
+      <Ability>[使用时] 下一幕唤醒所有“杰克”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970412">
+      <LocalizedName>消逝的记忆</LocalizedName>
+      <Ability>[使用时] 对目标施加“忘却”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970413">
+      <LocalizedName>重压</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕对目标施加3层“麻痹”、3层“束缚”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970414">
+      <LocalizedName>干扰</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970415">
+      <LocalizedName>被剥夺者的痛苦</LocalizedName>
+      <Behaviour ID="0">[命中] 本幕对目标施加2层“虚弱”</Behaviour>
+      <Behaviour ID="1">[命中] 本幕对目标施加1层“虚弱”</Behaviour>
+      <Behaviour ID="2">[命中] 本幕对目标施加1层“虚弱”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970416">
+      <LocalizedName>被剥夺者的悲伤</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970421">
+      <LocalizedName>？！？！</LocalizedName>
+      <Ability>什么都不记得了！</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="970422">
+      <LocalizedName>忘却</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+
+
+    <BattleCardDesc ID="990311">
+      <LocalizedName>星之声</LocalizedName>
+      <Ability>[使用时] 为全体友方恢复10点混乱抗性</Ability>
+      <Behaviour ID="0">[命中] 下一幕将目标的混乱伤害抗性变为“致命”</Behaviour>
+    </BattleCardDesc>
+
+    <BattleCardDesc ID="990321">
+      <LocalizedName>为了那颗星……</LocalizedName>
+      <Ability/>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990322">
+      <LocalizedName>信仰并无过错</LocalizedName>
+      <Ability/>
+      <Behaviour ID="1">[命中] 下一幕对目标施加2层“麻痹”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990323">
+      <LocalizedName>我们都是罪人</LocalizedName>
+      <Ability/>
+      <Behaviour ID="2">[拼点胜利] 恢复5点混乱抗性</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990324">
+      <LocalizedName>聆听星之声吧！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 对目标造成3点混乱伤害</Behaviour>
+      <Behaviour ID="1">[命中] 对目标造成3点混乱伤害</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="990325">
+      <LocalizedName>很快我们就会化作星星相见啦！！！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 自身死亡；下一幕将目标的混乱伤害抗性变为“致命”</Behaviour>
+    </BattleCardDesc>
+  </cardDescList>
+</BattleCardDescRoot>

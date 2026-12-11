@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Pierre's Meat Pies</GroupName>
+  <Character ID="Pierre">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">再磨蹭下去，原本的嚼勁可就全沒啦！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">你們嚐起來會是什麼味道呢？能讓我稍微切一小塊嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">喂，那邊那個！你剛剛走過的時候，身上可香了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">居然滿屋子都是這種書！肯定一點嚼頭都沒有吧！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">唔……上面會不會寫著什麼絕妙的食譜呢～？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">哈……！我……從沒想過……自己居然會變成食材啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">傑克……怎麼會這樣。你該小心點的呀，不是答應了要陪著我嗎？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">也太～弱了吧！這種貨色吃起來肯定沒什麼味道。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">哎呀，居然就這麼變成書了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">早知道會變成書，就該趁你還沒變，先片點肉下來！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……反正我也沒打算一個人當上八大主廚。這樣反倒……乾脆。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Jack">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……應該是人類沒錯吧？不是的話，也能當作新食材。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這都是為了實現皮埃爾的目標。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">儘量別留下太多傷口……得保持最佳品質。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">幸好贏了，皮埃爾。把該拿的東西都拿上，我們回去吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">只要能拿到好書，被八大主廚看上也就只是時間問題了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">對不起，皮埃爾……要是我能再強一點……就好了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……那我們定下的約定，該怎麼辦啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要是把這傢伙做成派，會是什麼味道呢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這一刀切下去的手感，跟後巷那些食材根本不是一個檔次。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">就像皮埃爾所說，你身上確實有股好聞的香氣。可惜了。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">要是幫不上你的忙，說不定這樣反而更好。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

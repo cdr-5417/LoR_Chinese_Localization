@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Carnival</GroupName>
+  <Character ID="Alpha">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">要開始了嗎？看起來不弱喲。還是小心點嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">看起來很好吃嗎？但不是人類喲。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">你們也像清道夫一樣難吃嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要吃書嗎？說不定能紡出更漂亮的線喲？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">要快點走了嗎？我們還收到了指令喲。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">味道不怎麼好喲。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">衝得太靠前了嗎？被打倒了喲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">很難過嗎？一路相伴的朋友死掉了喲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">還不算危險嗎？不要緊喲。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">攻擊很簡單喲。應付起來很輕鬆嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">得快點解決掉喲。會變麻煩嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">怎麼會栽在這些小傢伙手裡喲。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Beta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">現在正是機會喲。應該能刺中了嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">看起來很強嗎？但沒問題喲。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">好奇是什麼味道嗎？硬邦邦但應該很好吃喲。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">很開心嗎？贏了喲。心情很雀躍嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">因為我們很強喲？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">再也不能織布了嗎？</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">有同伴死了喲。得想想辦法嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這麼下去會輸掉嗎？小心點喲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">得慎重一點嗎？說不定會出大事喲。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">吃掉書還能紡出別的線嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">那點力氣都不夠在我身上留下傷痕喲？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">還沒結束喲。到底還有多少喲？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gamma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我不喜歡欺負人喲？可也不能光捱打不還手喲。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">為了紡出新的線，就必須去做嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">減少多餘的動作喲。現在分秒必爭喲？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">沒受什麼大傷嗎？但好累喲。想休息一下嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">接下來只要交給食指就行了喲。快點走喲？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">怎麼會這樣喲？還有事情沒做完喲。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">變成書了嗎？原來死掉之後會變成那樣喲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不要緊喲。這麼下去，我們也可能會遭殃嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">貿然衝上去會很危險嗎？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">抓到一隻了嗎？收拾得很利落喲。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">覺得我們會贏嗎？這是理所當然的喲。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">解決掉一個了喲。不能掉以輕心喲？</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

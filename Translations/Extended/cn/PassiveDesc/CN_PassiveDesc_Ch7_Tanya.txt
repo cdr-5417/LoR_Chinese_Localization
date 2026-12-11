@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- 타냐 -->
+  <PassiveDesc ID="1306011">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306012">
+    <Name>狼之时刻</Name>
+    <Desc>幕开始时若不存在可指定为目标的敌人，则移除所有敌人的“无法被指定为目标”效果，并对这些敌人施加2层“守护”和2层“混乱守护”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1306013">
+    <Name>第2回合</Name>
+    <Desc>体力降至1点时，在该幕结束时恢复全部体力和混乱抗性，并移除全部异常状态；恢复前，体力不会降至1点以下（每个舞台限触发1次）
+此后，本舞台期间，每幕开始时获得2层“强壮”、2层“忍耐”</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

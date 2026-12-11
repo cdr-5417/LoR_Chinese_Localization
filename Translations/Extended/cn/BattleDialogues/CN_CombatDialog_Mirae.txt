@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Mirae</GroupName>
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">事情都乱成一团了呢。差不多该着手理清了吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">最近怪事接连不断……真是越来越麻烦了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我看看……应该不会出什么差错吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">情报收集得差不多了，我们回去吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">哎呀……真可惜，条件对不上了呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">就要这样结束了吗……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">卷进了一桩棘手的事件呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">目前还撑得住，大家集中精神。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我也得先顾好自己才行呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">抱歉啦～我们干的活向来都是这样嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">还能顺带打听到其他情报……倒也不坏。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">哈哈，虽说上了年纪，倒也还没到不中用的地步……</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="Mirae">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">事情开始变得麻烦了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">毕竟平时接的都是些千篇一律的活儿……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">应该不会出什么大问题吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">伊里纳大人，您还是多加小心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">是的……听说它最近还升为了都市之星。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">全部记录完毕，我们回去吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">古怪的地方……也不知道到底是不是奇点。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">最近总是接到一些莫名其妙的活呢……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">不过还好，至少还能拿下一单。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">这里……到底是为了什么而运转的啊……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我还以为……自己一直都有心理准备……</BattleDialog>
+      <BattleDialog ID="DEATH_2">我就说这次的委托很危险……</BattleDialog>
+      <BattleDialog ID="DEATH_3">算了……你们还是先顾好自己吧……</BattleDialog>
+      <BattleDialog ID="DEATH_4">以后，这种事……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……还是该申请支援的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">看来委托人说的不假呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……问题好像挺严重啊？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">回去以后，恐怕得好好整备一番了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">光靠我们，恐怕很难解决。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">剩下的也赶紧解决掉吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">剩的不多了呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">还真不能小觑呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">好像会有不少值得记录的东西呢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">可不能乱了阵脚。</BattleDialog>
+    </Type>
+  </Character>
+  
+  
+</BattleDialogRoot>

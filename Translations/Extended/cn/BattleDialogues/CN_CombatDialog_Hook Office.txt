@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Hook Office</GroupName>
+  <Character ID="Naoki">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">让我瞧瞧……你们是人类吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">谁敢挡道，我就把谁踩个粉碎。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">跟我印象里的普通图书馆不太一样啊？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这也太轻松了吧！根本没费什么劲嘛。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">正好借这次机会，在代表面前好好表现一番。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">妈的……大意了。</BattleDialog>
+      <BattleDialog ID="DEATH_1">该死……还以为能拿下的……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">送走同伴还真不怎么好受啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不是老吹自己有多厉害吗？活该。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">到最后还给人添麻烦的家伙，我可不喜欢。懂吗？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">还想再多给你来几下呢……可你都成这副德行了，看来是没戏咯。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">挡我道的家伙，统统撕成碎片就是了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这挥刀斩下去的痛快滋味……你们亲身尝过之后感觉如何？</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT"/>
+  </Character>
+  <Character ID="McCullin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">浑身酸痛得厉害……没法拿出最佳状态来战斗，可惜啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">那边小心点。要是打偏了误伤到你，可是很疼的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我随时都做好了充分的准备。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">钱的事先不提……人一死就马上变成书，还真是稀奇。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">还想稍微找点乐子的……真可惜。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我可不是……会倒在这种地方的人……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">彻底栽了……不该是这样的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">蠢成那样，当然会落得这种下场。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这笔血债，我会替你讨回来的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">谁让你不多留个心眼呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">干嘛非要死撑到底呢，反正最后都是这副下场。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">什么？我还没来得及找点乐子呢，你怎么就死了？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这儿也好，那儿也好，全是些不堪一击的杂碎。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT"/>
+  </Character>
+  <Character ID="Taein">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">差不多该收工了，别磨磨蹭蹭的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">这地方还挺像模像样的嘛？比想象中还要花哨。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">就不能干脆利落地把东西交出来吗？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">能舒舒服服睡大觉的日子，原来这么容易就到了？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">真没劲。也不是什么厉害角色……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">居然栽在这种杂碎手里……该死……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我的行动全被看穿了吗……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">攻击都到眼皮子底下了还看不见，难怪被打成这样。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">真够蠢的。那样傻站着，丢了小命也不奇怪。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">这世上的事啊……还真说不准会变成什么样。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要不是在这种地方，我早把你的脑袋踩烂了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">这身工坊装备用起来还真顺手啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">啧，赶紧收拾完走人。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT"/>
+  </Character>
+</BattleDialogRoot>

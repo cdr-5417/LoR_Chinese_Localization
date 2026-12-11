@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1302011">
+    <Name>思想齒輪：指定</Name>
+    <Desc>每幕齒輪信徒一齊攻擊最後攻擊艾琳的敵人。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302012">
+    <Name>思想齒輪：預知</Name>
+    <Desc>受到單方面攻擊時，使用1顆閃避骰子（5-10）進行閃避，每幕限1次（該骰子僅用於應對單方面攻擊，不參與雙方使用書頁進行的拼點）</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302013">
+    <Name>血肉齒輪：生產</Name>
+    <Desc>每次階段切換時，生成與已死亡齒輪信徒數量等量的齒輪信徒。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302014">
+    <Name>血肉齒輪：死亡</Name>
+    <Desc>齒輪信徒死亡後的下一幕使用「思想齒輪：洗腦」。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302015">
+    <Name>信徒們的熱望</Name>
+    <Desc>每個階段存活的信徒，其體力和混亂抗性完全恢復。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302016">
+    <Name>血肉齒輪：責難</Name>
+    <Desc>每當齒輪信徒死亡時，自身受到125點混亂傷害。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1302017">
+    <Name>信徒們的信任</Name>
+    <Desc>艾琳的體力不會降至350和150以下。體力無法繼續下降時進入下一階段。</Desc>
+  </PassiveDesc>
+
+
+  <!--<PassiveDesc ID="1302021">
+    <Name>생각 톱니: 지정</Name>
+    <Desc>막 마다 에일린을 마지막에 공격한 적을 일제히 공격한다.</Desc>
+  </PassiveDesc>-->
+
+
+ <!--뒤틀림-->
+  <PassiveDesc ID="1402011">
+    <Name>煙氣散佈</Name>
+    <Desc>每幕開始時，對其他全體友方施加「煙氣」，層數等於自身當前的「煙氣」層數。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1402012">
+    <Name>煙氣傳播</Name>
+    <Desc>存活時對友方施加「團團煙霧」效果。</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1402013">
+    <Name>煙氣暴走</Name>
+    <Desc>死亡時對友方施加10層「煙氣」，「團團煙霧」效果消失。</Desc>
+  </PassiveDesc>
+  
+  <PassiveDesc ID="1402014">
+    <Name>啟示</Name>
+    <Desc>每5幕將「思想齒輪：降臨」添加至手中並使用。</Desc>
+  </PassiveDesc>
+
+</PassiveDescRoot>

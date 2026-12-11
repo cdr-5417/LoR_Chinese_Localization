@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Cane Office</GroupName>
+  <Character ID="Nemo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">哈！哈！哈！这回的对手可不好对付啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哎呀哎呀，看来我们以后会常打交道呢，还请多多关照呀！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">您放心吧！咱们也没道理会输啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">没什么本事的人比我想的还要多呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">居然能以这种白菜价弄到情报！以后可得常来光顾啊！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">那个疯子到底在盘算什么……居然在这种地方……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">没事！我还好好的呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">哎呀，您就该小心些，别受伤了呀！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">自己的小命，就得自己好好护着啊！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">您动作也太慢了，我可都看得清清楚楚呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">把奇点的秘密弄到手……只是时间问题啦！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">太简单了！各位，再加把劲就完事啦！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Martina">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">社长……别太激动了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">……当时要是仔细看了契约的内容……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">都是平时常干的活……别慌就行……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">W公司的情报……就在这里面吧……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">这下总算能松口气了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">原来……我就这么死了啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">辛苦你了……对不起，没能替你挡下来……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">死了就会变成书对吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我们好像逐渐落入下风了……得看清局势……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">为了达成目的……这是不得不做的事……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好像没剩几个了……再加把劲……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">做完这单，也还有一大堆积压的工作在等着……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Bada">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">就像社长所说，我们一定能顺利解决。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">请千万别冲动，冷静看清眼前的局面。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">只要拿到书带回去，应该不会有什么麻烦。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">各位都没事吧？也请留意自己的身体状况。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">书已经收好了，我们回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">还得……回去……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……为您默哀。愿您安息。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">是我实力不济。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">能多一个人活下来……才是最要紧的啊……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">一群不值一提的家伙……不难对付。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">倒也费不了多少工夫。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">看来已经清理得差不多了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

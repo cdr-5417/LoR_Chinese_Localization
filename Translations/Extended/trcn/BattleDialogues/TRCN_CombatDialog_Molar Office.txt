@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Molar Office</GroupName>
+  <Character ID="Olga">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">呃……胃裡直翻騰。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">再怎麼說也是受人所託……就稍微加把勁吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這還用得著我親自出手？雷恩、美香，你們看著辦吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">嘛……也沒什麼了不起的。拿上書走吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">本來因為是繆交給我的活兒，我還有點緊張……沒想到這麼輕鬆。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……剛才只顧著往前衝了嗎，真夠蠢的。</BattleDialog>
+      <BattleDialog ID="DEATH_1">我要是死了，剩下的雷恩和美香……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">煩死了……趕緊解決掉走人。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">抱歉抱歉～誰讓你自己不躲呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">應該沒剩幾個了……嘛，問題不大。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">早知道就跟他們說句「加油」什麼的了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">留那傢伙一個人實在放心不下……算了，管他呢。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">那倆傢伙都死了，單靠我一個，果然還是撐不下去啊。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">……美香、雷恩，這段時間辛苦你們了。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">……你平時不是挺神氣的嗎，怎麼死得這麼窩囊？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">你要是就這麼死了……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mika">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">陌生的地方總是讓人心裡發怵呢……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">雖然有些擔心……但我相信一切都會順利的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我們怎麼會落到這步田地……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">目的已經達成了呢。大家辛苦了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我們最好儘快回收書籍，離開這裡。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">到底……是哪裡出了差錯……？</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想就這樣結束……不該是這樣的。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我們這邊也有苦衷……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">……辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">作戰似乎進展得很順利，就這麼繼續吧！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">就算我一個人活著出去了……也再找不到願意這樣接納我的地方了吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">平時那麼照顧我們……為什麼就不知道照顧好自己呢！</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">……隊長？這種地方可不能躺啊……快起來。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Rain">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">唉……美香倒還好，大姐頭我是真信不過。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">美香，看來得靠咱倆收拾局面了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">這個叫圖書館的地方還真氣派……地方大，書也多……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">算是一次不錯的體驗。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">……這裡嚇人的東西太多了，咱們趕緊走吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">沒能幫上忙，實在抱歉……</BattleDialog>
+      <BattleDialog ID="DEATH_1">……我果然還是做不到嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">這種程度，根本算不上什麼難事。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">目前一切正常。把剩下的也解決掉吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">哪怕出現一丁點失誤，躺在那裡的……恐怕就是我了吧。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……說到底，還是我自己能力不足。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">我都說過多少次了，大姐頭您做事總這麼冒失……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">平時盡擺出一副聰明冷靜的樣子……怎麼搞成這副鬼樣了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

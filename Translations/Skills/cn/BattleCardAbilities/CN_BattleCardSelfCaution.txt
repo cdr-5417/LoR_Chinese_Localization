@@ -1,0 +1,1104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <BattleCardAbility ID="angela_guard">
+    <Desc>本书页的费用不会变化；[使用时] 恢复3点光芒，并抽取1张书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_galaxy">
+    <Desc>[使用时] 为体力最低的友方恢复6点体力和混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_heaven">
+    <Desc>本书页的费用不会改变</Desc>
+    <Desc>[使用时] 恢复1点光芒，并抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_teddy">
+    <Desc>[拼点开始时] 所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_final_ego">
+    <Desc>无法使用。
+使用过9张不同的E.G.O书页后，满足特定条件时向手中添加特殊书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="angela_final_card">
+    <Desc>[使用时] 消耗自身的全部体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_heart_eager">
+    <Desc>[使用时] 自身受到40点伤害，并为存活的全体友方恢复全部体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_detection_lie">
+    <Desc>[拼点开始时] 所有骰子替换为包含“谎言”的书页的骰子</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_remove_error">
+    <Desc>使用本书页期间，双方的骰子均无法受到威力效果的影响。</Desc>
+    <Desc>[命中] 若目标为匹诺曹，则将其击杀，</Desc>
+    <Desc>幕结束时将全体友方的体力和混乱抗性恢复至最大值，下一幕获得2层“强壮”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="final_netzach_orchestra2_oneside">
+    <Desc>若以单方面攻击命中，则本书页的效果对全体敌方生效</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremenCard">
+    <Desc>[战斗开始时] 对其他全体友方施加1层“强壮”，随后失去此能力。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_concert">
+    <Desc>[战斗开始时] [指定其他友方] 若目标是友方，则本幕对目标施加2层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_musictherapy">
+    <Desc>[战斗开始时] [指定其他友方] 若目标是友方，则为其恢复20点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremen2_canselectfriend">
+    <Desc>[战斗开始时] [指定其他友方] 若目标是友方，则除自身外其他全体友方获得1层“强壮”、恢复20点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_negative1atk">
+    <Desc>[使用时] 本书页所有攻击型骰子获得“积累1点负面情感”的能力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philip_powerup2bytargetburn8">
+    <Desc>[使用时] 若对方的“烧伤”层数不少于8，则威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Seven_Engagement">
+    <Desc>[使用时] 向自身手中添加“击剑预备”战斗书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Seven_EnGarde">
+    <Desc>[使用时] 下一幕对自身和目标施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="limit1">
+    <Desc>本书页只能持有1张。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpbybleedingbuf">
+    <Desc>目标每有1层“流血”，伤害量+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="myoCard">
+    <Desc>仅在“充能”层数不少于20时可使用；攻击命中时，下一幕对目标施加3层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rudolphCard">
+    <Desc>仅在“充能”层数不少于20时可使用。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="maximCard">
+    <Desc>仅在“充能”层数不少于20时可使用。</Desc>
+    <Desc>[使用时] 消耗20层“充能”，使本书页骰子的威力+10。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nicolaiCard2">
+    <Desc>仅在“充能”不少于20层时可使用。使用本书页击杀敌人时，向手中添加“扑杀”书页，该书页费用减少1。</Desc>
+    <Desc>若目标的体力不高于50%，则造成的伤害量翻倍。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="deerCard">
+    <Desc>[使用时] 对自身造成4点混乱伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rhinoCard">
+    <Desc>[战斗开始时] 本幕获得2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarpOnly">
+    <Desc>[使用时] 消耗3层“充能”，抽取2张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energyAndCharge">
+    <Desc>[使用时] 恢复1点光芒，获得3层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge8">
+    <Desc>[使用时] 获得8层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge10">
+    <Desc>[使用时] 获得10层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="otherAlly2strength1thisRound">
+    <Desc>[战斗开始时] 对随机2名其他友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="copyMostCost">
+    <Desc>[使用时] 复制手牌中1张初始费用最高的书页，将其加入手牌。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costdown">
+    <Desc>手中每有1张其他“连续切割”，本书页的费用减少1。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="myoBerserk">
+    <Desc>[使用时] 从下一幕起，所有骰子的威力增加1点。将自身所有远程书页转换为近战书页，向手中添加“狂暴之刃”书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6exhaust">
+    <Desc>[使用时] 若速度不低于6，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1speed6exhaust">
+    <Desc>[使用时] 若速度不低于6，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cryingChildArea">
+    <Desc>幕结束时陷入混乱状态</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateActivatePlayer">
+    <Desc>[使用时] 若自身速度等于目标的“震颤”层数，则本书页所有骰子的威力+4</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateAddition">
+    <Desc>使用本书页发动“共鸣”时，抽取2张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateAdditionEnergy">
+    <Desc>使用本书页发动“共鸣”时，抽取1张书页</Desc>
+    <Desc>[使用时] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vibrateActivate">
+    <Desc>[使用时] 若自身速度等于目标的“震颤”层数，则本书页所有骰子的威力增加4点，并移除目标的“震颤”。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1thisRound">
+    <Desc>[战斗开始时] 本幕所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackbind">
+    <Desc>[战斗开始时] 若本书页目标为安吉丽卡，则本幕施加1层“强壮”、1层“忍耐”与1层“守护”；否则施加“黑色气息”效果</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_zelkova">
+    <Desc>[战斗开始时] 若指定的目标与安吉丽卡相同，则将所有攻击型骰子转移至安吉丽卡的书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_allas">
+    <Desc>[战斗开始时] 若指定的目标与安吉丽卡相同，则将所有攻击型骰子转移至安吉丽卡的书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="atkcombo_logic">
+    <Desc>[战斗开始时] 若指定的目标与安吉丽卡相同，则将所有攻击型骰子转移至安吉丽卡的书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2highspeed">
+    <Desc>[使用时] 若速度高于目标，则威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whitebind">
+    <Desc>[战斗开始时] 若本书页目标为罗兰，则本幕施加1层“强壮”、1层“忍耐”与1层“守护”；否则施加“白色气息”效果</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_lance">
+    <Desc>[使用时] 若未拼点，则威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandalstrong">
+    <Desc>[使用时] 若目标处于“束缚”状态，则威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandal">
+    <Desc>[使用时] 若目标处于“束缚”状态，则威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_durandalweak">
+    <Desc>若通过本书页造成的伤害低于15点，则下一幕自身受到15点混乱伤害，并获得1层“强壮”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_area">
+    <Desc>使用第3颗骰子，使用次数等于剩余武器数量</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="black_4th_afterimage">
+    <Desc>[出牌时立即触发] 移除自身所有异常状态</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2">
+    <Desc>[使用时] 本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaStartBuf">
+    <Desc>[战斗开始时] 若目标为朱红十字，则对其施加3层“强壮”与3层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionStrong">
+    <Desc>使用本书页时，所有速度减少3点。</Desc>
+    <Desc>使用本书页攻击命中时，对另一名随机敌人再次使用本书页。（不会对已使用过的目标再次使用）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaMinionDefense">
+    <Desc>幕结束时若本书页至少剩余1颗反击骰子，则下一幕伊莲娜不会被指定为战斗书页的目标。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_string">
+    <Desc>[战斗开始时] 下一幕施加1层“人偶线”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheon_link">
+    <Desc>无法更改目标。[战斗开始时] 下一幕向目标和马戏团系敌人手中添加“红线”书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_string">
+    <Desc>本书页在手中时获得“红线”效果，使用时不从手中消失</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_summonandhide">
+    <Desc>下一幕召唤美人鱼小姐和利刃先生。从下一幕起，退出战斗2幕。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_summon">
+    <Desc>[战斗开始时] 下一幕生成1只兔子先生（奥斯瓦尔德死亡时不发动）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_distract">
+    <Desc>[战斗开始时] 幕结束时若目标处于混乱状态，则使其成为友方</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_vulnerable">
+    <Desc>[战斗开始时] 本幕将目标所有抗性变为“致命”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_climax">
+    <Desc>[使用时] 下一幕对目标随机施加以下一种状态：2层“易损”、2层“解除武装”、2层“虚弱”、2层“守护”、2层“强壮”或2层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswald_boom">
+    <Desc>[战斗开始时] 此角色下一幕死亡</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Protect">
+    <Desc>攻击命中时，下一幕开始将“不当的契约：守护”加入目标手中。</Desc>
+    <Desc>“不当的契约：守护”只能持有1张</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Atk">
+    <Desc>攻击命中时，下一幕开始将“不当的契约：攻击”加入目标手中。</Desc>
+    <Desc>“不当的契约：攻击”只能持有1张</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Pluto_UC_Light">
+    <Desc>攻击命中时，下一幕开始将“不当的契约：光”加入目标手中。</Desc>
+    <Desc>“不当的契约：光”只能持有1张</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Protect">
+    <Desc>幕结束时若本书页在手中，则随机弃置手中1张其他书页，下一幕施加“守护”，层数等于弃置书页的费用。</Desc>
+    <Desc>[出牌时立即触发] 销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Atk">
+    <Desc>幕结束时若本书页在手中，则将本书页放至牌堆顶部，下一幕攻击造成的伤害量增加1点。</Desc>
+    <Desc>[出牌时立即触发] 销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="UC_Light">
+    <Desc>幕结束时若本书页在手中，则恢复1点光芒，向手中添加1张“镣铐”书页，随后弃置该“镣铐”书页。</Desc>
+    <Desc>[出牌时立即触发] 销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shackles">
+    <Desc>[出牌时立即触发] 销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tanyaSpeed">
+    <Desc>[使用时] 若自身速度高于目标，则本书页所有骰子的威力+6</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tanyaAll">
+    <Desc>本书页对全体敌方各使用1次，无法更改其目标。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness1">
+    <Desc>[使用时] 下一幕获得1层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness2">
+    <Desc>[使用时] 下一幕获得2层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2">
+    <Desc>[使用时] 下一幕获得2层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1friend">
+    <Desc>[使用时] 下一幕对全体友方施加1层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2friend">
+    <Desc>[使用时] 下一幕对全体友方施加2层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection2">
+    <Desc>[使用时] 下一幕获得2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3">
+    <Desc>[使用时] 下一幕获得3层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3start">
+    <Desc>[战斗开始时] 获得3层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection1friend">
+    <Desc>[使用时] 下一幕对全体友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1">
+    <Desc>[使用时] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1hp">
+    <Desc>[使用时] 若体力不高于50%，则恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy2">
+    <Desc>[使用时] 恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy4">
+    <Desc>[使用时] 恢复4点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1paralysis1">
+    <Desc>[使用时] 恢复1点光芒；下一幕受到1层“麻痹”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1">
+    <Desc>[使用时] 下一幕获得1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2">
+    <Desc>[使用时] 下一幕获得2层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength3">
+    <Desc>[使用时] 下一幕获得3层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp1">
+    <Desc>[使用时] 恢复1点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard_lowest">
+    <Desc>[使用时] 弃置1张费用最低的书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAndEnergy">
+    <Desc>[使用时] 弃置1张费用最低的书页，恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardall">
+    <Desc>[使用时] 弃置所有书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gyeongmi">
+    <Desc>[使用时] 移除所有骰子，替换为自身手牌中随机1张书页的骰子</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gyeongmiRemake">
+    <Desc>[使用时] 移除本书页所有骰子，替换为手牌中随机1张初始费用不高于4的书页的骰子（反击骰子除外）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power_2">
+    <Desc>[使用时] 本书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawDiscard">
+    <Desc>弃置本书页时，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="limit3">
+    <Desc>本书页最多可持有3张</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="exhaust">
+    <Desc>[一次性]</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainNegative1">
+    <Desc>[使用时] 积累1点负面情感</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="otherAlly2protection2">
+    <Desc>[使用时] 对随机2名其他友方施加2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard">
+    <Desc>[使用时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard2">
+    <Desc>[使用时] 抽取2张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1self">
+    <Desc>[使用时] 本书页的费用减少1（最多2次）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown1target">
+    <Desc>[拼点开始时] 目标所有骰子的威力-1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown2target">
+    <Desc>[拼点开始时] 目标书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown4target">
+    <Desc>[拼点开始时] 目标书页所有骰子的威力-4</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry1">
+    <Desc>[使用时] 若自身体力不高于25%，则所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry2">
+    <Desc>[使用时] 对自身造成7点伤害，所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerryReady">
+    <Desc>[使用时] 下一幕获得5层“强壮”，并在下一幕预备强力攻击。预备期间对混乱伤害变得脆弱</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp1thisRound">
+    <Desc>[战斗开始时] 本幕斩击威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp2thisRound">
+    <Desc>[战斗开始时] 本幕斩击威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashUp3thisRound">
+    <Desc>[战斗开始时] 本幕斩击威力+3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingSlash1thisRound">
+    <Desc>[战斗开始时] 本幕以斩击攻击命中时，下一幕对目标施加1层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy1weak1thisRound">
+    <Desc>[战斗开始时] 对随机1名敌方施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy2weak1thisRound">
+    <Desc>[战斗开始时] 对随机2名敌方施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally1strength1thisRound">
+    <Desc>[战斗开始时] 对随机1名友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2strength1thisRound">
+    <Desc>[战斗开始时] 对随机2名友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6">
+    <Desc>[使用时] 若速度不低于6，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1Hp">
+    <Desc>[使用时] 若自身体力不高于25%，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2Hp">
+    <Desc>[使用时] 若自身体力不高于25%，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clashPowerUp">
+    <Desc>[拼点开始时] 对自身造成5点伤害，本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="onlypage">
+    <Desc>[专用战斗书页]</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperUnique">
+    <Desc>[使用时] 获得“坚韧”效果，持续4幕</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2protection1thisRound">
+    <Desc>[战斗开始时] 对随机2名友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown2thisRound">
+    <Desc>[战斗开始时] 本幕所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperOnly">
+    <Desc>[使用时] 本书页所有攻击型骰子获得“[命中] 恢复2点体力”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="addRecoverHp2Atkalldice">
+    <Desc>[使用时] 本书页所有攻击型骰子获得“[命中] 恢复2点体力”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="addRecoverHp3Atkalldice">
+    <Desc>[使用时] 本书页所有攻击型骰子获得“[命中] 恢复3点体力”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1highlander">
+    <Desc>[使用时] 若处于“唯一”状态，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2fullCard">
+    <Desc>[使用时] 若自身手牌数量不少于7张，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3thisRound">
+    <Desc>[战斗开始时] 本幕所有骰子的威力-3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard3highlander">
+    <Desc>[使用时] 若处于“唯一”状态，则抽取3张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpSkill">
+    <Desc>[使用时] 成功概率等于（“充能”层数×9.9）%，消耗全部“充能”。</Desc>
+    <Desc>[成功] 本书页所有骰子的威力+8
+[失败] 对自身造成20点伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power1costCharge">
+    <Desc>[使用时] 消耗3层“充能”，使本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="power3costCharge">
+    <Desc>[使用时] 消耗3层“充能”，使本书页所有骰子的威力+3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpOvercharge">
+    <Desc>[使用时] 获得10层“充能”；下一幕陷入“无法行动”状态</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge3">
+    <Desc>[使用时] 获得3层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge4">
+    <Desc>[使用时] 获得4层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge5">
+    <Desc>[使用时] 获得5层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge6">
+    <Desc>[使用时] 获得6层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge2energy1">
+    <Desc>[使用时] 获得2层“充能”，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarp">
+    <Desc>[使用时] 下一幕获得1层“迅捷”。消耗3层“充能”，抽取2张书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2smoke">
+    <Desc>[使用时] 消耗2层“烟气”，使本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeOnly1">
+    <Desc>[使用时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeOnly2">
+    <Desc>[使用时] 获得2层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf1">
+    <Desc>[使用时] 获得1层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf2">
+    <Desc>[使用时] 获得2层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf3">
+    <Desc>[使用时] 获得3层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4">
+    <Desc>[使用时] 获得4层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf7">
+    <Desc>[使用时] 获得7层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf8">
+    <Desc>[使用时] 获得8层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4draw">
+    <Desc>[使用时] 获得4层“烟气”，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke">
+    <Desc>[使用时] 获得2层“烟气”，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke2">
+    <Desc>[使用时] 获得2层“烟气”，恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipEgo">
+    <Desc>仅在情感等级不低于3级时可用</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burningGirl">
+    <Desc>[使用时] 对使用者施加1层“火种”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="pinocchio">
+    <Desc>[拼点开始时] 所有骰子替换为目标书页的骰子</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="freischutz">
+    <Desc>本书页攻击其他所有角色</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ozma_forgotten">
+    <Desc>[出牌时立即触发] 本幕无法行动，且无法被指定为目标。</Desc>
+    <Desc>幕结束时，恢复等于体力上限40%的体力，并恢复全部光芒。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oz_emerald">
+    <Desc>本书页的费用不会改变</Desc>
+    <Desc>[出牌时立即触发] [指定敌方] 随机解除目标已装配的2张战斗书页。</Desc>
+    <Desc>本幕攻击每次命中目标时，恢复1点光芒。（最多触发2次）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oz_control">
+    <Desc>本书页的费用不会改变</Desc>
+    <Desc>[出牌时立即触发] 将手牌中所有书页的费用变为0。</Desc>
+    <Desc>因本效果降费的书页，使用后恢复至降费前的费用。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_small_beak">
+    <Desc>[出牌时立即触发] [触发后返回手牌] 自身受到等于体力上限5%的伤害，并恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_martyr">
+    <Desc>[出牌时立即触发] 本幕攻击每次命中时，自身受到1-3点伤害，并对目标造成4-6点混乱伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_bless">
+    <Desc>[出牌时立即触发] [指定友方] [使用后保留在手牌中] 为目标恢复6点体力，本幕对目标施加1层“忍耐”（仅对友方生效，每幕限1次）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="emotion_bless_upgraded">
+    <Desc>[出牌时立即触发] [指定友方] [使用后保留在手牌中] 为目标恢复12点体力，本幕对目标施加2层“忍耐”（仅对友方生效，每幕限1次）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_potion">
+    <Desc>[出牌时立即触发] [指定友方] 施加“涌现勇气的药水”效果。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_poket">
+    <Desc>[出牌时立即触发] [指定友方] 施加“装着锯末的袋子”效果。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_heart">
+    <Desc>[出牌时立即触发] [指定友方] 施加“铅制的心脏”效果。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_home">
+    <Desc>[出牌时立即触发] [指定友方] 施加“回不去的家”效果。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="Wizard_change">
+    <Desc>[出牌时立即触发] [指定友方] 施加“变异”效果。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding5powerup3">
+    <Desc>[使用时] 对自身施加5层“流血”，本书页所有骰子的威力+3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding3powerup2">
+    <Desc>[使用时] 对自身施加3层“流血”，本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding1">
+    <Desc>[使用时] 下一幕对自身施加1层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding2">
+    <Desc>[使用时] 下一幕对自身施加2层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfbleeding1energy1">
+    <Desc>[使用时] 恢复1点光芒；下一幕对自身施加1层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateup1recoverplayerpoint1">
+    <Desc>[战斗开始时] 本幕突刺威力+1</Desc>
+    <Desc>[使用时] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateUp2thisRound">
+    <Desc>[战斗开始时] 本幕突刺威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quick1discard">
+    <Desc>弃置本书页时，获得1层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickall1discard">
+    <Desc>弃置本书页时，下一幕对全体友方施加1层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardlowest1draw">
+    <Desc>[使用时] 弃置1张费用最低的书页，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sakura">
+    <Desc>[使用时] 若手牌数量不少于4张，则随机弃置4张；若弃置了4张，则攻击型骰子的最小值+3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="liuUnique">
+    <Desc>[使用时] 每有2级情感等级，本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1emotion3">
+    <Desc>若情感等级不低于3级，则本书页的费用-1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUp1thisRound">
+    <Desc>[战斗开始时] 本幕所有攻击型骰子的伤害量+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainPositive1">
+    <Desc>[使用时] 积累1点正面情感</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lowelonly">
+    <Desc>[使用时] 移除本书页的所有骰子，向手中添加仅下一幕可使用的[群体攻击书页]。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lowelCreated">
+    <Desc>本书页仅能在本幕使用</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1emotion">
+    <Desc>[使用时] 下一幕获得1层“忍耐”，若情感等级不低于3级，则改为获得2层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1">
+    <Desc>[使用时] 向手牌中添加1张随机子弹书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet2">
+    <Desc>[使用时] 向手牌中添加2张随机子弹书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1AndDraw">
+    <Desc>[使用时] 向手牌中添加1张随机子弹书页，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard1">
+    <Desc>[使用时] 弃置1张费用最低的书页。</Desc>
+    <Desc>若弃置了子弹书页，则本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard2draw1">
+    <Desc>[使用时] 弃置2张费用最低的书页，抽取1张书页。</Desc>
+    <Desc>通过此能力每弃置1张子弹书页，本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard4bullet">
+    <Desc>[使用时] 弃置费用为0的书页，最多4张</Desc>
+    <Desc>通过此能力每弃置1张子弹书页，本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet1">
+    <Desc>弃置或使用本书页后，本书页销毁；本幕使用远程战斗书页拼点时，目标骰子的威力-1</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet2">
+    <Desc>弃置或使用本书页后，本书页销毁；本幕使用远程战斗书页攻击命中时，下一幕对目标施加1层“麻痹”、1层“解除武装”</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="thumbBullet3">
+    <Desc>弃置或使用本书页后，本书页销毁；本幕使用远程战斗书页攻击命中时，对目标施加2层“烧伤”</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="negatePower">
+    <Desc>使用本书页期间，双方的骰子均无法受到威力效果的影响</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpFriend3">
+    <Desc>[使用时] 下一幕全体友方攻击型骰子的伤害量+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCard">
+    <Desc>[拼点开始时] 消耗3层“充能”，使目标书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCardRemake">
+    <Desc>[使用时] 消耗4层“充能”，使本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeProtection">
+    <Desc>[使用时] 消耗2层“充能”，本幕对全体友方施加1层“守护”；下一幕对全体友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeEnergy">
+    <Desc>[使用时] 消耗4层“充能”，恢复3点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokePowerUp">
+    <Desc>[使用时] 若目标的“烟气”层数不少于2，则本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nullifyPower">
+    <Desc>[使用时] 目标下一幕无法受到威力效果的影响</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gloriaCard">
+    <Desc>仅在“解禁”状态下可使用</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="estherCard">
+    <Desc>仅在“解禁”状态下可使用</Desc>
+    <Desc>拼点期间目标骰子的威力-12</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hubertCard">
+    <Desc>仅在“解禁”状态下可使用</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1friendKill">
+    <Desc>击杀目标时，下一幕对全体友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown1targetHighlander">
+    <Desc>[拼点开始时] 若处于“唯一”状态，则目标书页所有骰子的威力-1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="draw1CardAndHighlanderEnergy">
+    <Desc>[使用时] 抽取1张书页，若处于“唯一”状态，则恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="indexRelease1">
+    <Desc>[使用时] 向手中添加“解禁-Ⅱ”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="indexRelease2">
+    <Desc>[使用时] 向手中添加“解禁-Ⅲ”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawAndEnergy">
+    <Desc>[使用时] 恢复1点光芒，抽取1张书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnPlus">
+    <Desc>[战斗开始时] 本幕通过战斗书页施加“烧伤”时，施加的“烧伤”层数+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="punchDraw">
+    <Desc>[使用时] 下一幕开始时抽取牌堆中所有其他“一点突刺”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fireIlsum">
+    <Desc>[使用时] 若手中有“火炎一闪”，则弃置其中1张并抽取1张书页，随后添加该“火炎一闪”的攻击型骰子</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackJ">
+    <Desc>使用本书页造成至少8点伤害时，抽取1张书页，其他所有“纵劈”的费用减少1。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackH">
+    <Desc>使用本书页造成至少8点伤害时，恢复2点光芒，其他所有“横斩”的费用减少1。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliNormalAttackZ">
+    <Desc>使用本书页造成至少8点伤害时，抽取1张书页，其他所有“刺击”的费用减少1。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliEgoAwaken">
+    <Desc>[使用时] 恢复6点光芒，完全恢复混乱抗性。下一幕开始时展现殷红迷雾的E.G.O。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliSuperAttack">
+    <Desc>攻击命中时，随机摧毁目标其他速度骰子槽中已装配的1张战斗书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kali">
+    <Desc>若击杀敌方或使其陷入混乱状态，则对随机1名敌方再次使用本书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3friendThisRound">
+    <Desc>[使用时] 本幕对全体友方施加3层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawUntil4">
+    <Desc>[使用时] 抽取书页，直到手牌达到4张。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy3atkCard">
+    <Desc>攻击命中时对目标施加3层“妖精”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy5atkCard">
+    <Desc>攻击命中时对目标施加5层“妖精”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="usett_adddice">
+    <Desc>若防御骰子掷出最大值，则为本书页追加1颗攻击型骰子（突刺，点数4-5）。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingPlus">
+    <Desc>[战斗开始时] 本幕通过战斗书页施加“流血”时，施加的“流血”层数+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="breakDmg2thisRoundHit">
+    <Desc>[战斗开始时] 本幕以打击攻击命中目标时，对目标造成2点混乱伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="purpleSpecialDice">
+    <Desc>[使用时] 本书页攻击型骰子的属性将变为目标抗性最弱的属性之一</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="slashStance">
+    <Desc>[出牌时立即触发] 切换为斩击架势，本幕斩击威力+1。每2幕只能切换1次架势</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="penetrateStance">
+    <Desc>[出牌时立即触发] 切换为突刺架势，本幕突刺威力+1。每2幕只能切换1次架势</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hitStance">
+    <Desc>[出牌时立即触发] 切换为打击架势，本幕打击威力+1。每2幕只能切换1次架势</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="defeneseStance">
+    <Desc>[出牌时立即触发] 切换为防御架势，本幕防守型骰子威力+1。每2幕只能切换1次架势</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nodice">
+    <Desc>本书页仅有反击骰子，因此不会行动。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nodiceAndDraw">
+    <Desc>本书页仅有反击骰子，因此不会行动。</Desc>
+    <Desc>[战斗开始时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="allyBuf">
+    <Desc>[战斗开始时] 对随机1名其他友方施加2层“守护”、2层“混乱守护”、1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoAreaStrength">
+    <Desc>[使用时] 下一幕获得2层“强壮”、2层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="shyaoSelfBurn">
+    <Desc>[战斗开始时] 本幕受到的“烧伤”伤害减少10点。</Desc>
+    <Desc>[使用时] 若自身处于“烧伤”状态，则恢复4点体力，并在下一幕获得2层“守护”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dragonAnger">
+    <Desc>“逆鳞”骰子拼点失败时，自身受到70点混乱伤害，下一幕获得4层“强壮”和4层“忍耐”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf1">
+    <Desc>仅当存在体力不低于31点的“手”时方可使用</Desc>
+    <Desc>[战斗开始时] 若目标为“手”，则对其施加3层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf2">
+    <Desc>仅当存在体力不低于31点的“手”时方可使用</Desc>
+    <Desc>[战斗开始时] 若目标为“手”，则对其施加3层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf3">
+    <Desc>仅当存在体力不低于31点的“手”时方可使用</Desc>
+    <Desc>[战斗开始时] 目标本幕不受威力影响。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf4">
+    <Desc>[战斗开始时] 若目标为“手”，则为目标恢复40点体力；否则为目标恢复5点体力。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanEnemyBuf5">
+    <Desc>[战斗开始时] 为其他全体友方恢复80点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanInstantEnergy">
+    <Desc>[出牌时立即触发] 恢复3点光芒；下一幕减少等同于本次恢复量的光芒。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSword">
+    <Desc>本书页的费用等于自身光芒上限。</Desc>
+    <Desc>[使用时] 每有1级情感等级，本书页所有骰子的威力+1；恢复全部光芒。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDownAndEnergy">
+    <Desc>[使用时] 恢复1点光芒，本书页所有骰子的威力-2。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy3AndDraw1">
+    <Desc>[使用时] 恢复3点光芒，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial1">
+    <Desc>每幕只能使用1张指令书页</Desc>
+    <Desc>[出牌时立即触发] [指定其他友方] 施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial2">
+    <Desc>每幕只能使用1张指令书页</Desc>
+    <Desc>[出牌时立即触发] [指定其他友方] 施加1层“守护”和1层“混乱守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial3">
+    <Desc>每幕只能使用1张指令书页</Desc>
+    <Desc>[出牌时立即触发] [指定其他友方] 目标抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="yanSpecial4">
+    <Desc>每幕只能使用1张指令书页</Desc>
+    <Desc>[出牌时立即触发] [指定其他友方] 为目标恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="awlofnight1">
+    <Desc>[使用时] 伤害量增加，数值等同于自身的“迅捷”层数与目标的“束缚”层数之和</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="handCountDmgUp">
+    <Desc>[使用时] 手牌中每有1张书页，伤害量+1；弃置所有手牌</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardRandomAndEnergy">
+    <Desc>[使用时] 随机弃置手牌中的1张书页，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAllEnergy1">
+    <Desc>弃置本书页时，使除自身外的全体友方恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2byselfsmoke9">
+    <Desc>[使用时] 若自身的“烟气”层数不少于9，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costdecrease1allcardExhaust">
+    <Desc>[一次性] [使用时] 手牌中所有书页的费用减少1。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="selfstunwithabil">
+    <Desc>[出牌时立即触发]
+本幕获得“无法行动”效果。
+下一幕获得3层“强壮”。
+向自身手中添加“一点突破”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fixedCost">
+    <Desc>本书页的费用不会改变</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="rolandDrawUtil">
+    <Desc>本书页的费用不会改变</Desc>
+    <Desc>[使用时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blackSilenceSpecial">
+    <Desc>使用过漆黑噤默的全部9种战斗书页时，方可使用本书页</Desc>
+    <Desc>攻击命中时，下一幕施加5层“流血”、3层“束缚”和3层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaSpecial">
+    <Desc>根据本幕使用的“乾坤坎离”书页获得额外能力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufHalf">
+    <Desc>[战斗开始时] 自身异常状态的层数减至原本的一半（向上取整）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAllAndPower2">
+    <Desc>[使用时] 弃置所有书页，本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaDiscardDraw">
+    <Desc>[使用时] 随机弃置1张书页；下一幕开始时抽取2张书页。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaQuick">
+    <Desc>[使用时] 下一幕获得1层“迅捷”。若速度不低于7，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive1">
+    <Desc>“四卦”书页每幕只能使用1次。必须先使用所有尚未使用的其他“四卦”书页，才能再次使用。</Desc>
+    <Desc>[出牌时立即触发] 获得1层“强壮”，本幕攻击造成的伤害量和混乱伤害量增加2点。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive2">
+    <Desc>“四卦”书页每幕只能使用1次。必须先使用所有尚未使用的其他“四卦”书页，才能再次使用。</Desc>
+    <Desc>[出牌时立即触发] 获得1层“忍耐”，本幕受到的攻击伤害和混乱伤害减少30%。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive3">
+    <Desc>“四卦”书页每幕只能使用1次。必须先使用所有尚未使用的其他“四卦”书页，才能再次使用。</Desc>
+    <Desc>[出牌时立即触发] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="hanaPassive4">
+    <Desc>“四卦”书页每幕只能使用1次。必须先使用所有尚未使用的其他“四卦”书页，才能再次使用。</Desc>
+    <Desc>[出牌时立即触发] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenalliespower2">
+    <Desc>[使用时] 下一幕对友方齿轮信徒施加2层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenallieshp10">
+    <Desc>[使用时] 为友方齿轮信徒恢复10点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elieenalliesquickness2">
+    <Desc>[使用时] 下一幕对友方齿轮信徒施加2层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="plutoCard">
+    <Desc>弃置本书页时，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract1">
+    <Desc>[条件] 使用费用增加或减少的书页。
+</Desc>
+    <Desc>[契约内容] 每幕书页费用随机变化，但不能使用特定费用的书页。</Desc>
+    <Desc>[出牌时立即触发] 可选择手中持有“未署名契约书”的友方角色为目标。使双方的契约书销毁，并于下一幕开始时交换契约书，将其加入各自手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract2">
+    <Desc>[条件] 幕结束时手中同时有费用为1、2、3的书页。
+</Desc>
+    <Desc>[契约内容] 每幕特定费用书页的威力增加，其余书页的威力减少。</Desc>
+    <Desc>[出牌时立即触发] 可选择手中持有“未署名契约书”的友方角色为目标。使双方的契约书销毁，并于下一幕开始时交换契约书，将其加入各自手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract3">
+    <Desc>[条件] 使用防守型骰子拼点胜利4次。
+</Desc>
+    <Desc>[契约内容] 每幕获得“迅捷”，但不能进行单方面攻击。</Desc>
+    <Desc>[出牌时立即触发] 可选择手中持有“未署名契约书”的友方角色为目标。使双方的契约书销毁，并于下一幕开始时交换契约书，将其加入各自手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract4">
+    <Desc>[条件] 在持有“强壮”的状态下结束幕。
+</Desc>
+    <Desc>[契约内容] 每幕获得“强壮”，但只能使用攻击型骰子不超过1颗的书页。</Desc>
+    <Desc>[出牌时立即触发] 可选择手中持有“未署名契约书”的友方角色为目标。使双方的契约书销毁，并于下一幕开始时交换契约书，将其加入各自手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="contract5">
+    <Desc>[条件] 情感等级为2时结束幕。
+</Desc>
+    <Desc>[契约内容] 每幕光芒恢复至最大值，但必须消耗全部光芒。</Desc>
+    <Desc>[出牌时立即触发] 可选择手中持有“未署名契约书”的友方角色为目标。使双方的契约书销毁，并于下一幕开始时交换契约书，将其加入各自手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke2addatk">
+    <Desc>[使用时] 若目标的“烟气”层数不少于5，则本书页攻击型骰子获得“[命中] 对目标施加2层‘烟气’”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2quickness2friendbytargetsmoke">
+    <Desc>[使用时] 若目标的“烟气”层数不少于5，则下一幕对1名友方施加2层“迅捷”、2层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="unitePower">
+    <Desc>[联结书页]</Desc>
+    <Desc>[战斗开始时] 本幕对所有其他友方施加“使用[联结书页]期间，所有骰子的威力增加1点（不可叠加）”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteAttack">
+    <Desc>[联结书页]</Desc>
+    <Desc>[战斗开始时] 本幕对所有其他友方施加“使用[联结书页]时，为该书页添加斩击骰子（4-8）（不可叠加）”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="uniteDefense">
+    <Desc>[联结书页]</Desc>
+    <Desc>[战斗开始时] 本幕对所有其他友方施加“使用[联结书页]时，在该书页前方添加防御骰子（6-9）（不可叠加）”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="resonanceControl">
+    <Desc>[战斗开始时] 本幕“共鸣”被动能力的条件变为“目标的‘震颤’不少于4层”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDistortedArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>[使用时] 向手中添加“大结局”书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="plutoArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="elenaNewArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。
+</Desc>
+    <Desc>本舞台自身恢复体力至少20点时，本书页费用减少2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。
+</Desc>
+    <Desc>[使用时] 为所有持有“人偶师之线”的友方恢复20点体力和混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oswaldArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。
+</Desc>
+    <Desc>[使用时] 下一幕对目标随机施加以下一种状态：2层“易损”、2层“解除武装”、2层“虚弱”、2层“守护”或2层“混乱守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bremenArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。
+</Desc>
+    <Desc>[使用时] 本幕对全体敌方施加2层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="eileenArea">
+    <Desc>从第3幕起可使用。</Desc>
+    <Desc>本书页使用后销毁，4幕后返回手中。
+</Desc>
+    <Desc>若攻击至少命中1次，则在幕结束时为全体友方恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipSpecial">
+    <Desc>[使用时] 若自身情感等级不低于3，则在下一幕开始时向手中添加“灼热绝望”书页，并对全体敌方施加1层“烧伤”。</Desc>
+    <Desc>“灼热绝望”在幕结束时销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="philipArea">
+    <Desc>幕结束时销毁</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDownAndPowerUp">
+    <Desc>若本书页在手牌中，则自身每次与对方的攻击型骰子拼点失败时，本书页的费用减少1。</Desc>
+    <Desc>[战斗开始时] 本幕所有攻击型骰子的威力+1。</Desc>
+    <Desc>[使用时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nextCostDown">
+    <Desc>[使用时] 抽取1张书页，恢复1点光芒；下一幕所有书页的费用减少1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverNextRound">
+    <Desc>[战斗开始时] 下一幕开始时恢复50点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binahArea">
+    <Desc>[使用时] 本幕对全体友方施加3层“守护”、3层“混乱守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="singingMachineEgo">
+    <Desc>攻击每次命中时，对随机1名友方造成3点混乱伤害，下一幕对其施加1层“强壮”</Desc>
+    <Desc>击杀目标时，下一幕对全体友方施加3层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="buterflyEgo">
+    <Desc>本书页的骰子投掷7次</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="freischutzEgo2">
+    <Desc>[使用时] 接下来的3幕[同化]为魔弹射手</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redshoesEgo">
+    <Desc>[战斗开始时] 本幕全体敌方投掷攻击型骰子时，“流血”层数不会减少</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wrathEgo">
+    <Desc>本书页攻击其他所有角色</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="voidEgo">
+    <Desc>[使用时] 若手牌为空，则本幕对全体敌方施加4层“虚弱”、4层“解除武装”、4层“束缚”、4层“麻痹”；下一幕同样对全体敌方施加上述状态各4层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redHoodEgo">
+    <Desc>[使用时] 接下来的3幕[同化]为小红帽雇佣兵</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cancelChangeEgo">
+    <Desc>[使用时] 下一幕开始时解除[同化]</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wolfEgo">
+    <Desc>本书页的骰子命中时，不造成伤害和混乱伤害。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="nothingEgo">
+    <Desc>攻击命中时，恢复与造成伤害等量的体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="wizardEgoDice">
+    <Desc>[使用时] 下一幕复活本舞台死亡的所有友方，持续1幕。复活的友方持有4点光芒，情感以外的状态均重置。通过此能力复活的角色不会再次复活。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bigBirdEgo">
+    <Desc>[战斗开始时] 本幕全体敌方均无法受到威力效果的影响。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smallBirdEgo">
+    <Desc>[使用时] 手牌中随机2张书页的费用-1（同一书页的该效果不可叠加）</Desc>
+    <Desc>书页使用后，降低的费用恢复。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bossBirdSecondEgo">
+    <Desc>[使用时] 若自身体力不高于50%，则本书页所有骰子的威力+8。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clockEgo">
+    <Desc>[使用时] 下一幕自身速度骰子数量+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="oneBadManyGoodEgo">
+    <Desc>[使用时] 为全体友方恢复15点体力和混乱抗性。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="blueStarEgo">
+    <Desc>若本书页击杀至少1名敌方，则恢复30点混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightEgo">
+    <Desc>[使用时] 接下来的3幕[同化]为白夜。同化为白夜期间，所有其他友方变为使徒。</Desc>
+    <Desc>使徒无法操纵，也不会死亡。体力降至1点时陷入“无法行动”状态，直至白夜的“同化”解除。</Desc>
+    <Desc>同化解除时，使徒恢复为司书。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightCard1">
+    <Desc>[战斗开始时] 对其他全体友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightCard2">
+    <Desc>[战斗开始时] 为全体友方恢复6点体力和混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="whiteNightArea">
+    <Desc>[使用时] 每有1名敌方，恢复8点体力和混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bloodEgo">
+    <Desc>攻击命中时，移除目标的“强壮”、“忍耐”、“守护”、“混乱守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="heartEgo">
+    <Desc>[使用时] 自身体力减半；下一幕对全体友方施加1层“强壮”。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="pinochioego">
+    <Desc>[使用时] 下一幕所有书页的费用+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="silentEgo">
+    <Desc>攻击命中时，下一幕对随机3名敌方分别施加以下状态中的随机1种：1层“麻痹”、1层“虚弱”、1层“解除武装”、1层“束缚”或1层“易损”（每名敌方分别随机决定）</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  <BattleCardAbility ID="jaeheonPassive">
+    <Desc>[出牌时立即触发] [指定友方] 施加“人偶师之线”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="reBurnAttackCard">
+    <Desc>[使用时] 自身费用不低于1的随机1张“燃烧一击”书页费用减少1。对自身施加2层“烧伤”</Desc>
+    <Desc/>
+  </BattleCardAbility>
+</BattleCardAbilityDescRoot>

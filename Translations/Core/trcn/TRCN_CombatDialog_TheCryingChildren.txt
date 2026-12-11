@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<text id="ChildCovering_nomal_1">捂住耳朵，就只聽得見我自己的聲音了。可以只專注於自己發出的聲音。</text>
+	<text id="ChildCovering_nomal_2">要是我因那溫柔的聲音會錯了意，那也是對方的錯。對吧？</text>
+	<text id="ChildCovering_nomal_3">……</text>
+	<text id="ChildCovering_nomal_4">很簡單。不去看就好了吧？就不用承受那份黑暗了。</text>
+	<text id="ChildCovering_nomal_5">我才不要聽那些我不想聽的話！</text>
+	<text id="ChildCovering_nomal_6">……</text>
+	<text id="ChildCovering_nomal_7">不用聽也知道。他們肯定在背後說我壞話。</text>
+	<text id="ChildCovering_nomal_8">………</text>
+	<text id="TheCryingChildren_nomal_1">看惡、聽惡、言惡——這一切行為，我都能憑自己的意志不去做。</text>
+	<text id="TheCryingChildren_nomal_2">可即便如此，世上的惡也不會就此消失吧。</text>
+	<text id="TheCryingChildren_nomal_3">總得擁有一雙能明辨善惡的慧眼。</text>
+	<text id="TheCryingChildren_nomal_4">與分享喜悅不同，體會他人的悲傷時，那份共鳴註定淺薄得可憐。</text>
+	<text id="TheCryingChildren_nomal_5">因為我所感受到的這份悲傷，能完全體會其中痛苦的，唯有我自己。</text>
+	<text id="TheCryingChildren_nomal_6">蒙上眼睛，不看企圖傷害我的一切。</text>
+	<text id="TheCryingChildren_nomal_7">捂住耳朵，不聽將我引向歧途的話語。</text>
+	<text id="TheCryingChildren_nomal_8">閉上嘴，不把無謂的惡說出口。</text>
+	<text id="TheCryingChildren_nomal_9">最後，不要付諸行動。以此讓我獲得幸福。</text>
+	<text id="TheCryingChildren_nomal_10">對我來說，所謂的善良，究竟有什麼意義呢。</text>
+	<text id="TheCryingChildren_nomal_11">沒有人會替悲傷的我哭泣吧。</text>
+	<text id="TheCryingChildren_nomal_12">什麼都不想聽。不想看。不想說……</text>
+</localize>

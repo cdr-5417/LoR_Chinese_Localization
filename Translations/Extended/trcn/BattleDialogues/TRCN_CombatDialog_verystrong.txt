@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>ClassOneFixer</GroupName>
+  <Character ID="donghwan">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這裡就是圖書館？果然和傳聞一樣，是個奇妙的地方。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我瞧瞧……就是你們幾個要來對付我？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">反正也不趕時間，咱們慢慢來吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">嗯，是有些挺有用的情報。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">哈，不愧是都市之星啊……還真不好對付……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0"/>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">雖說麻煩了點，但一個人行動確實會更自在。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">有點危險啊……差不多該認真起來了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">快結束了，把剩下的也收拾掉吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……總感覺有幾招似曾相識啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這幫傢伙，比我想的還更有意思啊……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

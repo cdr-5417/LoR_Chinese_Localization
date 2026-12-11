@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BossBirdTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <param key="Escape" index="0">
+很久很久以前，在一片溫暖又繁茂的森林裡住著三隻幸福的鳥兒。
+  </param>
+
+  <param key="BigBirdArrive" index="1">長有許多眼睛的大鳥監視著森林，巡查森林裡是否有入侵者。
+大鳥的眼睛能看到我們無從目視的遠方，也能看到我們看不見的東西。
+  </param>
+
+  <param key="SmallBirdArrive" index="2">
+小鳥決定用它的喙來懲戒犯下惡行的生靈們。
+  </param>
+
+  <param key="LongBirdArrive" index="3">為了森林的和平，每個進入林中的人都要經受高鳥的衡量。
+高鳥衡量著這些人的罪孽，因為它的天平絕對公正，能秤出任何罪孽的重量。
+  </param>
+
+  <param key="BossBirdAppear" index="4">
+在那一片嘈雜的呼嚎中，有人大聲喊道：&#13;
+「那裡有怪獸！黑暗的森林裡有一隻可怕的怪獸！」
+  </param>
+
+  <param key="BigBirdBreak" index="5">
+大鳥那能看到百里之外的眼睛，現已盲目。
+  </param>
+
+  <param key="SmallBirdBreak" index="6">
+小鳥那能吞噬萬事萬物的巨口，現已閉合。
+  </param>
+
+  <param key="LongBirdBreak" index="7">
+高鳥那常常凝視著宇宙的頭顱，現已垂落。
+  </param>
+
+  <param key="Suppressed" index="8">三隻鳥——現在成為了一隻，四處張望著尋找那隻怪獸，可它誰也沒有看見。&#13;
+那兒已經什麼都沒有了，沒有生靈，沒有日月，也沒有怪獸。只剩下了那隻鳥，還有那片黑暗的森林……
+  </param>
+</BossBirdTextRoot>

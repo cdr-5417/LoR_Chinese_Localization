@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Olivier</GroupName>
+  <Character ID="Hana_Olivier">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">往日的因緣延續到了這裡啊，羅蘭。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">最後是死在老友手裡嗎……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……希望你至少能明白，自己到底幹了些什麼。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Olivier_Roand">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">是啊。最後……還是走到了這一天。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……有點不甘心啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">多謝了。還有……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Hokma</GroupName>
+  <Character ID="H_P_Pluto">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">若是做好了準備……那我便開始了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">最好不要被他人展現的世界所矇蔽。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">但願你我之間，不留怨恨。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我又……被騙了嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">眼前所見之物，不可輕信。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">還請見諒，我並無惡意。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我不過是在履行自己的職責。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">似乎越來越近了呢。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Hokma">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">但我們並非無法將其攔下。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……也只能相信到底了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">之後的事，就放心交由剩下的人吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不必自責，安心閉上眼吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">切莫動搖，沉下心來，平復呼吸。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">想來我們每個人，都已踏上了無法止步的道路。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">您說得對，Hokma大人……有什麼應對的方法嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">要說一點不甘都沒有……那也只是在逞強吧……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">其他各位都還好嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不必擔心我，自己有多少本事，我再清楚不過了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">要是在這裡倒下，就什麼都結束了啊……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">能平安撐過來真是太好了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">感覺沒法用常規手段打了……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">抱歉，沒能幫上更多的忙……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">相信我自己……繼續前進吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">還是得時不時確認一下自己的狀態。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我相信……局勢隨時有可能改變。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……真的結束了吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">總得相信我們能贏吧……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">竟然……耍這種手段。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">就快結束了……再堅持一下……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">幹嘛要那麼莽撞地衝上去……！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有點擔心啊……你真覺得我們能做到嗎？</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">好險……要是沒攔住，不敢想會怎樣。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_P_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">心急只會壞事……我會做好準備的。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">再這麼下去……就危險了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">還是再集中些精神為好。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">展現出來的……只是假象嗎。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">稍有不慎就會吃大虧……大家千萬小心。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">所謂「真實」，究竟該信到什麼程度，我也說不準。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

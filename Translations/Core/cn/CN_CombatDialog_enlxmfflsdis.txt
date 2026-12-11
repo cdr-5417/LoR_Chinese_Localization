@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <text id="Index_Yan_1">致……。制作便当，于今日下午1点在11区小巷的垃圾桶上享用。</text>
+  <text id="Index_Yan_2">致……。时针走到7与8之间时，制作达克瓦兹蛋糕，边看电影边享用。</text>
+  <text id="Index_Yan_3">致……。与最先遇见的五个人玩手指游戏。每当需要弯下手指时，将其折断。</text>
+  <text id="Index_Yan_4">致……。将遇见的第62个人的指甲修剪整齐。</text>
+  <text id="Index_Yan_5">致……。抚摸四足行走的动物五次。</text>
+  <text id="Index_Yan_6">致……。转动轮盘，向被选中的人投掷蛋糕。</text>
+  <text id="Index_Yan_7">致……。一次性吃完常温放置的螃蟹与熟透的柿子各八个。</text>
+  <text id="Index_Yan_8">致……。于天台栏杆处高声呼喊所厌恶之人的名字，随后纵身跃下。天台高度不限。</text>
+  <text id="Index_Yan_9">致……。用餐后，将使用过的碗碟全部丢弃。</text>
+  <text id="Index_Yan_10">致……。接到指令的次日清晨，醒后立即饮下三杯水。</text>
+  <text id="Index_Yan_11">致……。与同栋楼的住户一同赛跑至7区。每23分钟测量一次距离，淘汰末位者。</text>
+  <text id="Index_Yan_12">致……。于3日内织成一条带有蝴蝶纹样的围巾。</text>
+  <text id="Index_Yan_13">致……。随意拨出一通电话，向接听者致以新年祝福。</text>
+  <text id="Index_Yan_14">致……。在白墙上看见绿色。</text>
+  <text id="Index_Yan_15">致……。饥饿时，吃一份加洋葱的Cheeki芝士汉堡。</text>
+  <text id="Index_Yan_16">致……。用纸折39只千纸鹤，从天台放飞。</text>
+  <text id="Index_Yan_17">致……。于职场中，割下第一个呵斥自己的人的耳朵。</text>
+  <text id="Index_Yan_18">致……。与人四目相对时，用眼神向对方致意。</text>
+  <text id="Index_Yan_19">致……。径直回家。待家门前的狗吠过一声后，方可外出。</text>
+  <text id="Index_Yan_20">致……。身着浅绿色衣物，在三角街行走10步。</text>
+</localize>

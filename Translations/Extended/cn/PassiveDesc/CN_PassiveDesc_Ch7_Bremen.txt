@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PassiveDesc ID="1304011">
+    <Name>汪汪！咯？咴咴～！</Name>
+    <Desc>打击攻击命中时，对目标造成1-2点混乱伤害</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304012">
+    <Name>三颗头</Name>
+    <Desc>第一至第三颗速度骰子分别使用特定头颅的战斗书页。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304013">
+    <Name>失控的演奏</Name>
+    <Desc>不会陷入混乱状态。从第2幕起，每3幕使用群体攻击书页，随后下一幕所有抗性变为“致命”。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304014">
+    <Name>摇曳</Name>
+    <Desc>每幕销毁手中和牌堆内的所有书页，将要使用的书页添加至手中，所有书页的费用变为0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304015">
+    <Name>演奏时间</Name>
+    <Desc>每幕激活1个头颅，根据激活的头颅改变使用的战斗书页模式。
+特定幕使用施加“感化”的特殊书页。（“感化”：拼点胜利时，下一幕将目标书页添加至手中）</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1304016">
+    <Name>破损的头</Name>
+    <Desc>陷入混乱状态时，当前激活的头颅的速度骰子被摧毁，下一幕从混乱状态中恢复。
+所有头颅被摧毁时进入下一阶段。</Desc>
+  </PassiveDesc>
+  
+  <!--뒤틀림-->
+
+  <PassiveDesc ID="1404011">
+    <Name>战场之歌</Name>
+    <Desc>存活时，对自身以外的1名友方施加1种有益效果，层数等于自身持有的光芒数。
+（“强壮”、“忍耐”、“迅捷”中的一种）
+    </Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1404012">
+    <Name>溃散的决意</Name>
+    <Desc>陷入混乱状态时，失去所有光芒</Desc>
+  </PassiveDesc>
+
+  <PassiveDesc ID="1404013">
+    <Name>颠倒的战场之歌</Name>
+    <Desc>死亡时，下一幕对所有敌人施加3层“迅捷”、3层“强壮”和3层“忍耐”。</Desc>
+  </PassiveDesc>
+</PassiveDescRoot>

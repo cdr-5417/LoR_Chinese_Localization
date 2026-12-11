@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Malkuth</GroupName>
+  <Character ID="M_P_Philip">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我们之间，应该没什么可谈的了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">……我对你们，并未心怀怨恨。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">您看，那不就和从前的我一样吗？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不过是回去……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">…………</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">与我不同，你们丝毫没有改变。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">愿你们，不再眷恋那些终将离去的事物……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Malkuth">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">别紧张，稳步前进吧！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">心里倒也没觉得有多轻松。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……别放弃。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">没关系的，别自责。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">一定能做到的……相信我！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">已经无路可退了……战斗到底吧！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">大家已经做得很好了！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">很好……就这么继续推进吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">还挺轻松的嘛？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Malkuth大人！我们现在该怎么办……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">结束了……收拾一下回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不行……我还得再多帮点忙才行……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">开始有些害怕了啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我们落入下风了，再想想办法吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">只能硬着头皮上了吗……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">那些天使雕像还是老样子啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">得尽快解决……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">其他各位都没事吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">那家伙也好，我们也好，都变了很多啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">总觉得这收尾有些不痛快呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">该死……不能就这么结束……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">情况只会越来越危险……多加小心。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">光凭我们……应该能拦住吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">那个乐团到底什么来头，居然这么强……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">不能再拖了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">毕竟是之前打过的对手……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">好像还挺顺利的？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">估计会比他暴走的那次更难对付吧……？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哈啊……真是个难缠的对手啊……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不想拖大家的后腿……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……得换种打法了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">再这么下去，我们这层就要……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">怎么办……到底该怎么做……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">现在还游刃有余呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">照这个势头继续下去吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我马上来支援！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="M_P_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">和之前不同，他看上去冷静了不少。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我们……真的赢了吗？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">明明还得……再撑一会儿……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">别担心，我没事。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">抱歉，我本该帮你盯着身后的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……剩下的就交给我们吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">他的战斗方式好像没有太大变化……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">又是那些雕像……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">要是乐团那帮家伙个个都有这种实力……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

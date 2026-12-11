@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Bremen_Head_Donkey">
+      <Name>咴咴的演奏时间</Name>
+      <Desc>陷入混乱状态时，第一颗速度骰子被摧毁。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Head_Dog">
+      <Name>汪汪的演奏时间</Name>
+      <Desc>陷入混乱状态时，第二颗速度骰子被摧毁。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Head_Chicken">
+      <Name>咯咯的演奏时间</Name>
+      <Desc>陷入混乱状态时，第三颗速度骰子被摧毁。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Influenced">
+      <Name>感化</Name>
+      <Desc>持续1幕。持有此效果期间拼点胜利时，下一幕将目标书页添加至手中</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Bremen_Vulnerable">
+      <Name>抗性弱化</Name>
+      <Desc>本幕所有抗性变为“致命”。</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

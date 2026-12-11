@@ -1,0 +1,512 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<text id="ui_manual_title_1">邀請函</text>
+	<text id="ui_manual_title_2">接待</text>
+	<text id="ui_manual_title_3">圖書館</text>
+	<text id="ui_manuals_subtitle_1_1">發送紅色邀請函</text>
+	<text id="ui_manuals_subtitle_1_2">發送普通邀請函</text>
+  
+	<text id="ui_manuals_subtitle_2_1">接待準備</text>
+	<text id="ui_manuals_subtitle_2_2">基礎戰鬥</text>
+
+	<text id="ui_manuals_subtitle_2_3">接待流程</text>
+	<text id="ui_manuals_subtitle_2_4">情感與異想體</text>
+	<text id="ui_manuals_subtitle_2_5">接待結束</text>
+	<text id="ui_manuals_subtitle_2_6">戰鬥攻擊判定</text>
+
+  
+	<text id="ui_manuals_subtitle_3_1">獲取書頁</text>
+	<text id="ui_manuals_subtitle_3_2">調整司書</text>
+	<text id="ui_manuals_subtitle_3_3">圖書館成長</text>
+	<text id="ui_manuals_subtitle_3_4">查看劇情</text>
+  
+	<text id="ui_manuals_subsubtitle_1_1_1">選擇來賓</text>
+	<text id="ui_manuals_subsubtitle_1_1_2">選擇書籍1</text>
+	<text id="ui_manuals_subsubtitle_1_1_3">選擇書籍2</text>
+	<text id="ui_manuals_subsubtitle_1_1_4">發送邀請函</text>
+	<text id="ui_manuals_subsubtitle_1_2_1">發送普通邀請函</text>
+	<text id="ui_manuals_subsubtitle_2_2_1">攻擊屬性</text>
+
+	<text id="ui_manuals_subsubtitle_2_3_1">投擲速度骰子</text>
+	<text id="ui_manuals_subsubtitle_2_3_2">使用戰鬥書頁</text>
+	<text id="ui_manuals_subsubtitle_2_3_3">戰鬥開始</text>
+	<text id="ui_manuals_subsubtitle_2_3_4">投擲骰子</text>
+	<text id="ui_manuals_subsubtitle_2_3_5">單方面攻擊</text>
+	<text id="ui_manuals_subsubtitle_2_3_6">拼點1</text>
+	<text id="ui_manuals_subsubtitle_2_3_7">拼點2</text>
+	<text id="ui_manuals_subsubtitle_2_3_8">混亂</text>
+	<text id="ui_manuals_subsubtitle_2_3_9">死亡與化為書籍</text>
+	<text id="ui_manuals_subsubtitle_2_3_10">抗性</text>
+	<text id="ui_manuals_subsubtitle_2_4_1">情感高漲1</text>
+  <text id="ui_manuals_subsubtitle_2_4_2">情感高漲2</text>
+	<text id="ui_manuals_subsubtitle_2_4_3">團隊情感</text>
+  <text id="ui_manuals_subsubtitle_2_4_4">選擇異想體書頁</text>
+
+  <text id="ui_manuals_subsubtitle_2_5_1">幕的循環</text>
+	<text id="ui_manuals_subsubtitle_2_5_2">舞臺</text>
+	<text id="ui_manuals_subsubtitle_2_5_3">落幕</text>
+	<text id="ui_manuals_subsubtitle_2_6_1">近戰</text>
+	<text id="ui_manuals_subsubtitle_2_6_2">遠程</text>
+	<text id="ui_manuals_subsubtitle_2_6_3">反擊</text>
+	<text id="ui_manuals_subsubtitle_2_6_4">群體攻擊</text>
+	<text id="ui_manuals_subsubtitle_2_6_5">群體攻擊判定</text>
+	<text id="ui_manuals_subsubtitle_2_6_6">群體-個別</text>
+	<text id="ui_manuals_subsubtitle_2_6_7">群體-合算</text>
+	<text id="ui_manuals_subsubtitle_2_6_1_1">近戰書頁標識</text>
+	<text id="ui_manuals_subsubtitle_2_6_1_2">- 大多數戰鬥書頁都是近戰書頁。
+- 使用近戰書頁的攻擊型骰子與遠程書頁的攻擊型骰子拼點時，
+即使拼點勝利，也無法造成傷害，
+拼點勝利的骰子會移至最後一顆骰子之後，再次投擲。</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_2_1">遠程書頁標識</text>
+<text id="ui_manuals_subsubtitle_2_6_2_2">- 無論速度高低，都先於近戰書頁行動。
+- 從遠處發動攻擊的戰鬥書頁。
+- 使用遠程書頁的攻擊型骰子與近戰書頁的攻擊型骰子拼點時，
+即使拼點失敗，也不會受到傷害。
+- 對方拼點勝利的骰子會移至最後一顆骰子之後，再次投擲。</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_3_1">反擊骰子</text>
+	<text id="ui_manuals_subsubtitle_2_6_3_2">黃色骰子是反擊骰子。
+反擊骰子僅在受到單方面攻擊時使用。
+反擊骰子拼點勝利後，
+若對方書頁仍有剩餘骰子，則再次使用。</text>
+	<text id="ui_manuals_subsubtitle_2_6_4_1">群體攻擊書頁</text>
+	<text id="ui_manuals_subsubtitle_2_6_4_2">&lt;color=#ff5622ff&gt;「戰鬥書頁」&lt;/color&gt;上的這個標識代表群體攻擊書頁。
+- 使用群體攻擊書頁時，指定1名目標後，
+還會隨機指定其他所有敵人的1顆速度骰子為目標。</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_5_1">無論速度高低，都先於遠程書頁和近戰書頁行動。
+若敵方的骰子點數低於群體攻擊書頁的骰子點數，則摧毀敵方骰子，並對敵方造成傷害。</text>
+
+	<text id="ui_manuals_subsubtitle_2_6_6_1">群體攻擊書頁分為&lt;color=#ff5622ff&gt;「個別」&lt;/color&gt;和&lt;color=#ff5622ff&gt;「合算」&lt;/color&gt;兩種。
+群體-&lt;color=#ff5622ff&gt;「個別」&lt;/color&gt;攻擊以目標在指定速度骰子槽中準備使用的戰鬥書頁為判定對象，逐顆比較雙方骰子的點數。</text>
+	<text id="ui_manuals_subsubtitle_2_6_7_1">群體-&lt;color=#ff5622ff&gt;「合算」&lt;/color&gt;攻擊以目標在指定速度骰子槽中準備使用的戰鬥書頁為判定對象，
+將目標書頁中所有骰子的點數相加，再比較相加後的點數。</text>
+
+
+
+
+
+
+
+
+  
+	<text id="ui_manuals_subsubtitle_3_1_1">燃燒書籍1</text>
+	<text id="ui_manuals_subsubtitle_3_1_2">燃燒書籍2</text>
+	<text id="ui_manuals_subsubtitle_3_1_3">查看書籍燃燒結果</text>
+	<text id="ui_manuals_subsubtitle_3_1_4">書頁種類</text>
+	<text id="ui_manuals_subsubtitle_3_1_5">書頁等級</text>
+	<text id="ui_manuals_subsubtitle_3_2_1">圖書館UI說明</text>
+	<text id="ui_manuals_subsubtitle_3_2_2">司書UI說明</text>
+	<text id="ui_manuals_subsubtitle_3_2_3">裝備核心書頁</text>
+	<text id="ui_manuals_subsubtitle_3_2_4">裝備戰鬥書頁</text>
+	<text id="ui_manuals_subsubtitle_3_2_5">裝備戰鬥表徵</text>
+	<text id="ui_manuals_subsubtitle_3_2_6">自定義司書</text>
+	<text id="ui_manuals_subsubtitle_3_2_7">被動能力繼承1</text>
+	<text id="ui_manuals_subsubtitle_3_2_8">被動能力繼承2</text>
+	<text id="ui_manuals_subsubtitle_3_3_1">提升樓層完成階段</text>
+	<text id="ui_manuals_subsubtitle_3_3_2">異想體戰鬥</text>
+	<text id="ui_manuals_subsubtitle_3_3_3">圖書館評級提升</text>
+	<text id="ui_manuals_subsubtitle_3_3_4">開放新樓層</text>
+	<text id="ui_manuals_subsubtitle_3_4_1">查看指定司書劇情</text>
+	<text id="ui_manuals_subsubtitle_3_4_2">查看核心劇情</text>
+	<text id="ui_manuals_subsubtitle_3_4_3">查看書籍劇情</text>
+  
+	<text id="ui_manuals_subsubtitle_1_1_1_1">1. 在劇情菜單中選擇想要邀請的來賓。</text>
+	<text id="ui_manuals_subsubtitle_1_1_1_4">接待從向來賓發送「邀請函」開始。</text>
+	<text id="ui_manuals_subsubtitle_1_1_2_1">2. 在展開的菜單中選擇章節圖標。</text>
+	<text id="ui_manuals_subsubtitle_1_1_2_2">3. 選擇章節後，
+會顯示邀請函所需的書籍列表。
+在書籍列表中選擇一個空槽。</text>
+	<text id="ui_manuals_subsubtitle_1_1_3_1">4. 選擇書籍。</text>
+  
+	<text id="ui_manuals_subsubtitle_1_1_4_1">5. 點擊「發送邀請函」。</text>
+	<text id="ui_manuals_subsubtitle_1_1_4_2">6. 點擊「發送」按鈕。</text>
+	<text id="ui_manuals_subsubtitle_1_1_4_3">首次接待時，
+不會顯示受邀來賓的信息。
+曾經交戰過的來賓，
+則會顯示戰鬥信息。</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_1">向主線劇情以外的普通來賓
+發送的邀請函稱為「普通邀請函」。
+可以按以下步驟發送普通邀請函。</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_2">1. 放入邀請函所需的書籍（不限數量和種類）。</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_3">2. 發送邀請函。</text>
+	<text id="ui_manuals_subsubtitle_1_2_1_4">普通邀請函會根據作為材料使用的書籍價值，
+決定前來拜訪的來賓。</text>
+  
+  
+  
+	<text id="ui_manuals_subsubtitle_2_2_1_1" xsi:nil="true"/>
+	<text id="ui_manuals_subsubtitle_2_2_1_2">顯示使用本書頁時&lt;color=#ff5622ff&gt;觸發的效果&lt;/color&gt;。</text>
+	<text id="ui_manuals_subsubtitle_2_2_1_3">戰鬥中存在&lt;color=#ff5622ff&gt;3種屬性的攻擊型骰子&lt;/color&gt;。
+
+斬擊圖標：以斬擊屬性攻擊。
+
+突刺圖標：以突刺屬性攻擊。
+
+打擊圖標：以打擊屬性攻擊。</text>
+
+ <!-- 0527 수정-->
+	<text id="ui_manuals_subsubtitle_2_3_1_1">幕開始時，按下空格鍵即可擲骰並確定「速度骰子」的點數。
+
+每顆速度骰子都可使用1張戰鬥書頁，行動次數取決於&lt;color=#ff5622ff&gt;速度骰子的數量&lt;/color&gt;。
+
+速度骰子的點數越高，行動越有利：
+-速度骰子點數越高，行動順序越靠前。
+-可以攔截速度骰子點數較低的敵方攻擊，使其&lt;color=#ff5622ff&gt;攻擊目標轉為自己&lt;/color&gt;。</text>
+  
+  	<text id="ui_manuals_subsubtitle_2_3_1_1_pad">幕開始時，按下[[4]]即可擲骰並確定「速度骰子」的點數。
+
+每顆速度骰子都可使用1張戰鬥書頁，行動次數取決於&lt;color=#ff5622ff&gt;速度骰子的數量&lt;/color&gt;。
+
+速度骰子的點數越高，行動越有利：
+-速度骰子點數越高，行動順序越靠前。
+-可以攔截速度骰子點數較低的敵方攻擊，使其&lt;color=#ff5622ff&gt;攻擊目標轉為自己&lt;/color&gt;。</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_1">3. 點擊目標的速度骰子，將其指定為所選書頁的攻擊目標。</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_2">1. 選擇司書的速度骰子。</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_3">2. 在戰鬥書頁列表中選擇要使用的戰鬥書頁。</text>
+	<text id="ui_manuals_subsubtitle_2_3_2_4" xsi:nil="true"/>
+	<text id="ui_manuals_subsubtitle_2_3_2_5">司書每次使用書頁時，
+都會&lt;color=#ff5622ff&gt;消耗等於書頁費用的光芒&lt;/color&gt;。
+每幕開始時，恢復1點光芒。</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_1">點擊攻擊目標顯示圖標，可以查看本幕司書與來賓的攻擊目標。
+（依次顯示來賓、拼點、司書的攻擊目標。）</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_2">點擊「戰鬥開始」按鈕，或按下空格鍵即可開始戰鬥。</text>
+  <text id="ui_manuals_subsubtitle_2_3_3_2_pad">點擊「戰鬥開始」按鈕，或按下[[4]]即可開始戰鬥。</text>
+	<text id="ui_manuals_subsubtitle_2_3_3_3">右鍵點擊速度骰子，可以&lt;color=#ff5622ff&gt;取消選擇戰鬥書頁&lt;/color&gt;。</text>
+  <text id="ui_manuals_subsubtitle_2_3_3_3_pad"/>
+  <!--<text id="ui_manuals_subsubtitle_2_3_3_3_pad">[[2]]를 누르면 기존에 &lt;color=#ff5622ff&gt;선택한 책장을 취소&lt;/color&gt;할 수 있습니다.</text>-->
+	<text id="ui_manuals_subsubtitle_2_3_3_4">快速擲骰 ON/OFF
+OFF時需按下空格手動擲骰。</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_1">戰鬥開始後，角色會向攻擊目標移動。
+移動速度取決於速度骰子的點數。
+
+最先抵達目標的角色會率先行動。</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_2">角色按照已準備使用的戰鬥書頁中的骰子順序行動。
+根據當前骰子的類型發動攻擊或進行防守。
+
+行動結果通過投擲骰子決定。</text>
+	<text id="ui_manuals_subsubtitle_2_3_4_3">骰子點數確定後，會根據點數造成或抵擋傷害。
+此時，&lt;color=#ff5622ff&gt;判定方式會根據對方是否有可用骰子&lt;/color&gt;而改變。</text>
+	
+	<text id="ui_manuals_subsubtitle_2_3_5_1">交戰的兩個角色中，只有一方有可用骰子時，稱為&lt;color=#ff5622ff&gt;「單方面攻擊」&lt;/color&gt;。
+單方面指定對方為攻擊目標時，會發生單方面攻擊。
+
+單方面攻擊時，只使用攻擊型骰子。防守型骰子會保留至本幕內受到攻擊時使用。</text>
+
+	<text id="ui_manuals_subsubtitle_2_3_6_1">交戰的兩個角色都有可用骰子時，稱為&lt;color=#ff5622ff&gt;「拼點」&lt;/color&gt;。
+通常發生在雙方速度骰子互相指定對方為攻擊目標時。
+（保留的防守型骰子或反擊骰子也會觸發拼點）
+
+拼點時，通過比較雙方的骰子點數來決定結果。
+
+&lt;color=#ff5622ff&gt;攻擊型骰子&lt;/color&gt;僅在拼點勝利時造成傷害，傷害量等於骰子點數。
+&lt;color=#ff5622ff&gt;防守型骰子&lt;/color&gt;的效果則視情況而定。</text>
+	<!-- 끝 -->
+
+	<text id="ui_manuals_subsubtitle_2_3_7_1">1. 防禦骰子</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_2">與攻擊型骰子拼點勝利時，
+完全抵擋傷害。
+並對對方造成等於雙方骰子點數之差的混亂傷害。
+
+與攻擊型骰子拼點失敗時，
+抵擋等於自身骰子點數的傷害。
+
+與防守型骰子拼點勝利時，
+對對方造成等於自身骰子點數的混亂傷害。</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_3">2. 閃避骰子</text>
+	<text id="ui_manuals_subsubtitle_2_3_7_4">與攻擊型骰子拼點勝利時，
+不會受到傷害。
+且這顆骰子不會消失。
+
+與防禦骰子拼點勝利時，
+恢復混亂抗性。</text>
+	<text id="ui_manuals_subsubtitle_2_3_8_1">角色受到的傷害分為體力傷害和混亂傷害。
+
+被攻擊命中時，若受到混亂傷害，
+則混亂抗性（黃色條）減少。
+
+混亂抗性降為0時，陷入混亂狀態。</text>
+	<text id="ui_manuals_subsubtitle_2_3_8_2">陷入&lt;color=#ff5622ff&gt;混亂狀態&lt;/color&gt;時：
+- 所有攻擊屬性的抗性變為「致命」。
+- 下一幕無法行動。
+- 下一幕開始時，不恢復光芒。
+- 下一幕開始時，不抽取書頁。
+
+使敵方陷入混亂狀態時，恢復1點光芒。</text>
+	<text id="ui_manuals_subsubtitle_2_3_9_1">被攻擊命中時，若受到體力傷害，
+則體力（紅色條）減少。
+
+司書和來賓都會在體力降為0時死亡。</text>
+	<text id="ui_manuals_subsubtitle_2_3_9_2">在圖書館中&lt;color=#ff5622ff&gt;死亡的來賓&lt;/color&gt;會化作&lt;color=#ff5622ff&gt;書&lt;/color&gt;。
+來賓死亡時的情感等級越高，
+越有可能化作價值更高的書或更多本書。
+
+即使司書在接待中死亡，也會在接待結束後重新甦醒。</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_1">傷害抗性</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_2">混亂抗性</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_3">致命：傷害×2
+
+脆弱：傷害×1.5
+
+一般：傷害不變
+
+耐性：傷害×0.5
+
+抵抗：傷害×0.25</text>
+	<text id="ui_manuals_subsubtitle_2_3_10_4">角色對每種攻擊屬性（斬擊、突刺、打擊）都具有
+傷害抗性和混亂抗性。
+
+攻擊目標抗性為&lt;color=#ff5622ff&gt;「致命」&lt;/color&gt;或&lt;color=#ff5622ff&gt;「脆弱」&lt;/color&gt;的屬性時，造成的傷害更高。
+攻擊目標抗性為&lt;color=#ff5622ff&gt;「耐性」&lt;/color&gt;或&lt;color=#ff5622ff&gt;「抵抗」&lt;/color&gt;的屬性時，造成的傷害更低。
+
+請根據戰鬥情況，活用抗性進行接待。</text>
+	<text id="ui_manuals_subsubtitle_2_4_1_1">隨著戰鬥進行，司書和來賓的情感會逐漸高漲。</text>
+	<text id="ui_manuals_subsubtitle_2_4_1_2">正面情感（藍色）
+在拼點勝利或戰鬥形勢有利時積累
+
+負面情感（紅色）
+在拼點失敗或戰鬥形勢不利時積累</text>
+	<text id="ui_manuals_subsubtitle_2_4_2_1">情感條蓄滿後，角色的情感等級提升。
+
+情感等級提升時：
+- 獲得光芒上限增加等額外效果。
+- 恢復全部光芒。
+
+樓層完成度越高，司書的情感等級上限越高。</text>
+	<text id="ui_manuals_subsubtitle_2_4_3_1">異想體書頁分為&lt;color=#ff5622ff&gt;覺醒（藍色）&lt;/color&gt;和&lt;color=#ff5622ff&gt;崩潰（紅色）&lt;/color&gt;2種類型。
+
+覺醒書頁提供正面效果。
+崩潰書頁具有&lt;color=#ff5622ff&gt;負面效果&lt;/color&gt;，同時也提供強力效果。
+
+可供選擇的書頁取決於
+當前接待的樓層，以及團隊的正負面&lt;color=#ff5622ff&gt;情感比例&lt;/color&gt;。</text>
+	<text id="ui_manuals_subsubtitle_2_4_3_2">異想體書頁分為覺醒（藍色）和崩潰（紅色）2種類型。
+
+覺醒書頁提供正面效果。
+崩潰書頁具有負面效果，同時也提供強力效果。
+
+可供選擇的書頁取決於
+當前接待的樓層，以及團隊的正負面情感比例。</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_1">所有角色行動結束後，本幕結束。
+本幕結束後，下一幕開始。
+
+幕會不斷循環，直到本舞臺完成或結束。</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_2">將所有來賓化為書籍後，本舞臺完成。</text>
+	<text id="ui_manuals_subsubtitle_2_5_1_3">所有司書死亡後，本舞臺結束。</text>
+	<text id="ui_manuals_subsubtitle_2_5_2_1">部分來賓的接待需要進行多個舞臺的戰鬥
+
+這種情況下，一個舞臺的戰鬥結束後，
+需要返回接待準備界面，為下一舞臺做準備。
+
+下一舞臺會保留上一舞臺戰鬥結束時的
+體力和已選擇的異想體書頁。
+上一舞臺中獲得的效果和混亂抗性會重置。
+
+若仍有剩餘的敵方舞臺，
+但已無可進行接待的樓層，則接待結束。</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_1">接待失敗時，會失去「今日的書籍」。</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_2">參與接待的司書</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_3">- 在接待中滿足特定條件時，可獲得戰鬥表徵。</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_4">可以查看接待中來賓化作的書籍。</text>
+	<text id="ui_manuals_subsubtitle_2_5_3_5">點擊按鈕，返回圖書館大廳。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_1_1_1">燃燒接待中獲得的書籍，可以獲取書頁（可裝備的物品）。</text>
+	<text id="ui_manuals_subsubtitle_3_1_1_2">1. 點擊「燃燒書籍」按鈕。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_1_2_1">3. 點擊「燃燒書籍」按鈕。</text>
+	<text id="ui_manuals_subsubtitle_3_1_2_2">2. 在書籍列表中選擇要燃燒的書籍。</text>
+	<text id="ui_manuals_subsubtitle_3_1_2_3">每本書可通過燃燒獲得的書頁種類和數量都是固定的。
+
+獲得書中所有可獲取的書頁後，獎勵列表會自動重置。
+點擊「重置獎勵列表」按鈕，也可以立即重置。</text>
+	<text id="ui_manuals_subsubtitle_3_1_3_1">在樓層中燃燒書籍，可以獲取相應的書頁。
+
+每次燃燒獲得哪些書頁，由獲取概率決定。</text>
+	<text id="ui_manuals_subsubtitle_3_1_4_1">從書籍中獲得的書頁分為「核心書頁」和「戰鬥書頁」。
+
+核心書頁：構成司書的身體，相當於裝備。
+戰鬥書頁：司書在戰鬥中使用的卡牌。</text>
+	<text id="ui_manuals_subsubtitle_3_1_5_1">書頁分為〈普及〉、〈高級〉、〈限定〉、〈藝術〉4個等級。
+
+等級越高，性能越好，燃燒時的獲取概率也越低。
+此外，核心書頁的持有數量上限由等級決定。</text>
+  
+  
+  
+	<text id="ui_manuals_subsubtitle_3_2_1_1">當前圖書館評級</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_2">進入所選的菜單。</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_3">查看樓層信息。</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_4">查看司書信息。</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_5">當前樓層需要完成的課題</text>
+	<text id="ui_manuals_subsubtitle_3_2_1_6">當前樓層的異想體書頁</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_2_1">切換需要調整的項目。</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_2">切換至所選樓層的司書列表。</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_3">切換至所選司書的信息。</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_4">司書當前裝備的核心書頁
+點擊可更換核心書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_5">當前裝備的核心書頁的被動能力
+點擊可更換被動能力。</text>
+	<text id="ui_manuals_subsubtitle_3_2_2_6">當前裝備的核心書頁的戰鬥書頁列表（卡組）
+點擊可更換戰鬥書頁。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_3_1">可以查看已收藏的書頁，以及其他司書已裝備的書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_2">點擊要裝備的核心書頁，再點擊「裝備」按鈕，即可裝備。</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_3">切換至所選等級的核心書頁列表。</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_4">可以比較當前裝備的書頁與所選書頁的信息。</text>
+	<text id="ui_manuals_subsubtitle_3_2_3_5">卸下當前裝備的核心書頁。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_4_1">卸下所有槽位中的戰鬥書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_2">1. 點擊以卸下所選槽位中的戰鬥書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_3">戰鬥時，空槽位會自動填入隨機的基礎書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_4">切換至符合所選條件的書頁列表。</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_5">2. 點擊以將所選的戰鬥書頁放入空槽位。</text>
+	<text id="ui_manuals_subsubtitle_3_2_4_6">每種戰鬥書頁都有可以加入卡組的
+數量上限。</text>
+  <text id="ui_manuals_subsubtitle_3_2_4_7">保存或讀取卡組。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_5_1">點擊以卸下該部位的戰鬥表徵。</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_2">司書當前裝備的戰鬥表徵</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_3">點擊以裝備該戰鬥表徵。</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_4">進入自定義司書
+菜單。</text>
+	<text id="ui_manuals_subsubtitle_3_2_5_5">點擊戰鬥表徵槽位，
+可以查看該部位的
+戰鬥表徵列表。</text>
+ 
+	<text id="ui_manuals_subsubtitle_3_2_5_6">點擊槽位旁的按鈕，
+可以選擇是否顯示戰鬥表徵。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_6_1">在自定義司書菜單中，可以編輯司書的名字、稱號、外觀、體型和情境臺詞。</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_2">隨機調整。</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_3">恢復原狀。</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_4">編輯所選項目。</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_5">保存更改。</text>
+	<text id="ui_manuals_subsubtitle_3_2_6_6">關閉窗口，
+不保存更改。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_2_7_1">通過被動能力繼承，可以將其他核心書頁的被動能力裝備至當前核心書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_7_2">1. 點擊被動能力列表，打開被動能力繼承窗口。</text>
+	<text id="ui_manuals_subsubtitle_3_2_7_3">可以查看已裝備其他核心書頁被動能力的書頁（強化後的書頁），和已歸屬其他核心書頁的書頁。</text>
+	
+  <text id="ui_manuals_subsubtitle_3_2_8_1">2. 點擊核心書頁，將其歸屬至當前核心書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_2_8_2">3. 在已歸屬的核心書頁中選擇要繼承的被動能力。</text>
+	<text id="ui_manuals_subsubtitle_3_2_8_3">被動能力具有繼承費用，每張核心書頁可用於額外裝備被動能力的費用點數有限。
+此外，同一種被動能力只能裝備1個。</text>
+  
+  
+	<text id="ui_manuals_subsubtitle_3_3_1_1">完成當前階段的所有課題後，
+即可提升樓層完成階段。</text>
+	<text id="ui_manuals_subsubtitle_3_3_1_2">可以提升完成階段的樓層，
+會顯示提示。</text>
+	<text id="ui_manuals_subsubtitle_3_3_1_3">要提升完成階段，
+需要在對應階段的異想體戰鬥中獲勝。
+
+點擊提示按鈕，
+即可進入異想體戰鬥。</text>
+	<text id="ui_manuals_subsubtitle_3_3_2_1">在異想體戰鬥中，需要鎮壓沉睡在書中的異想體。
+
+完成異想體戰鬥後：
+- 樓層完成階段提升。
+- 解鎖新的異想體書頁。
+- 獲得新的司書（僅限特定階段）。
+- 獲得新的課題。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_3_3_1">樓層的完成階段提升時，圖書館的危險度也會隨之上升。
+
+危險度達到最大值後，圖書館評級將會提升。</text>
+	<text id="ui_manuals_subsubtitle_3_3_3_2">圖書館評級是都市為圖書館指定的危險等級。
+
+評級提升後，可邀請的來賓將會增加，
+也可能開放新的樓層。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_3_4_1">圖書館共有10個樓層。
+但圖書館目前尚不完整，其他樓層及其司書仍處於沉睡狀態。</text>
+	<text id="ui_manuals_subsubtitle_3_3_4_2">劇情推進到一定階段，或圖書館評級提升後，會開放新的樓層。
+
+新樓層開放時，指定司書將會甦醒，並可用該樓層進行接待。</text>
+  
+  
+	<text id="ui_manuals_subsubtitle_3_4_1_1">可在書庫中查看各種劇情。
+點擊各個標籤頁，即可切換劇情列表。</text>
+	<text id="ui_manuals_subsubtitle_3_4_1_2">查看指定司書的劇情。</text>
+	<text id="ui_manuals_subsubtitle_3_4_1_3">查看指定司書間的小劇場。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_4_2_1">選擇來賓後，點擊章節按鈕。</text>
+	<text id="ui_manuals_subsubtitle_3_4_2_2">查看來賓戰鬥前後的劇情。</text>
+  
+	<text id="ui_manuals_subsubtitle_3_4_3_1">選擇要查看劇情的章節和來賓。</text>
+	<text id="ui_manuals_subsubtitle_3_4_3_2">選擇要查看劇情的書頁。</text>
+	<text id="ui_manuals_subsubtitle_3_4_3_3">查看所選書頁的劇情。</text>
+	<text id="ui_manuals_back">返回</text>
+
+  <!--Battle-->
+  <!--2_battlepage -> type1-->
+  <text id="ui_manuals_subsubtitle_2_2_2">骰子能力</text>
+  <text id="ui_manuals_subsubtitle_2_2_2_1">骰子旁標註的能力會在&lt;color=#ff5622ff&gt;使用這顆骰子&lt;/color&gt;時，根據條件觸發。
+大多數能力會在攻擊&lt;color=#ff5622ff&gt;「命中」&lt;/color&gt;目標，或與對方&lt;color=#ff5622ff&gt;「拼點勝利」&lt;/color&gt;時觸發。</text>
+
+  <!--2_battleapge -> type2-->
+  <text id="ui_manuals_subsubtitle_2_2_3">光芒</text>
+  <text id="ui_manuals_subsubtitle_2_2_3_1">戰鬥中，使用&lt;color=#ff5622ff&gt;「戰鬥書頁」&lt;/color&gt;需要消耗光芒。
+角色上方的黃色圖標表示當前擁有的光芒點數。</text>
+  
+
+  
+  <!--2_emotion -> 에고-->
+  <text id="ui_manuals_subsubtitle_2_4_5">E.G.O</text>
+  <text id="ui_manuals_subsubtitle_2_4_5_1">
+- 團隊情感等級達到3級及以上時，可選擇1張該樓層的E.G.O書頁。
+- 所選的E.G.O書頁由全體司書共享使用，不佔用各自的卡組。
+- 使用過的E.G.O書頁，需再積累一定量的情感後才能再次使用。
+</text>
+
+
+  <!-- 추가 -->
+  <text id="ui_manuals_subsubtitle_2_4_4_1">團隊中各角色的情感等級提升時，團隊情感也會隨之提升。
+團隊情感等級提升後，可在下一幕開始時選擇異想體書頁。</text>
+  <text id="ui_manuals_subsubtitle_2_3_3_5">自動裝備戰鬥書頁</text>
+
+  <text id="ui_manuals_subsubtitle_2_1_0_1">1. 選擇用於接待的樓層。</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_2">查看所選司書的信息。</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_3">點擊來賓，可查看其信息。</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_4">
+2. 點擊「開幕」按鈕，
+即可開始接待。
+</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_5">
+可用於接待的樓層數量
+數量降為0時，無法選擇其他樓層。
+</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_6">剩餘戰鬥數量</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_7">點擊可更換所選司書的核心書頁。</text>
+  <text id="ui_manuals_subsubtitle_2_1_0_8">取消接待，返回圖書館菜單。</text>
+
+  <text id="ui_manuals_subsubtitle_2_1_0_9">點擊可更換所選司書的戰鬥書頁。</text>
+
+  
+  <!--나누면서 추가됨 접대준비-->
+
+  <text id="ui_manuals_subsubtitle_2_1_1">接待準備1</text>
+  <text id="ui_manuals_subsubtitle_2_1_2">接待準備2</text>
+
+
+  <text id="ui_manuals_subsubtitle_2_1_1_1">查看所選司書的信息。</text>
+  <text id="ui_manuals_subsubtitle_2_1_1_2">點擊可更換所選司書的核心書頁。</text>
+  <text id="ui_manuals_subsubtitle_2_1_1_3">點擊可更換所選司書的戰鬥書頁。</text>
+  <text id="ui_manuals_subsubtitle_2_1_1_4">點擊來賓，可以查看其信息。</text>
+
+  <text id="ui_manuals_subsubtitle_2_1_2_1">1. 選擇用於接待的樓層。</text>
+  <text id="ui_manuals_subsubtitle_2_1_2_2">2. 點擊「開幕」按鈕，即可開始接待。</text>
+  <text id="ui_manuals_subsubtitle_2_1_2_3">
+可用於接待的樓層數量
+數量降為0時，無法選擇其他樓層。
+</text>
+  <text id="ui_manuals_subsubtitle_2_1_2_4">剩餘戰鬥數量</text>
+  <text id="ui_manuals_subsubtitle_2_1_2_5">取消接待，返回圖書館菜單。</text>
+
+
+
+
+</localize>

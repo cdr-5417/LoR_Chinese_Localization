@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Liu</GroupName>
+  <Character ID="Liu-Fixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我將目不斜視，一往無前。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">我絕不會將後背留給敵人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">願化作榮耀加身、氣沖霄漢的沙場之龍……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">無論何時何事，皆須端正身心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">即便任務不同，解決之道也與平時無異吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">照常發揮即可……大家不必緊張。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">我無所畏懼。上了！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">我們六協會絕不遜於任何人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">必須迅速展開攻勢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_9">決不能連累大家。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">憑這點實力，竟也能走到這一步……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不管怎樣，目標既已達成……我們回去吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">切不可因一時獲勝便心生驕矜。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">我不會對敵人心生憐憫。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">順利取勝了。收好受託取回的書，我們便回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不想拖大家後腿……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想就這麼放棄……</BattleDialog>
+      <BattleDialog ID="DEATH_2">太魯莽了……一次失誤，就落得如此境地……</BattleDialog>
+      <BattleDialog ID="DEATH_3">猶豫只會令前路受阻……</BattleDialog>
+      <BattleDialog ID="DEATH_4">看來……已經到極限了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在可沒工夫顧及私情。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……只需默默向前邁進。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">面對他人的死，我始終無法泰然處之。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">……必須繼續進攻。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">縱使前路凶險，也絕不能就此退縮。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要是能一直這麼順利就好了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">如此掉以輕心，貿然挑起爭鬥，落得這般下場也是咎由自取。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">每一瞬之機、每一名敵手，我等都絕不放過。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">這種時候能依仗的，唯有手中兵刃。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">這種毫無力道的攻擊，根本沒用。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lowell">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">集中精神，對手絕非等閒之輩。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">塞希爾，梅。準備好了嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">只要身心不亂，結果便絕不會辜負我們。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">別怕。立於不敗之地的方法，始終掌握在我們自己手中。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我知道大家都很累了，但還是先把書拿到手，再回去吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我們是勝券在握才踏入戰場的，敵人從一開始就註定敗北。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……即便如此，我還是能為自己戰鬥到最後一刻。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">抱歉……辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我會繼承你的意志……贏下這場戰鬥。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……該撤退了嗎？不，還不到時候……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">局勢不利，全員轉入防禦。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">哪怕眾人都倒下了，只要還有一人尚存……便仍有勝算。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">戰鬥還沒結束，集中精神！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">繼續前進，還沒結束……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">敵軍再怎麼訓練有素，也必然存在破綻與軟肋。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Cecil">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">是！這就出戰。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">絕不將後背留給敵人，堅定向前推進。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">趁敵人尚未列陣，向前突進！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">拿到了相當有用的情報呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不知道1科那邊是否順利。我們也回去吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">想戰勝都市之星……終究是力有未逮嗎。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">現在正是行動的時候！絕不能就此倒下！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">還撐得住，我絕不會輸……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">只要心志端正……哪怕身處這種局面，也定能取勝。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">我會發起更猛烈的攻勢！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">乾淨利落地解決了呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">就差一點了……繼續向前突進！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">不覺得累呢，鬥志反而燒得更旺了！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mei">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">準備好了！這就出戰。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">敵人數量也沒多少嘛！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">知己知彼！百戰不殆！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">才剛活動開筋骨……有點可惜呢！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這陣型真好突破！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">對不起，部長……明明還能撐住的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我絕不會停下腳步！否則怎麼對得起犧牲的同伴。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">戰鬥……還沒結束！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不能這麼一直捱打……我上了！！！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">我可沒蠢到連這點覺悟都沒有就跑過來。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">解決得還挺順利呢！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">大家都沒事吧？可得看清何時該進、何時該按兵不動。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">開打之後才想著如何取勝，落得這般下場也是難免的！</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

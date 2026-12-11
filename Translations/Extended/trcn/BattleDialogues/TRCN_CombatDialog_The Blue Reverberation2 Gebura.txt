@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Gebura</GroupName>
+  <Character ID="G_T_Tanya">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">來吧……讓我見識見識，殷紅迷霧的力量到底有多強。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">切……那就看看你們能撐到什麼時候吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">現在，你們明白該把力量用在什麼地方了嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……力不如人，也就沒什麼好說的了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">還不識相點跪下？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">唉……一幫不堪一擊的軟蛋。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">就憑這點力量，也想擋住我？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">簡直是一群烏合之眾……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">一點擊潰強敵的痛快感都沒有啊。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Gebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……好。就照平時那樣上吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……我相信你們做得到。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">事到如今，也不可能停下了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……沉住氣，等機會。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">別讓那傢伙白白犧牲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">把不必要的情緒都收一收吧。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">這份成果有多珍貴，要牢牢記在心裡。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">好。Gebura大人！我們也差不多該開始了吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">絕不能倒下……還沒結束。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">必須壓下怒火，繼續前進。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">現在只能互相信任了！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……成功了！我就說我們能做到吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……嗯，差不多吧。也不能說完全不緊張。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不過，至少我已經盡力了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">過往的傷痛與磨礪，造就了如今的我們……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……別動搖。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">再多撐一會兒……就一會兒。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……面對我們所有人，她居然還能撐到這種程度……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">當然……大家都準備好了嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我本來想做點什麼的……抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">對面明明只有一個人，氣勢卻這麼強……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我們也得把自己分內的事做完……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">還不算危險……沒事的。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">簡直是個怪物……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="G_T_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">可不能只依賴Gebura大人啊。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我本該堅守到最後的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我還站得起來……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">有沒有什麼辦法……得趕快想出來……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……我們真的應付得了嗎？</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">她居然有這麼強的力量……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

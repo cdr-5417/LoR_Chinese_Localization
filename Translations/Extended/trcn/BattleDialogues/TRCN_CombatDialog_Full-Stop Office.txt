@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Full-Stop Office</GroupName>
+  <Character ID="Liwei">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">別緊張，繼續前進。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">你們在後方掩護，我來打頭陣。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">一個都別想逃……我馬上追上去。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……蒼藍殘響到底在盤算什麼，實在摸不透。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">理應屬於我們的勝利。大家都沒事吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">反倒是我被小瞧了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">該怎麼……向柳真部長彙報……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……接下來會怎麼樣？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">別放鬆警惕！戰鬥還沒結束。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">只能……到此為止了嗎？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">一群半吊子，根本用不著預判。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">轉向下一個目標。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">直覺的有無，至關重要。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Tamaki">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">專心戰鬥吧，我會處理好的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">都已經進來了，總會有辦法的吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">謹慎是好事，但千萬不能猶豫。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">以為憑這點火力就能擋得住嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不知道蒼藍殘響會不會就此罷休。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">開什麼玩笑……還沒結束呢……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我撐不住了……抱歉。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……我也不想事情變成這樣啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">要是狙擊時再慎重一點……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不能就這麼亂了陣腳……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">進展得還挺順利嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">乾淨利落地解決了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">自己實力不濟，就別找藉口推脫了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Stephan">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">又要開始這沒完沒了的戰鬥了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">到底是怎麼想的，非要冒這種險啊？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">子彈都沒剩幾發了……這根本贏不了嘛。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這次真是嚇死我了……該說幸好贏了嗎……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">就算回去了，不還有蒼藍殘響在等著我們嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">這不公平……又不是我自己想進來的！</BattleDialog>
+      <BattleDialog ID="DEATH_1">都怪那該死的藍色混蛋，害我們落到這副田地……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">再這麼下去恐怕撐不住了……真的還要繼續嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">再這麼下去我要崩潰了。差不多該收手了吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">該死……快讓我離開這鬼地方。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">所以說，你也該懂得保護自己啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">應該沒剩幾個了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這種地方，我一刻都不想多待。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

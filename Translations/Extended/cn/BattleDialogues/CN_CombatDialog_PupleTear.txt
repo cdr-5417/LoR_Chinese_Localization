@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>PupleTear</GroupName>
+  <Character ID="PupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">那么……让我看看你们的本事吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">倒想看看，图书馆如今壮大到什么程度了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">时间还很宽裕，我们慢慢来吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我还挺期待的……结果还是差点火候啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">倒也算尽兴。不过……还差得远呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">是啊……你们正一步一个脚印地变强呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">看来，你们还没能真正看清自己呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">唔，不及我的预期呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">能把我拦到这一步，已经很了不起了。不过，可惜了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">小家伙，下次再见时，可得准备得更充分些哦？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">不过还真有两下子。我也很久没被逼到这种地步了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_5">哎呀，之前不是还夸下海口……结果就到此为止了？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetBinah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">嘛……您会在这里，我并不意外。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">也已经见过好几次了……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">就算有那样的存在，到头来也没什么不同啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">哈哈……真是有趣呢……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">还以为这次会有所不同。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetGebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">要说是和卡莉相同的存在，倒也算不上呢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">过去的教导还记得多少……让我看看吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">卡莉，不愧是你带出来的人，对付起来确实有些棘手呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">看来你还记得挺清楚嘛……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">和当年的力量还是有所不同吗……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="PupleTear_MeetRoland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">就像这样，什么都别说。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">表现得还算不错呢。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这就是你们全部的本事了吗？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……没错。至少得有这点本事，才不枉我送你进来。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">你也真是……变得心软了不少呢。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Binah_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">是啊。而且，我也同样认识你。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">果然……还是叫人有些惊讶呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">你们只是实力不够，撑不住罢了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">没关系，安心睡吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不过，你们倒是撑了很久呢。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……多余的话我就不说了。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……很强。而且，和我很像……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">还能撑得住吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……说是特色，也没什么两样。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">别心急，急躁只会招致失误。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Roland_MeetPupleTear">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……哈。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……要是因为担心才找过来的，那可就多此一举了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……别泄气。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">继续压上去吧。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Binah</GroupName>
+  <Character ID="B_E_Elena">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">讓我看看……還有值得一嘗的血管嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">忍受乾渴的痛苦……可一點也不優雅。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這可算不上一頓滿意的美餐。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">從這股乾渴中……解脫的方法……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不過是具空殼，連半滴能飲的血都沒剩下……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">死亡向來公平……它與眾人共舞。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">吞噬與被吞噬的命運，亦一視同仁地映照著我們。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">真可惜……這可不是我所渴求的滋味。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">無論是你們還是我，不都只是為了滿足慾望，飲盡杯中之物嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">啊……就憑這點手段，也想攔住我？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Orange">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Binah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不必過慮，還是專注於當下為好。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">看來這邊已處理妥當了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">你的實力尚有欠缺罷了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不過，你也已堅持了許久。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">想來你已竭盡全力。辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">無人會苛責於你。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">至少，願你能以這副空蕩的軀殼，安然入眠。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">願這一次，你能永遠安息。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不管怎麼說……既然是登門造訪的來賓，自當好好接待。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">各位辛苦了……我有點擔心其他樓層。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">怎麼能就這麼退縮……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我會抵抗到底……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">只要還有一人站著，就還沒結束。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">別著急……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">接下來應該會輕鬆一點了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">那個血魔也……變成書了嗎？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">居然能驅使一名特色……這可有點棘手了吧……？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">大家都沒事吧？要是有哪裡不對勁，請告訴我。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">抱歉……我撐不下去了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">剩下的人，必須更謹慎地行動。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">絕不能讓一直以來的努力付諸東流……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我還撐得住……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">再晚一步，可就要出大事了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">難道血魔的力量……都強到這種地步嗎？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">朱紅……十字。錯不了，那巨大的十字架……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……也沒法完全放心呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">還沒結束……還沒……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……大意了嗎。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">別輕舉妄動。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">都走到這一步了，怎麼能停下。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">哪怕只剩副空殼，實力也一點沒減啊……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">總感覺有些頭暈。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="B_E_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……她旁邊那個是誰？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">累了……差不多收個尾就走吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">連我也……倒下了啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">還能有什麼別的辦法呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">雖說他們人少，但絕不是能小瞧的對手……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">到底該怎麼做才能扭轉這個局面……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">沒想到有朝一日，居然能親手解決傳說中的特色……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">這股力量……實在不像是普通人能擁有的。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

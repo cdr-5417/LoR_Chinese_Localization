@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>JCorpFixer</GroupName>
+  <Character ID="hanahuda">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">別因為手氣正旺就得意忘形，小心吃大虧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">準備好了嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">看來是個相當有意思的對手。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真無聊。不過……報酬倒還不賴。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我居然會被逼入絕境……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這把徹底泡湯了啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">落子無悔。現在已經沒法放棄了……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">嘛，牌牌局要是簡單，對我來說倒是再好不過了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">就趁這個勢頭，繼續猛攻下去吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">差不多該開局了吧。</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="JCorpFixer">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">要是連輸贏都無所謂……那人生還有什麼樂趣？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">什麼小心謹慎、準備周全了再出手……我可不愛搞這一套！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">衝呀～！再猶豫下去，這局可要結束咯！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這場賭局……應該是我們贏了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這一局打得真漂亮呢！對吧，花札大人？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">公平合理的報酬，我很滿意！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">捱了記狠的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">他們當時是懷著什麼樣的心情拼命掙扎的呢……</BattleDialog>
+      <BattleDialog ID="DEATH_2">既然是公平賭局的結果……我願賭服輸。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……不。笑到最後的，一定會是……我。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">說是會失去重要的同伴……果不其然。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">賭局還沒結束呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">五光湊齊啦～！有本事擋擋看！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">呵呵……照這麼下去，輕輕鬆鬆就能贏了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這也太簡單了吧？唉，真沒勁！</BattleDialog>
+    </Type>
+  </Character>
+  
+  
+</BattleDialogRoot>

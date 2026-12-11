@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>WarpCrew</GroupName>
+  <Character ID="Rose">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">你們兩個，打起精神來。時間不多了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">別閒聊了，把架勢擺好。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">大家都開始累了，迅速處理完就回去。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">回去之後還有不少事要彙報，抓緊時間回收。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這下肯定要加班了……大家今天再辛苦一下吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">被小看的反而是我嗎……真丟人。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">先動起來。沒必要也跟著去死。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">一旦動搖，遭殃的就是你自己。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……情況越糟，就越要向前推進。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">馬上就能下班了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">一口氣了結你。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Sen">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">蘿絲讓我們打起精神呢。咱們也準備動手吧，新人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">就像平時那樣清掃吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">後輩……比我想的還要從容啊。按理說這種情況也該稍微怕一下的。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">回去不會還得清掃列車吧？好累……好累啊……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這種任務簡單得很，都是平時幹慣了的活兒。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">該死……所以我才不想進來啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">雖然很遺憾……但大驚小怪也沒什麼用。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">難過也得有個限度。先穩住心態吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">沒想到所謂的都市夢魘也不過如此……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">小意思，又不是第一次對付這種傢伙了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">不過比起那些為了「得道」而修煉的乘客，還是這些傢伙更好對付吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lesti">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">哇，這裡面比外頭看上去的寬敞多了？！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">列車裡真的有過那種看起來很強的傢伙嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">等這趟工作結束，大家一塊去吃牛腸火鍋吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">多虧了靠譜的前輩們，輕鬆搞定了呢～</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">這本書帶上……那本書也帶上……我們現在就回去嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">還以為終於能開始新生活了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這種狀況也得挺過去才行吧……可是……前、前輩……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我還以為自己早就習慣了……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哼哼～畢竟是每天都在幹的活嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這種程度還是能輕鬆搞定的！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這裡的人也不容小覷呢……好險啊。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="WarpCrewUnit">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">不會又要加班吧？讓我歇會兒吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">好不容易才收拾完那些肉塊……好累，要累死了……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">幹活吧，幹活！都接了命令了，就得好好幹。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">不過比起那些肉塊，這活兒好像還算好點吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">那些東西確實噁心……但我還是更討厭加班啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">還能怎麼辦，反正都得幹……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">好像收拾得差不多了……可以下班了吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">不管怎麼說……總算是沒讓W公司垮掉……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">這本書要是落到別人手裡……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">差點就丟了飯碗啊……還好順利把書收回來了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">到底是什麼奇點，居然能提取出這種書？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">這趟工作要是失敗……W公司的秘密就……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我不想死……我才剛進巢當上清掃人員……</BattleDialog>
+      <BattleDialog ID="DEATH_2">必須成功……只有這樣才能防止秘密洩露……</BattleDialog>
+      <BattleDialog ID="DEATH_3">我明明一直都是照手冊做的……到最後……都照著手冊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……至少我們得振作起來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這工作……好想趕快辭掉……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">對清掃人員來說，這種事早就見慣了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">今天來之前又折了好幾個同事……我還是沒法習慣啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">清掃列車也好，處理這種額外工作也好……其實都差不多。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">跟剛才那些怪物比起來，這種程度可輕鬆多了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">就把他們當成列車上的乘客吧，這麼想能輕鬆不少。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">死了就會變成那樣嗎……得打起十二分精神了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Chesed</GroupName>
+  <Character ID="C_J_Jae-heon">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">你們如今仍受束縛，但我會替你們剪斷所有懸絲。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">……那麼，開始這場人偶戲吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我們定能抵達那個世界。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">到頭來……還是沒能解開懸絲啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">真傷腦筋，這麼粗暴可不行啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">人偶們都要被弄壞了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">乖乖配合這場遊戲不好嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">那具人偶已經沒法再用了……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">沒法把你們做成人偶，實在遺憾。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">你們不也想剪斷懸絲，獲得自由嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……人偶們，就快成功了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">比聽說的還要無趣啊。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Puppet">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">吱吱吱吱嘎。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">咯咯咯。咯咯。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">吱吱嘎……吱。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">咯咯咯咯咯。咯咯。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">吱吱嘎。咯咯咯。嘎。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">吱吱嘎……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">咯咯咯。咯咯咯咯。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">吱，咯咯咯咯咯……咯咯。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">吱吱吱吱嘎。吱吱吱嘎……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">吱吱嘎……咯咯咯……吱……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">吱吱嘎……吱嘎……</BattleDialog>
+      <BattleDialog ID="DEATH_1">咔咯咯……咔咯咯咯咯……</BattleDialog>
+      <BattleDialog ID="DEATH_2">吱……吱吱嘎……</BattleDialog>
+      <BattleDialog ID="DEATH_3">吱吱吱吱嘎……</BattleDialog>
+      <BattleDialog ID="DEATH_4">咔咯咯咯咯咯……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">咯咯咯咯。吱吱吱吱嘎。咔。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">咔咯咯……吱吱嘎……吱吱吱吱嘎……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">吱……吱吱嘎……吱吱吱嘎……咯咯。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">吱吱吱吱嘎……嘎……咯咯咯咯。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">咯咯咯咯。吱嘎……吱吱吱吱嘎。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">吱吱吱嘎……吱。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">咯咯。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">吱吱吱吱嘎。咯咯咯咯咯……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">咔咯咯咯咯咯……吱嘎……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">吱嘎……吱……咯咯咯……吱吱吱吱嘎。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Chesed">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">沒關係～還是別太緊張哦。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">所有人偶都不再被懸絲操控的自由世界啊……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">單憑我的力量還是攔不住他們啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">大家別慌，我們應該還有機會。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">這不會是毫無意義的犧牲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……除了我們，已經沒人能阻止他們了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">如果覺得吃力，先退下休息一會兒也沒關係。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">進展得還算順利呢～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">看來，沒時間再慢悠悠地來了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">大家，再加把勁吧～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">看樣子馬上就能收尾了呢～</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我們……真能順利做到嗎？有點擔心。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我們總算是……做到了吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">其他各位……一定會……結束這一切……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這種事，到底什麼時候才是個頭呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">請容我稍作默哀，再繼續前進。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不會……有事的。我們一定能阻止他們。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">雖說吃了不少苦頭……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我們儘快收尾吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我這邊解決了，馬上過去支援。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">只要攔住那些傢伙就行了吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真、真的結束了嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">至少沒有……拖大家的後腿。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">繃得太緊可不行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">至少我得打起精神才行。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">還是先專心戰鬥吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……正中目標！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">徹底壞掉了啊……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我怎麼可能栽在受人操縱的人偶手裡……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我現在一聽到這種聲音就渾身起雞皮疙瘩。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">殺掉人偶師，算不算是還那些人偶自由呢？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">該死……動不了了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">怎麼會……變成這樣？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">Chesed大人……接下來該怎麼辦……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我們果然還是太魯莽了嗎……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">還算輕鬆吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">只要斬斷絲線，它們就動彈不得了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我可不能變成他們那副樣子……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="C_J_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……那些恐怖的人偶又來了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">呼……操縱它們的傢伙也不是很強嘛。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">希望一切……都能平安結束……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……趁對方還沒發動猛攻，主動出擊吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">你已經盡了自己的職責，僅此而已。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我得連他們的份一起，更加努力……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我們是在幫他們……斬斷絲線嗎？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">從某種角度看，那些人偶還挺可憐的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……成了！沒剩多少了。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

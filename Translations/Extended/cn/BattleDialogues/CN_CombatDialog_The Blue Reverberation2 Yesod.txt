@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Yesod</GroupName>
+  <Character ID="Y_E_Eileen">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我们会遵从那位大人的指挥行动。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">为了那位大人，齿轮已准备好转动。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">追随那位大人，果然是正确的选择。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">齿轮彼此咬合转动的声响，正美妙地回荡着呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我们随时都能再度转动。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">这是齿轮美丽的牺牲。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">有一枚齿轮错位了呢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">真遗憾，原来您这枚齿轮的终点就是这里呀。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">感谢您一直以来的帮助。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">请别担心，痛苦只是暂时的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">齿轮的话是正确的……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">即便是现在，我也会为您找到属于您的齿轮。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">向齿轮……献上感谢……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">您本该沿着既定的轨道运转下去才是……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">连自己是怎样的齿轮都不知道……就这么白白地……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Church of Gears">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">请告诉我们……今后应当如何运转吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">此时此刻……便是我们应当运转的时候吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">请为我们指明前路……！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">齿轮转动……人生亦然！！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">遵循齿轮的指引……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">无需再犹豫……齿轮是正确的……！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">齿轮只是为了寻找幸福，缓缓地转动着……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">感谢您将迷途的我们指引至此……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">这条路果然……是正确的……齿轮没有错……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">感谢……再次献上感谢……！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">为什么……要将我引上……这条路……</BattleDialog>
+      <BattleDialog ID="DEATH_1">明明照您说的做了……为什么……</BattleDialog>
+      <BattleDialog ID="DEATH_2">我……已经沦为无用的齿轮了吗？</BattleDialog>
+      <BattleDialog ID="DEATH_3">我还能继续运转……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">有一枚齿轮……停下了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">那是一枚无用的齿轮吗……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">这一定也是……齿轮的意志吧……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">明明一直沿着既定的道路走来……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">感谢您为我们指明正确的道路……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">果然是明智的选择……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">要是从一开始就遵从齿轮……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">多亏齿轮的庇护，我们才能走到这里……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">至今仍未能得见齿轮的你，真是可怜……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Yesod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">是。从现在起，我会尽到自己的职责。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……各位辛苦了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">是我疏忽了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">你一直做得很好，辛苦了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……情况似乎不容乐观。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">现在还不能停下……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">绝不能让这份牺牲白费。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">只能坦然接受了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">战斗还没有结束。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">所剩无几了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我早已习惯面对死亡。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">绝不能掉以轻心。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">我只是尽了自己的本分。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Yesod大人，您准备好了吗？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">就算赢了，也没法完全高兴起来呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">即便如此，我也坚持到了最后。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">事到如今，已经不能停下了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我还能撑到什么时候呢……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">现在，我会专心战斗。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">……你先走一步了啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……您也辛苦了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">愿您安息……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我们双方都已竭尽全力。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">对不起，我只是心里很过意不去。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">虽然还不知道那到底是什么，但也只能试试看了……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">看清楚！我做到了！！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">还以为这次能表现得好一点呢……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">必须撑住，我可以的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不可原谅。我不会再忍了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">啧，事情可没那么简单！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">那吵闹的动静总算停下了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">可别怨我。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">意思是说，齿轮会指引方向吗……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">我只是在尽我所能。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">脑袋后面转的那是什么东西？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">无论如何，总算结束了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我也算是奋战到了最后一刻……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">现在可没时间流泪。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">必须继续战斗下去！还没结束……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">至少我们得撑下去。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">你也太小看我了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">因为我已经不再害怕了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我对您并无恶意……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">愿您一路走好……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Y_E_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">什么情况……那就是扭曲吗？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">真是场棘手的战斗……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">这种结果，我绝不接受……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">别动摇，向前看！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">要说不怕，那肯定是骗人的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我会连你的份一起拼尽全力的……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">只能说你运气不好了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">这种事也不是没预料到……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">干脆利落地解决了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">再集中些精神吧。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

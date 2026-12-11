@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PassiveDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- 잔향 악단 공통 -->
+  <PassiveDesc ID="1300001">
+    <Name>諾沃面料</Name>
+    <Desc>受到攻擊時，承受的傷害量和混亂傷害量減少1-2</Desc>
+  </PassiveDesc>
+  
+  <!-- 아르갈리아 -->
+  <PassiveDesc ID="1310011">
+    <Name>搖曳</Name>
+    <Desc>每幕銷毀手中和牌堆內的所有書頁，將要使用的書頁添加至手中，所有書頁的費用變為0。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310012">
+    <Name>共鳴</Name>
+    <Desc>使用阿爾加利亞的速度與目標「震顫」層數相同時變強的「共鳴」戰鬥書頁。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310013">
+    <Name>最後的旋律</Name>
+    <Desc>體力不高於25時解除所有異常狀態，完全恢復混亂抗性，隨後使用「最後的旋律」。
+在此之前體力不會降至25以下。</Desc>
+  </PassiveDesc>
+  <PassiveDesc ID="1310014">
+    <Name>全力戰鬥</Name>
+    <Desc>免疫「無法行動」狀態，敵方的體力上限和混亂抗性上限提升
+敵方的速度骰子數量、每幕抽取的書頁數量、光芒恢復量各增加2
+
+幕結束時，若場上沒有其他友方，則下一幕獲得3層「強壯」。</Desc>
+  </PassiveDesc>
+ 
+</PassiveDescRoot>

@@ -1,0 +1,1198 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<GiftTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<GiftText ID="Librarian_Special_0">
+		<Desc/>
+		<Prefix>安吉拉的</Prefix>
+		<Postfix>侍從</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_Special_1">
+		<Desc/>
+		<Prefix>歷史層的</Prefix>
+		<Postfix>指定司書</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_Special_2">
+		<Desc/>
+		<Prefix>科技層的</Prefix>
+		<Postfix>指定司書</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_Special_3">
+		<Desc/>
+		<Prefix>文學層的</Prefix>
+		<Postfix>指定司書</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_Special_4">
+		<Desc/>
+		<Prefix>藝術層的</Prefix>
+		<Postfix>指定司書</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_New">
+		<Desc/>
+		<Prefix>圖書館的</Prefix>
+		<Postfix>新成員</Postfix>
+		<AcquireCondition/>
+	</GiftText>
+	<GiftText ID="Librarian_0">
+		<Desc/>
+		<Prefix>總類層的</Prefix>
+		<Postfix>司書</Postfix>
+		<AcquireCondition>在總類層取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Librarian_1">
+		<Desc/>
+		<Prefix>歷史層的</Prefix>
+		<Postfix>司書</Postfix>
+		<AcquireCondition>在歷史層取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Librarian_2">
+		<Desc/>
+		<Prefix>科技層的</Prefix>
+		<Postfix>司書</Postfix>
+		<AcquireCondition>在科技層取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Librarian_3">
+		<Desc/>
+		<Prefix>文學層的</Prefix>
+		<Postfix>司書</Postfix>
+		<AcquireCondition>在文學層取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Librarian_4">
+		<Desc/>
+		<Prefix>藝術層的</Prefix>
+		<Postfix>司書</Postfix>
+		<AcquireCondition>在藝術層取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Rat">
+		<Desc>體力+1</Desc>
+		<Prefix>吹笛子的</Prefix>
+		<Postfix>男人</Postfix>
+		<AcquireCondition>在耗子的戰鬥中獨自擊殺皮特、萊尼和錘哥</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Pin">
+		<Desc>體力+1，混亂抗性-1</Desc>
+		<Prefix>青澀的</Prefix>
+		<Postfix>新手</Postfix>
+		<AcquireCondition>裝備芬恩之頁，受到{0}次攻擊</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Yun">
+		<Desc>1%概率使閃避威力+1</Desc>
+		<Prefix>潤事務所</Prefix>
+		<Postfix>代表</Postfix>
+		<AcquireCondition>裝備潤之頁，取得{0}次戰鬥勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Iron">
+		<Desc>體力-1，混亂抗性+1</Desc>
+		<Prefix>鋼鐵</Prefix>
+		<Postfix>兄弟</Postfix>
+		<AcquireCondition>在鋼鐵兄弟的戰鬥中獲得至少{0}次麻痺</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Hook">
+		<Desc>5%概率使突刺傷害量+1</Desc>
+		<Prefix>生鏽的</Prefix>
+		<Postfix>吊鉤</Postfix>
+		<AcquireCondition>在吊鉤事務所的戰鬥中施加至少{0}次流血</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Cooker">
+		<Desc>5%概率使斬擊傷害量+1</Desc>
+		<Prefix>味之巷的</Prefix>
+		<Postfix>廚師</Postfix>
+		<AcquireCondition>使用皮埃爾的大肉派系列書頁施加{0}次流血</AcquireCondition>
+	</GiftText>
+	<GiftText ID="StreetLamp">
+		<Desc>混亂抗性+1</Desc>
+		<Prefix>午夜的</Prefix>
+		<Postfix>街燈</Postfix>
+		<AcquireCondition>在街燈事務所第1場接待的戰鬥中獨自擊殺衫、璐璐和馬斯</AcquireCondition>
+	</GiftText>
+	<GiftText ID="RuruFriend">
+		<Desc>5%概率使打擊混亂傷害量+1</Desc>
+		<Prefix>璐璐的</Prefix>
+		<Postfix>朋友</Postfix>
+		<AcquireCondition>在街燈事務所第2場接待的戰鬥中被璐璐擊殺{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="LonelyBoy">
+		<Desc>2%概率使斬擊威力+1</Desc>
+		<Prefix>寂寞的</Prefix>
+		<Postfix>獨行者</Postfix>
+		<AcquireCondition>裝備馬斯之頁，擊殺街燈事務所第2場接待中的璐璐{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="ZweiCrew">
+		<Desc>2%概率使防禦威力+1</Desc>
+		<Prefix>Zwei協會的</Prefix>
+		<Postfix>榮譽成員</Postfix>
+		<AcquireCondition>在一場都市傳說等級的戰鬥中一次性獲得至少{0}層忍耐</AcquireCondition>
+	</GiftText>
+	<GiftText ID="YourShield">
+		<Desc>體力+1</Desc>
+		<Prefix>您的</Prefix>
+		<Postfix>盾牌</Postfix>
+		<AcquireCondition>在一場戰鬥中被茱莉亞或伊莎多拉擊中至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Isadora">
+		<Desc>5%概率使斬擊混亂傷害量+1</Desc>
+		<Prefix>如釋重負的</Prefix>
+		<Postfix>部下</Postfix>
+		<AcquireCondition>裝備伊莎多拉之頁，擊殺沃爾特{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="AbandonedDog">
+		<Desc>2%概率使打擊威力+1</Desc>
+		<Prefix>被遺棄的</Prefix>
+		<Postfix>狗</Postfix>
+		<AcquireCondition>使用棄犬系列書頁消除骰子{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="DogTrainer">
+		<Desc>5%概率使打擊傷害量+1</Desc>
+		<Prefix>勇敢的</Prefix>
+		<Postfix>訓犬師</Postfix>
+		<AcquireCondition>在棄犬的戰鬥中於一幕內造成至少{0}點傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Drunk">
+		<Desc>2%概率使突刺威力+1</Desc>
+		<Prefix>醉酒的</Prefix>
+		<Postfix>收尾人</Postfix>
+		<AcquireCondition>使用臼齒事務所系列書頁棄置書頁{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Hangover">
+		<Desc>5%概率使突刺混亂傷害量+1</Desc>
+		<Prefix>專治宿醉的</Prefix>
+		<Postfix>專家</Postfix>
+		<AcquireCondition>裝備美香或雷恩之頁，擊殺奧爾佳{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BackStreet">
+		<Desc>體力+1，混亂抗性+1</Desc>
+		<Prefix>後巷的</Prefix>
+		<Postfix>研究員</Postfix>
+		<AcquireCondition>完成都市怪談等級的一般接待{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Challenger">
+		<Desc>2%概率使混亂傷害量+1</Desc>
+		<Prefix>頑強的</Prefix>
+		<Postfix>挑戰者</Postfix>
+		<AcquireCondition>在一場戰鬥中使敵人陷入混亂狀態至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BloodyFighter">
+		<Desc>體力+3</Desc>
+		<Prefix>暴躁的</Prefix>
+		<Postfix>鬥士</Postfix>
+		<AcquireCondition>在一場戰鬥中以不超過10%的體力取得勝利</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Twinkle">
+		<Desc>混亂抗性+2</Desc>
+		<Prefix>閃亮的</Prefix>
+		<Postfix>分析師</Postfix>
+		<AcquireCondition>在一場戰鬥中同時持有至少{0}種效果（增益／減益）</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Carnival">
+		<Desc>2%概率使防禦威力+1</Desc>
+		<Prefix>挺漂亮的</Prefix>
+		<Postfix>嗎？</Postfix>
+		<AcquireCondition>生成至少{0}張漂亮的面料戰鬥書頁</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Fullstop">
+		<Desc>5%概率使突刺混亂傷害量+1</Desc>
+		<Prefix>命之</Prefix>
+		<Postfix>句點</Postfix>
+		<AcquireCondition>使用遠程戰鬥書頁擊殺敵人{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Dawn">
+		<Desc>2%概率使斬擊威力+1</Desc>
+		<Prefix>燃燒的</Prefix>
+		<Postfix>黎明</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，使用黎明事務所的戰鬥書頁施加至少{0}次燒傷</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Philip">
+		<Desc>體力+1</Desc>
+		<Prefix>不完整的</Prefix>
+		<Postfix>自我</Postfix>
+		<AcquireCondition>在完成楔子事務所的接待時存活</AcquireCondition>
+	</GiftText>
+	<GiftText ID="OnePunch">
+		<Desc>5%概率使打擊傷害量+1</Desc>
+		<Prefix>酥麻的</Prefix>
+		<Postfix>一擊</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，僅憑書頁自身能力將{0}張拘束之臂的費用降至1</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Gaze">
+		<Desc>5%概率使斬擊傷害量+1</Desc>
+		<Prefix>猛烈的</Prefix>
+		<Postfix>視線</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，對麻痺的目標使用抓住機會至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Chaser">
+		<Desc>混亂抗性+1</Desc>
+		<Prefix>五彩斑斕的</Prefix>
+		<Postfix>追蹤者</Postfix>
+		<AcquireCondition>裝備達羅克的核心書頁，擊殺{0}名都市惡疾等級的敵人</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Spark">
+		<Desc>5%概率使打擊傷害量+1</Desc>
+		<Prefix>噼啪噼啪</Prefix>
+		<Postfix>滋啦滋啦</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，使用視線事務所的戰鬥書頁施加至少{0}次麻痺</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Spear">
+		<Desc>5%概率使突刺傷害量+1</Desc>
+		<Prefix>鋒利的</Prefix>
+		<Postfix>長槍</Postfix>
+		<AcquireCondition>僅使用由突刺骰子和防守型骰子構成的戰鬥書頁，完成都市惡疾等級的戰鬥</AcquireCondition>
+	</GiftText>
+	<GiftText ID="NewBody">
+		<Desc>體力+1</Desc>
+		<Prefix>新的</Prefix>
+		<Postfix>身體</Postfix>
+		<AcquireCondition>裝備帕梅菈的核心書頁，擊殺帕梅莉{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Veteran">
+		<Desc>體力+2</Desc>
+		<Prefix>不屈的</Prefix>
+		<Postfix>老將</Postfix>
+		<AcquireCondition>在沒有其他友方角色的狀態下，觸發奧斯卡核心書頁的不屈被動並完成都市惡疾等級的接待</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Pierce">
+		<Desc>4%概率使突刺威力+1</Desc>
+		<Prefix>貫穿之</Prefix>
+		<Postfix>士</Postfix>
+		<AcquireCondition>對已觸發不屈被動的奧斯卡造成傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Wedge">
+		<Desc>混亂抗性+2</Desc>
+		<Prefix>尖銳的</Prefix>
+		<Postfix>楔子</Postfix>
+		<AcquireCondition>裝備奧斯卡的核心書頁，分別擊殺黎明事務所和楔子事務所的菲利普</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Cat">
+		<Desc>2%概率使打擊威力+1</Desc>
+		<Prefix>喵嗚喵嗚</Prefix>
+		<Postfix>貓咪</Postfix>
+		<AcquireCondition>在都市惡疾接待中，裝備喵嗚的核心書頁並持有至少{0}層強壯</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Rabbit">
+		<Desc>2%概率使閃避威力+1</Desc>
+		<Prefix>……？</Prefix>
+		<Postfix>兔子</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，裝備姆姆的核心書頁並施加至少{0}次虛弱</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Pig">
+		<Desc>混亂抗性+1</Desc>
+		<Prefix>哼哼哼</Prefix>
+		<Postfix>小豬</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，使用戰鬥書頁恢復至少{0}點光芒</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Cloud">
+		<Desc>攻擊「流血」不少於10層的目標時，5%概率使斬擊傷害量+1</Desc>
+		<Prefix>黑</Prefix>
+		<Postfix>雲</Postfix>
+		<AcquireCondition>在都市惡疾的一個舞臺中，手持{0}張書頁時使用潑墨</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Blade">
+		<Desc>5%概率使斬擊傷害量+1</Desc>
+		<Prefix>鋒利的</Prefix>
+		<Postfix>刀刃</Postfix>
+		<AcquireCondition>在都市惡疾接待中，通過流血擊殺敵人{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Kurokumo">
+		<Desc>攻擊「流血」不少於10層的目標時，5%概率使斬擊混亂傷害量+1</Desc>
+		<Prefix>黑雲會的</Prefix>
+		<Postfix>組員</Postfix>
+		<AcquireCondition>在都市惡疾的一個舞臺中，對一名目標施加至少{0}層流血</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Chain">
+		<Desc>自身「流血」不少於5層時，5%概率使傷害量+1</Desc>
+		<Prefix>生鏽的</Prefix>
+		<Postfix>鎖鏈</Postfix>
+		<AcquireCondition>裝備基坎的核心書頁，對自身施加至少{0}層流血</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Gambler">
+		<Desc>上一幕棄置過書頁時，4%概率使混亂傷害量+1</Desc>
+		<Prefix>真正的</Prefix>
+		<Postfix>賭徒</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，觸發櫻花書頁的能力至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Solidary">
+		<Desc>5%概率使突刺傷害量+1</Desc>
+		<Prefix>工坊的</Prefix>
+		<Postfix>連攜</Postfix>
+		<AcquireCondition>在都市惡疾接待的一個舞臺中，裝備工坊所屬收尾人的核心書頁並贏得至少{0}次拼點</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Family">
+		<Desc>體力+3</Desc>
+		<Prefix>珍視的</Prefix>
+		<Postfix>家人</Postfix>
+		<AcquireCondition>在一場接待中觸發屍體清掃被動{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Cleaner">
+		<Desc>5%概率使突刺傷害量+2</Desc>
+		<Prefix>深夜的</Prefix>
+		<Postfix>清道夫</Postfix>
+		<AcquireCondition>重複使用垃圾處理書頁的最後一顆骰子{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Vitality">
+		<Desc>混亂抗性+3</Desc>
+		<Prefix>頑強的</Prefix>
+		<Postfix>生命力</Postfix>
+		<AcquireCondition>在一場接待中觸發堅韌效果至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Assassin">
+		<Desc>體力不高於25%時，4%概率使突刺骰子威力+2</Desc>
+		<Prefix>死之</Prefix>
+		<Postfix>刺客</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，體力不超過25%時擊殺至少{0}名敵人</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Shi">
+		<Desc>體力不高於25%時，4%概率使打擊骰子威力+2</Desc>
+		<Prefix>し協會的</Prefix>
+		<Postfix>成員</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，通過戰鬥書頁效果對自身造成至少{0}次傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Tired">
+		<Desc>體力不高於25%時，4%概率使防守型骰子威力+2</Desc>
+		<Prefix>疲憊的</Prefix>
+		<Postfix>同伴</Postfix>
+		<AcquireCondition>體力不超過25%時，使用閃避骰子贏得至少{0}次拼點</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Blow">
+		<Desc>體力不高於25%時，4%概率使斬擊骰子威力+2</Desc>
+		<Prefix>憤怒的</Prefix>
+		<Postfix>一擊</Postfix>
+		<AcquireCondition>在與遠程戰鬥書頁的拼點中獲勝至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Death">
+		<Desc>體力不高於25%時，4%概率使傷害量+4、混亂傷害量+4</Desc>
+		<Prefix>死之</Prefix>
+		<Postfix>境界</Postfix>
+		<AcquireCondition>使用死之境界書頁，在與死之境界書頁的拼點中獲勝{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Circus">
+		<Desc>5%概率使打擊傷害量+1</Desc>
+		<Prefix>馬戲團的</Prefix>
+		<Postfix>團員</Postfix>
+		<AcquireCondition>裝備艾瑪的核心書頁，擊殺諾亞{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Friend">
+		<Desc>繼承諾亞的被動能力時，10%概率使傷害量+1</Desc>
+		<Prefix>永遠的</Prefix>
+		<Postfix>朋友</Postfix>
+		<AcquireCondition>在艾瑪與諾亞合體時擊殺他們{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="NoahEye">
+		<Desc>5%概率使遠程書頁傷害量+1</Desc>
+		<Prefix>銳利的</Prefix>
+		<Postfix>雙眼</Postfix>
+		<AcquireCondition>在已擊殺艾瑪的狀態下擊殺諾亞{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Puppet">
+		<Desc>5%概率使打擊傷害量+2</Desc>
+		<Prefix>嘎吱吱</Prefix>
+		<Postfix>吱嘎</Postfix>
+		<AcquireCondition>在與吱嘎書頁的拼點中落敗至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Order">
+		<Desc>處於「唯一」狀態時，5%概率使傷害量+1</Desc>
+		<Prefix>指令的</Prefix>
+		<Postfix>意志</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，使用包含指令的加護被動所指定屬性的戰鬥書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="SmileFace">
+		<Desc>自身「煙氣」不少於10層時，5%概率使傷害量+1</Desc>
+		<Prefix>笑</Prefix>
+		<Postfix>面</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，與目標拼點時雙方的煙氣層數均達到{0}以上</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Sadness">
+		<Desc>2%概率使遠程書頁威力+1</Desc>
+		<Prefix>深切的</Prefix>
+		<Postfix>悲傷</Postfix>
+		<AcquireCondition>在完成哭泣之子的接待時存活</AcquireCondition>
+	</GiftText>
+	<GiftText ID="OverCharge">
+		<Desc>混亂抗性+2</Desc>
+		<Prefix>過度的</Prefix>
+		<Postfix>充能</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，因過度充能書頁無法行動至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="SpaceCut">
+		<Desc>消耗「充能」的幕中，5%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>空間</Prefix>
+		<Postfix>切割</Postfix>
+		<AcquireCondition>持有至少10層「充能」時，使用空間切割書頁失敗{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Warp">
+		<Desc>消耗「充能」的幕中，5%概率使傷害量+1</Desc>
+		<Prefix>W公司的</Prefix>
+		<Postfix>清掃人員</Postfix>
+		<AcquireCondition>在都市夢魘接待的一個舞臺中，使用跳躍書頁抽取{0}張書頁</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Wanderer">
+		<Desc>5%概率使斬擊傷害量+2</Desc>
+		<Prefix>流浪的</Prefix>
+		<Postfix>劍客</Postfix>
+		<AcquireCondition>在一個舞臺中使用骨斷書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="InfoCollector">
+		<Desc>以對方抗性為「脆弱」或「致命」的屬性攻擊時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>情報的</Prefix>
+		<Postfix>收集者</Postfix>
+		<AcquireCondition>使用但丁核心書頁的情報掌握被動改變目標的抗性{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="MeatGear">
+		<Desc>目標的「煙氣」不少於10層時，5%概率使傷害量+1</Desc>
+		<Prefix>血肉</Prefix>
+		<Postfix>齒輪</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，對持有至少10層「煙氣」的目標一次性造成至少{0}點傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="ThumbBoss">
+		<Desc>上一幕棄置過書頁時，5%概率使傷害量+4</Desc>
+		<Prefix>拇指的</Prefix>
+		<Postfix>二老闆</Postfix>
+		<AcquireCondition>裝備卡洛的核心書頁，分別擊殺鮑里斯、丹尼斯、卡特麗爾和拇指成員各{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="RuleBreaker">
+		<Desc>與體力高於自身的目標拼點時，5%概率使混亂傷害量+2</Desc>
+		<Prefix>規矩的</Prefix>
+		<Postfix>破壞者</Postfix>
+		<AcquireCondition>裝備鮑里斯的核心書頁，擊殺卡洛{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Punisher">
+		<Desc>不受威力影響時，5%概率使傷害量+2</Desc>
+		<Prefix>斷罪之</Prefix>
+		<Postfix>拳</Postfix>
+		<AcquireCondition>在都市之星接待中，使用斷罪書頁擊殺敵人至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Obey">
+		<Desc>上一幕棄置過書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>絕對的</Prefix>
+		<Postfix>服從</Postfix>
+		<AcquireCondition>在都市之星接待中，使用拇指系列書頁棄置戰鬥書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Dokidoki">
+		<Desc>裝備邵或羅威爾的核心書頁，並與裝備羅威爾／邵的核心書頁的司書處於同一樓層時，6%概率使混亂傷害量+3</Desc>
+		<Prefix>悸動的</Prefix>
+		<Postfix>心</Postfix>
+		<AcquireCondition>裝備邵或羅威爾的核心書頁，與裝備羅威爾或邵的核心書頁的司書一同完成都市之星接待{0}次
+（兩名角色均須存活）</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Emotion">
+		<Desc>與「燒傷」不少於15層的目標交戰時，4%概率使混亂傷害量+1</Desc>
+		<Prefix>情感的</Prefix>
+		<Postfix>激盪</Postfix>
+		<AcquireCondition>在都市之星接待中，所有友方角色達到情感等級{0}後完成接待</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Talent">
+		<Desc>攻擊「燒傷」不少於15層的目標時，4%概率使傷害量+1</Desc>
+		<Prefix>特色的</Prefix>
+		<Postfix>資質</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中施加至少{0}層燒傷</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Nemo">
+		<Desc>「充能」不少於10層時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>我他媽的</Prefix>
+		<Postfix>怕得要死好嗎？</Postfix>
+		<AcquireCondition>在都市之星接待中，使用能量射線書頁破壞目標的骰子至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Brother">
+		<Desc>體力+2</Desc>
+		<Prefix>要好的</Prefix>
+		<Postfix>兄弟</Postfix>
+		<AcquireCondition>裝備衫的核心書頁，擊殺巴達{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Creepy">
+		<Desc>消耗「充能」的幕中，5%概率使混亂傷害量+1</Desc>
+		<Prefix>陰森的</Prefix>
+		<Postfix>微笑</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，使用悚然一擊書頁的能力造成至少{0}點混亂傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Gloria">
+		<Desc>處於「解禁」狀態時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>任務完成</Prefix>
+		<Postfix>～★</Postfix>
+		<AcquireCondition>在都市之星接待中，使用剷除書頁同時擊殺{0}名敵人</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Liberation">
+		<Desc>處於「解禁」狀態時，4%概率使打擊骰子威力+1</Desc>
+		<Prefix>解放的</Prefix>
+		<Postfix>劍</Postfix>
+		<AcquireCondition>在都市之星接待中使用解禁-Ⅲ書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Pressure">
+		<Desc>處於「解禁」狀態時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>強制性的</Prefix>
+		<Postfix>指令</Postfix>
+		<AcquireCondition>在都市之星接待中，使用斬首書頁擊殺敵人至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Index">
+		<Desc>處於「解禁」狀態時，4%概率使突刺骰子威力+1</Desc>
+		<Prefix>食指的</Prefix>
+		<Postfix>代行者</Postfix>
+		<AcquireCondition>在都市之星接待中，使用刑罰書頁擊殺敵人至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="RedMist">
+		<Desc>殷紅迷霧核心書頁處於E.G.O覺醒狀態期間，6%概率使傷害量+1</Desc>
+		<Prefix>殷紅</Prefix>
+		<Postfix>迷霧</Postfix>
+		<AcquireCondition>使用Gebura擊殺殷紅迷霧（僅Gebura可獲得）</AcquireCondition>
+	</GiftText>
+	<GiftText ID="HugryRabbit">
+		<Desc>「充能」不少於20層時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>飢餓的</Prefix>
+		<Postfix>兔子隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴1號頭盔的兔子隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="FullRabbit">
+		<Desc>「充能」不少於20層時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>吃飽的</Prefix>
+		<Postfix>兔子隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴2號頭盔的兔子隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="RapidRabbit">
+		<Desc>「充能」不少於20層時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>敏捷的</Prefix>
+		<Postfix>兔子隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴3號頭盔的兔子隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="HeavyRhino">
+		<Desc>「充能」不少於20層時，4%概率使打擊骰子威力+1</Desc>
+		<Prefix>笨重的</Prefix>
+		<Postfix>犀牛隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴1號頭盔的犀牛隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="FuriousRhino">
+		<Desc>「充能」不少於20層時，4%概率使打擊骰子威力+1</Desc>
+		<Prefix>勢不可擋的</Prefix>
+		<Postfix>犀牛隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴2號頭盔的犀牛隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BraveRhino">
+		<Desc>「充能」不少於20層時，4%概率使打擊骰子威力+1</Desc>
+		<Prefix>大膽的</Prefix>
+		<Postfix>犀牛隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴3號頭盔的犀牛隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="NervousReindeer">
+		<Desc>「充能」不少於20層時，4%概率使突刺骰子威力+1</Desc>
+		<Prefix>不安的</Prefix>
+		<Postfix>馴鹿隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴1號頭盔的馴鹿隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="TiredReindeer">
+		<Desc>「充能」不少於20層時，4%概率使突刺骰子威力+1</Desc>
+		<Prefix>疲倦的</Prefix>
+		<Postfix>馴鹿隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴2號頭盔的馴鹿隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="DangerousReindeer">
+		<Desc>「充能」不少於20層時，4%概率使突刺骰子威力+1</Desc>
+		<Prefix>岌岌可危的</Prefix>
+		<Postfix>馴鹿隊</Postfix>
+		<AcquireCondition>在R公司第一次或第二次接待中，擊殺佩戴3號頭盔的馴鹿隊成員至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Commander">
+		<Desc>「充能」不少於20層時，5%概率使受到的傷害量-1</Desc>
+		<Prefix>老練的</Prefix>
+		<Postfix>指揮官</Postfix>
+		<AcquireCondition>使用「善後」被動擊殺持有「標記」的目標{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Disposition">
+		<Desc>「充能」不少於20層時，5%概率使所有骰子的威力+1</Desc>
+		<Prefix>冷靜的</Prefix>
+		<Postfix>撲殺</Postfix>
+		<AcquireCondition>在都市之星接待中，使用撲殺書頁擊殺敵人至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="MentalCrash">
+		<Desc>「充能」不少於20層時，6%概率使混亂傷害量+2</Desc>
+		<Prefix>紊亂的</Prefix>
+		<Postfix>精神</Postfix>
+		<AcquireCondition>承受精神之鞭書頁擲出最大值的攻擊至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Crasher">
+		<Desc>體力+3</Desc>
+		<Prefix>勝利的</Prefix>
+		<Postfix>鑰匙</Postfix>
+		<AcquireCondition>在都市之星接待中，使用大地強擊書頁同時擊殺{0}名敵人</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Meet">
+		<Desc>速度不低於5時，6%概率使傷害量+1、混亂傷害量+1</Desc>
+		<Prefix>苦澀的</Prefix>
+		<Postfix>重逢</Postfix>
+		<AcquireCondition>裝備殷紅迷霧的核心書頁或繼承其被動，擊殺R公司第二次接待中的繆{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Berserk">
+		<Desc>幕開始時存在點數不低於5的速度骰子時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>狂暴的</Prefix>
+		<Postfix>隊長</Postfix>
+		<AcquireCondition>使用狂暴之刃書頁的最後一顆骰子擊殺敵人{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BurnEmotion">
+		<Desc>攻擊「燒傷」不少於20層的目標時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>燃燒的</Prefix>
+		<Postfix>情感</Postfix>
+		<AcquireCondition>在邵的接待中獲得至少{0}層燒傷</AcquireCondition>
+	</GiftText>
+	<GiftText ID="IronRotus">
+		<Desc>攻擊「燒傷」不少於20層的目標時，4%概率使突刺骰子威力+1</Desc>
+		<Prefix>鐵</Prefix>
+		<Postfix>蓮花</Postfix>
+		<AcquireCondition>在邵的接待中，以戰鬥書頁刺中逆鱗{0}次後完成接待</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Advice">
+		<Desc>攻擊「燒傷」不少於20層的目標時，4%概率使打擊骰子威力+1</Desc>
+		<Prefix>由衷的</Prefix>
+		<Postfix>建言</Postfix>
+		<AcquireCondition>裝備米里斯的核心書頁，擊殺覺醒E.G.O的邵{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Chance">
+		<Desc>「概率變動者」被動能力發動時，5%概率使傷害量+4</Desc>
+		<Prefix>概率</Prefix>
+		<Postfix>變動者</Postfix>
+		<AcquireCondition>觸發堇紫淚滴核心書頁的概率變動者被動{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="PuppleTear">
+		<Desc>裝備堇紫淚滴核心書頁時，5%概率使傷害量+2、混亂傷害量+2</Desc>
+		<Prefix>堇紫</Prefix>
+		<Postfix>淚滴</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，使用堇紫淚滴的所有姿態進行戰鬥</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Experience">
+		<Desc>從第11幕起，7%概率使所有骰子的威力+1</Desc>
+		<Prefix>銘刻的</Prefix>
+		<Postfix>閱歷</Postfix>
+		<AcquireCondition>分別擊殺卡洛、尼可萊和堇紫淚滴各{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="CityChild">
+		<Desc>使用過崩潰異想體書頁時，5%概率使傷害量+1，混亂傷害量+2</Desc>
+		<Prefix>都市的</Prefix>
+		<Postfix>傳令員</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，使用由傳令員被動生成的指令書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="VeryStrong">
+		<Desc>攻擊「流血」不少於20層的目標時，4%概率使斬擊骰子威力+1</Desc>
+		<Prefix>非常強的</Prefix>
+		<Postfix>一流</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，對一名目標施加至少{0}層流血</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Night">
+		<Desc>5%概率使突刺傷害量+2，突刺混亂傷害量+1</Desc>
+		<Prefix>夜</Prefix>
+		<Postfix>錐</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，使用破綻瞄準被動破壞防禦骰子至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Future">
+		<Desc>上一幕棄置過書頁時，5%概率使混亂傷害量+2</Desc>
+		<Prefix>未來</Prefix>
+		<Postfix>人壽</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，觸發伊里納核心書頁的同意條款被動至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Horus">
+		<Desc>持有「守護」時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>荷魯斯之</Prefix>
+		<Postfix>眼</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，裝備瓦吉特的核心書頁並在一幕中獲得至少{0}層守護</AcquireCondition>
+	</GiftText>
+	<GiftText ID="OnePoint">
+		<Desc>上一幕處於「無法行動」狀態時，6%概率使傷害量+2</Desc>
+		<Prefix>一點</Prefix>
+		<Postfix>突破</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，使用一點突破書頁消耗等同於自身最大混亂抗性的混亂抗性</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Steampunk">
+		<Desc>目標的「煙氣」不少於10層時，5%概率使傷害量+1、混亂傷害量+1</Desc>
+		<Prefix>蒸汽</Prefix>
+		<Postfix>朋克</Postfix>
+		<AcquireCondition>在都市之星接待的一個舞臺中，對持有至少10層「煙氣」的目標一次性造成至少{0}點傷害</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Hana">
+		<Desc>幕開始時，若持有通過戰鬥書頁獲得的「強壯」「忍耐」「守護」或「混亂守護」，則本幕有5%概率使傷害量和混亂傷害量各+1</Desc>
+		<Prefix>하나協會的</Prefix>
+		<Postfix>部長</Postfix>
+		<AcquireCondition>在雜質接待的一個舞臺中，觸發美里奈核心書頁的하나為人人被動至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="CryBaby">
+		<Desc>自身持有「燒傷」時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>哭泣之</Prefix>
+		<Postfix>子</Postfix>
+		<AcquireCondition>繼承至少1個薩爾瓦多或尤娜的被動，擊殺菲利普{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="GearGod">
+		<Desc>目標的「煙氣」不少於10層時，5%概率使傷害量+2、混亂傷害量+2</Desc>
+		<Prefix>齒輪</Prefix>
+		<Postfix>教主</Postfix>
+		<AcquireCondition>裝備李偉、玉樹或史蒂芬其中一人的核心書頁或繼承其被動，擊殺艾琳{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Chef">
+		<Desc>攻擊「流血」不少於20層的目標時，5%概率使傷害量+3</Desc>
+		<Prefix>8大</Prefix>
+		<Postfix>主廚</Postfix>
+		<AcquireCondition>裝備皮埃爾的核心書頁或繼承其被動，擊殺格蕾塔{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Bremen">
+		<Desc>攻擊持有至少2種異常狀態的敵人時，6%概率使混亂傷害量+4</Desc>
+		<Prefix>不來梅</Prefix>
+		<Postfix>樂隊</Postfix>
+		<AcquireCondition>裝備喵嗚、姆姆或哼哼其中一人的核心書頁或繼承其被動，擊殺不來梅樂隊{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="EightCircus">
+		<Desc>1%概率使混亂傷害量+20</Desc>
+		<Prefix>8點檔</Prefix>
+		<Postfix>馬戲團</Postfix>
+		<AcquireCondition>裝備艾瑪的核心書頁或繼承其被動，擊殺奧斯瓦爾德{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="WolfTime">
+		<Desc>「毅力」被動能力發動後，本次接待期間，8%概率使傷害量+4</Desc>
+		<Prefix>狼之</Prefix>
+		<Postfix>時刻</Postfix>
+		<AcquireCondition>裝備小夜、楊或銀其中一人的核心書頁或繼承其被動，擊殺塔尼婭{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Puppeteer">
+		<Desc>存在持有「人偶師之線」效果的友方時，5%概率使受到的傷害量-1</Desc>
+		<Prefix>殘響樂團的</Prefix>
+		<Postfix>人偶師</Postfix>
+		<AcquireCondition>裝備人偶1或人偶2其中一人的核心書頁或繼承其被動，擊殺人偶師{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BloodNight">
+		<Desc>上一幕恢復過體力時，5%概率使傷害量+2</Desc>
+		<Prefix>血紅之</Prefix>
+		<Postfix>夜</Postfix>
+		<AcquireCondition>使用湯嗎麗的戰鬥書頁擊殺伊蓮娜{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Promise">
+		<Desc>存在持有「契約」效果的友方角色時，5%概率使傷害量+4</Desc>
+		<Prefix>昨日之</Prefix>
+		<Postfix>約</Postfix>
+		<AcquireCondition>裝備尼莫、巴達或瑪蒂娜其中一人的核心書頁或繼承其被動，擊殺普魯托{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BlueReverberation">
+		<Desc>「共鳴」被動能力發動時，10%概率使傷害量+2、混亂傷害量+2</Desc>
+		<Prefix>蒼藍</Prefix>
+		<Postfix>殘響</Postfix>
+		<AcquireCondition>擊殺阿爾加利亞{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="CryBaby2">
+		<Desc>攻擊「燒傷」不少於20層的目標時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>灼熱的</Prefix>
+		<Postfix>絕望</Postfix>
+		<AcquireCondition>擊殺扭曲的菲利普{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="GearGod2">
+		<Desc>自身「煙氣」不少於10層時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>齒輪的</Prefix>
+		<Postfix>施洗者</Postfix>
+		<AcquireCondition>擊殺扭曲的艾琳{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Chef2">
+		<Desc>攻擊「流血」不少於20層的目標時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>極致的</Prefix>
+		<Postfix>美味</Postfix>
+		<AcquireCondition>擊殺扭曲的格蕾塔{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Bremen2">
+		<Desc>攻擊持有至少2種異常狀態的敵人時，5%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>巔峰</Prefix>
+		<Postfix>合唱</Postfix>
+		<AcquireCondition>擊殺扭曲的不來梅{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="EightCircus2">
+		<Desc>攻擊型骰子擲出最大值時，7%概率使混亂傷害量+7</Desc>
+		<Prefix>CLIMAX</Prefix>
+		<Postfix>～！！！</Postfix>
+		<AcquireCondition>擊殺扭曲的奧斯瓦爾德{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="WolfTime2">
+		<Desc>「毅力」被動能力發動後，本次接待期間，6%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>漆黑的</Prefix>
+		<Postfix>強擊</Postfix>
+		<AcquireCondition>擊殺扭曲的塔尼婭{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Puppeteer2">
+		<Desc>存在持有「人偶師之線」效果的友方時，5%概率使防守型骰子威力+1</Desc>
+		<Prefix>拘束之</Prefix>
+		<Postfix>線</Postfix>
+		<AcquireCondition>擊殺扭曲的人偶師{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BloodNight2">
+		<Desc>上一幕恢復過體力時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>孤高的</Prefix>
+		<Postfix>血魔</Postfix>
+		<AcquireCondition>擊殺扭曲的伊蓮娜{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Promise2">
+		<Desc>存在持有「契約」效果的友方角色時，5%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>安息之</Prefix>
+		<Postfix>臂</Postfix>
+		<AcquireCondition>擊殺扭曲的普魯托{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="BlueReverberation2">
+		<Desc>「共鳴」被動能力發動時，10%概率使所有骰子的威力+1</Desc>
+		<Prefix>最後的</Prefix>
+		<Postfix>旋律</Postfix>
+		<AcquireCondition>擊殺扭曲的阿爾加利亞{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality1">
+		<Desc>持有焦化少女的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>灰燼的</Prefix>
+		<Postfix>貴人</Postfix>
+		<AcquireCondition>使用焦化少女的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality2">
+		<Desc>持有快樂泰迪的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>泰迪的</Prefix>
+		<Postfix>主人</Postfix>
+		<AcquireCondition>使用快樂泰迪的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality3">
+		<Desc>持有妖精慶典的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>妖精的</Prefix>
+		<Postfix>應急口糧</Postfix>
+		<AcquireCondition>使用妖精慶典的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality4">
+		<Desc>持有蜂后的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>蜂后的</Prefix>
+		<Postfix>忠臣</Postfix>
+		<AcquireCondition>使用蜂后的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality5">
+		<Desc>持有白雪公主的蘋果的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>白雪公主的</Prefix>
+		<Postfix>蘋果</Postfix>
+		<AcquireCondition>使用白雪公主的蘋果的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality6">
+		<Desc>持有被遺棄的殺人魔的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>殺人魔的</Prefix>
+		<Postfix>研究員</Postfix>
+		<AcquireCondition>使用被遺棄的殺人魔的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality7">
+		<Desc>持有全能為您幫的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>全能</Prefix>
+		<Postfix>為您幫！</Postfix>
+		<AcquireCondition>使用全能為您幫的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality8">
+		<Desc>持有歌唱機的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>音樂</Prefix>
+		<Postfix>成癮者</Postfix>
+		<AcquireCondition>使用歌唱機的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality9">
+		<Desc>持有亡蝶葬儀的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>哀悼與</Prefix>
+		<Postfix>安息</Postfix>
+		<AcquireCondition>使用亡蝶葬儀的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality10">
+		<Desc>持有魔彈射手的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>魔彈</Prefix>
+		<Postfix>射手</Postfix>
+		<AcquireCondition>使用魔彈射手的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality11">
+		<Desc>持有今日的羞色的異想體書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>害羞的</Prefix>
+		<Postfix>表情</Postfix>
+		<AcquireCondition>使用今日的羞色的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality12">
+		<Desc>持有紅舞鞋的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>鮮紅的</Prefix>
+		<Postfix>舞鞋</Postfix>
+		<AcquireCondition>使用紅舞鞋的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality13">
+		<Desc>持有蜘蛛蕾的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>蜘蛛蕾的</Prefix>
+		<Postfix>孩子們</Postfix>
+		<AcquireCondition>使用蜘蛛蕾的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality14">
+		<Desc>持有蕾蒂西婭的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>蕾蒂西婭的</Prefix>
+		<Postfix>禮物</Postfix>
+		<AcquireCondition>使用蕾蒂西婭的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality15">
+		<Desc>持有黑天鵝之夢的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>黑天鵝的</Prefix>
+		<Postfix>哥哥</Postfix>
+		<AcquireCondition>使用黑天鵝之夢的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality16">
+		<Desc>持有宇宙中的碎片的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>宇宙的</Prefix>
+		<Postfix>聲音</Postfix>
+		<AcquireCondition>使用宇宙中的碎片的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality17">
+		<Desc>持有銀河之子的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>銀河的</Prefix>
+		<Postfix>朋友</Postfix>
+		<AcquireCondition>使用銀河之子的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality18">
+		<Desc>持有銷魂棘樂的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>難以忍受的</Prefix>
+		<Postfix>快感</Postfix>
+		<AcquireCondition>使用銷魂棘樂的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality19">
+		<Desc>持有愛娜溫的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>綻放的</Prefix>
+		<Postfix>芬芳</Postfix>
+		<AcquireCondition>使用愛娜溫的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality20">
+		<Desc>持有寂靜樂團的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>寂靜</Prefix>
+		<Postfix>樂團</Postfix>
+		<AcquireCondition>使用寂靜樂團的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality21">
+		<Desc>持有憎惡皇后的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>憎惡的</Prefix>
+		<Postfix>皇后</Postfix>
+		<AcquireCondition>使用憎惡皇后的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality22">
+		<Desc>持有絕望騎士的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>絕望的</Prefix>
+		<Postfix>騎士</Postfix>
+		<AcquireCondition>使用絕望騎士的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality23">
+		<Desc>持有貪婪國王的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>貪婪的</Prefix>
+		<Postfix>國王</Postfix>
+		<AcquireCondition>使用貪婪國王的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality24">
+		<Desc>持有憤怒侍從的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>憤怒的</Prefix>
+		<Postfix>侍從</Postfix>
+		<AcquireCondition>使用憤怒侍從的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality25">
+		<Desc>持有虛無小丑的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>虛無的</Prefix>
+		<Postfix>小丑</Postfix>
+		<AcquireCondition>使用虛無小丑的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality26">
+		<Desc>持有小紅帽僱傭兵的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>小紅帽</Prefix>
+		<Postfix>僱傭兵</Postfix>
+		<AcquireCondition>使用小紅帽僱傭兵的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality27">
+		<Desc>持有又大又壞的狼的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>壞</Prefix>
+		<Postfix>狼</Postfix>
+		<AcquireCondition>使用又大又壞的狼的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality28">
+		<Desc>持有微笑的屍山的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>屍體的</Prefix>
+		<Postfix>山</Postfix>
+		<AcquireCondition>使用微笑的屍山的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality29">
+		<Desc>持有諾斯費拉圖的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>血魔的</Prefix>
+		<Postfix>記憶</Postfix>
+		<AcquireCondition>使用諾斯費拉圖的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality30">
+		<Desc>持有一無所有的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>Hello？</Prefix>
+		<Postfix>Good Bye</Postfix>
+		<AcquireCondition>使用一無所有的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality31">
+		<Desc>持有索求智慧的稻草人的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>智慧的</Prefix>
+		<Postfix>稻草人</Postfix>
+		<AcquireCondition>使用索求智慧的稻草人的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality32">
+		<Desc>持有心懷溫暖的樵夫的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>勇氣的</Prefix>
+		<Postfix>樵夫</Postfix>
+		<AcquireCondition>使用心懷溫暖的樵夫的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality33">
+		<Desc>持有回家的路與膽小的獅子的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>回家的</Prefix>
+		<Postfix>路</Postfix>
+		<AcquireCondition>使用回家的路與膽小的獅子的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality34">
+		<Desc>持有奧茲瑪的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>忘卻的</Prefix>
+		<Postfix>奧茲瑪</Postfix>
+		<AcquireCondition>使用奧茲瑪的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality35">
+		<Desc>持有說謊的大人的異想體書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>虛偽的</Prefix>
+		<Postfix>王座</Postfix>
+		<AcquireCondition>使用說謊的大人的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality36">
+		<Desc>持有大鳥的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>監視之</Prefix>
+		<Postfix>燈</Postfix>
+		<AcquireCondition>使用大鳥的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality37">
+		<Desc>持有懲戒鳥的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>懲戒之</Prefix>
+		<Postfix>翼</Postfix>
+		<AcquireCondition>使用懲戒鳥的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality38">
+		<Desc>持有審判鳥的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>審判之</Prefix>
+		<Postfix>天平</Postfix>
+		<AcquireCondition>使用審判鳥的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality39">
+		<Desc>持有終末鳥的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>終末</Prefix>
+		<Postfix>鳥</Postfix>
+		<AcquireCondition>使用終末鳥的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality40">
+		<Desc>持有終末鳥的異想體書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>黑森林的</Prefix>
+		<Postfix>守望者</Postfix>
+		<AcquireCondition>使用終末鳥的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality41">
+		<Desc>持有滲透天堂的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>滲透的</Prefix>
+		<Postfix>天堂</Postfix>
+		<AcquireCondition>使用滲透天堂的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality42">
+		<Desc>持有沉默的代價的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>沉默的</Prefix>
+		<Postfix>代價</Postfix>
+		<AcquireCondition>使用沉默的代價的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality43">
+		<Desc>持有藍星的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>藍星的</Prefix>
+		<Postfix>信徒</Postfix>
+		<AcquireCondition>使用藍星的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality44">
+		<Desc>持有白夜系列的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>狂熱的</Prefix>
+		<Postfix>信念</Postfix>
+		<AcquireCondition>使用白夜系列的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality45">
+		<Desc>持有白夜系列的異想體書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>白夜的</Prefix>
+		<Postfix>使徒</Postfix>
+		<AcquireCondition>使用白夜系列的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality46">
+		<Desc>持有血浴缸的異想體書頁時，5%概率使混亂傷害量+1</Desc>
+		<Prefix>血之</Prefix>
+		<Postfix>浴缸</Postfix>
+		<AcquireCondition>使用血浴缸的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality47">
+		<Desc>持有熱望之心的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>熱望的</Prefix>
+		<Postfix>心臟</Postfix>
+		<AcquireCondition>使用熱望之心的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality48">
+		<Desc>持有匹諾曹的異想體書頁時，5%概率使傷害量+1</Desc>
+		<Prefix>說謊的</Prefix>
+		<Postfix>匹諾曹</Postfix>
+		<AcquireCondition>使用匹諾曹的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality49">
+		<Desc>持有冰雪女皇的異想體書頁時，4%概率使防守型骰子威力+1</Desc>
+		<Prefix>寒冬的</Prefix>
+		<Postfix>親吻</Postfix>
+		<AcquireCondition>使用冰雪女皇的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+	<GiftText ID="Abnormality50">
+		<Desc>持有沉默少女的異想體書頁時，4%概率使攻擊型骰子威力+1</Desc>
+		<Prefix>沉默的</Prefix>
+		<Postfix>少女</Postfix>
+		<AcquireCondition>使用沉默少女的異想體書頁或E.G.O書頁至少{0}次</AcquireCondition>
+	</GiftText>
+  <GiftText ID="Librarian_Special_5">
+    <Desc/>
+    <Prefix>自然層的</Prefix>
+    <Postfix>指定司書</Postfix>
+    <AcquireCondition/>
+  </GiftText>
+  <GiftText ID="Librarian_Special_6">
+    <Desc/>
+    <Prefix>語言層的</Prefix>
+    <Postfix>指定司書</Postfix>
+    <AcquireCondition/>
+  </GiftText>
+  <GiftText ID="Librarian_Special_7">
+    <Desc/>
+    <Prefix>社會層的</Prefix>
+    <Postfix>指定司書</Postfix>
+    <AcquireCondition/>
+  </GiftText>
+  <GiftText ID="Librarian_Special_8">
+    <Desc/>
+    <Prefix>哲學層的</Prefix>
+    <Postfix>指定司書</Postfix>
+    <AcquireCondition/>
+  </GiftText>
+  <GiftText ID="Librarian_Special_9">
+    <Desc/>
+    <Prefix>宗教層的</Prefix>
+    <Postfix>指定司書</Postfix>
+    <AcquireCondition/>
+  </GiftText>
+  <GiftText ID="Librarian_5">
+    <Desc/>
+    <Prefix>自然層的</Prefix>
+    <Postfix>司書</Postfix>
+    <AcquireCondition>在自然層取得{0}次戰鬥勝利</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_6">
+    <Desc/>
+    <Prefix>語言層的</Prefix>
+    <Postfix>司書</Postfix>
+    <AcquireCondition>在語言層取得{0}次戰鬥勝利</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_7">
+    <Desc/>
+    <Prefix>社會層的</Prefix>
+    <Postfix>司書</Postfix>
+    <AcquireCondition>在社會層取得{0}次戰鬥勝利</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_8">
+    <Desc/>
+    <Prefix>哲學層的</Prefix>
+    <Postfix>司書</Postfix>
+    <AcquireCondition>在哲學層取得{0}次戰鬥勝利</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Librarian_9">
+    <Desc/>
+    <Prefix>宗教層的</Prefix>
+    <Postfix>司書</Postfix>
+    <AcquireCondition>在宗教層取得{0}次戰鬥勝利</AcquireCondition>
+  </GiftText>
+  <GiftText ID="Stepan">
+    <Desc>5%概率使遠程戰鬥書頁混亂傷害量+1</Desc>
+    <Prefix>膽小的</Prefix>
+    <Postfix>小雞</Postfix>
+    <AcquireCondition>使用句點事務所的遠程戰鬥書頁，在與近戰攻擊書頁的拼點中落敗{0}次（每張書頁最多計1次）</AcquireCondition>
+  </GiftText>
+</GiftTextRoot>

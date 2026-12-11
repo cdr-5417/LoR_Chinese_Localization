@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <BattleCardAbility ID="argaliaVibrateUp2">
+    <Desc>[命中] 目标的“震颤”增加2层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp3">
+    <Desc>[命中] 目标的“震颤”增加3层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateUp4">
+    <Desc>[命中] 目标的“震颤”增加4层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown1">
+    <Desc>[命中] 目标的“震颤”减少1层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaVibrateDown2">
+    <Desc>[命中] 目标的“震颤”减少2层</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="argaliaLoseDice">
+    <Desc>[拼点失败] 目标的“震颤”减少2层</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaLoseice2">
+    <Desc>[拼点失败] 目标的“震颤”增加2层</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="argaliaStrengthPl">
+    <Desc>[拼点失败] 下一幕获得3层“强壮”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="vibrateActivate">
+    <Desc>[使用时] 若自身速度等于目标的“震颤”层数，则本书页所有骰子的威力增加4点，并移除目标的“震颤”。</Desc>
+    <Desc/>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="argaliaDefense">
+    <Desc>幕结束时，若本书页至少剩余1颗反击骰子，则下一幕获得3层“强壮”。（不可叠加）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaDefenseDice">
+    <Desc>若这颗骰子未被使用，则下一幕获得3层“强壮”</Desc> <!-- empty -->
+  </BattleCardAbility>
+  
+</BattleCardAbilityDescRoot>

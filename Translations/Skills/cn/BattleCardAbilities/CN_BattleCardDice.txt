@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  
+  <!-- 기본적 -->
+  <BattleCardAbility ID="recoverHp1atk">
+    <Desc>[命中] 恢复1点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp2atk">
+    <Desc>[命中] 恢复2点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp3atk">
+    <Desc>[命中] 恢复3点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp4atk">
+    <Desc>[命中] 恢复4点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverHp6atk">
+    <Desc>[命中] 恢复6点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="galaxyEgoDice">
+    <Desc>[命中] 恢复等同于骰子初始点数的体力</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="recoverBreak3atk">
+    <Desc>[命中] 恢复3点混乱抗性</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="recoverBreak5atk">
+    <Desc>[命中] 恢复5点混乱抗性</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="vulnerable1atk">
+    <Desc>[命中] 下一幕对目标施加1层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable2atk">
+    <Desc>[命中] 下一幕对目标施加2层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable3atk">
+    <Desc>[命中] 下一幕对目标施加3层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable4atk">
+    <Desc>[命中] 下一幕对目标施加4层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable5atk">
+    <Desc>[命中] 下一幕对目标施加5层“易损”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="vulnerable2pw">
+    <Desc>[拼点胜利] 下一幕对目标施加2层“易损”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="bleeding1atk">
+    <Desc>[命中] 下一幕对目标施加1层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding2atk">
+    <Desc>[命中] 下一幕对目标施加2层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3atk">
+    <Desc>[命中] 下一幕对目标施加3层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding4atk">
+    <Desc>[命中] 下一幕对目标施加4层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding6atk">
+    <Desc>[命中] 下一幕对目标施加6层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3pw">
+    <Desc>[拼点胜利] 下一幕对目标施加3层“流血”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="bleeding2pw">
+    <Desc>[拼点胜利] 下一幕对目标施加2层“流血”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="pierre">
+    <Desc>[命中] 恢复等同于目标“流血”层数的体力</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="burn1atk">
+    <Desc>[命中] 对目标施加1层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn2atk">
+    <Desc>[命中] 对目标施加2层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn3atk">
+    <Desc>[命中] 对目标施加3层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn4atk">
+    <Desc>[命中] 对目标施加4层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn6atk">
+    <Desc>[命中] 对目标施加6层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn10atk">
+    <Desc>[命中] 对目标施加10层“烧伤”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="burn2pw">
+    <Desc>[拼点胜利] 对目标施加2层“烧伤”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1atk2times">
+    <Desc>[命中] 触发2次“对目标施加1层‘烧伤’”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burn1atk3times">
+    <Desc>[命中] 触发3次“对目标施加1层‘烧伤’”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="weak1atk">
+    <Desc>[命中] 下一幕对目标施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak2atk">
+    <Desc>[命中] 下一幕对目标施加2层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weak1pw">
+    <Desc>[拼点胜利] 下一幕对目标施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="disarm1atk">
+    <Desc>[命中] 下一幕对目标施加1层“解除武装”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm2atk">
+    <Desc>[命中] 下一幕对目标施加2层“解除武装”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="disarm3atk">
+    <Desc>[命中] 下一幕对目标施加3层“解除武装”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="binding1atk">
+    <Desc>[命中] 下一幕对目标施加1层“束缚”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding2atk">
+    <Desc>[命中] 下一幕对目标施加2层“束缚”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="binding3atk">
+    <Desc>[命中] 下一幕对目标施加3层“束缚”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="paralysis1atk">
+    <Desc>[命中] 下一幕对目标施加1层“麻痹”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis2atk">
+    <Desc>[命中] 下一幕对目标施加2层“麻痹”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis3atk">
+    <Desc>[命中] 下一幕对目标施加3层“麻痹”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="paralysis4atk">
+    <Desc>[命中] 下一幕对目标施加4层“麻痹”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="paralysis1pw">
+    <Desc>[拼点胜利] 下一幕对目标施加1层“麻痹”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="paralysis2pw">
+    <Desc>[拼点胜利] 下一幕对目标施加2层“麻痹”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="orchestraEgoDice3">
+    <Desc>[命中] 本幕对目标施加1层“虚弱”、1层“解除武装”</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="weakDisarmBinding1atk">
+    <Desc>[命中] 下一幕对目标施加1层“虚弱”、1层“解除武装”、1层“束缚”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="weakDisarmBinding2atk">
+    <Desc>[命中] 下一幕对目标施加2层“虚弱”、2层“解除武装”、2层“束缚”</Desc>
+  </BattleCardAbility>
+
+  <!-- 힘 -->
+  <BattleCardAbility ID="strength1atk">
+    <Desc>[命中] 下一幕获得1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2atk">
+    <Desc>[命中] 下一幕获得2层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="kaliAttackBuf">
+    <Desc>[命中] 下一幕获得3层“强壮”</Desc>
+  </BattleCardAbility>
+
+  <!-- 광역 버프 -->
+  <BattleCardAbility ID="ally2strength1atk">
+    <Desc>[命中] 下一幕对随机2名友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2recover3atk">
+    <Desc>[命中] 使随机2名友方恢复3点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2recover3atkfordef">
+    <Desc>[拼点胜利] 使随机2名友方恢复3点体力</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="argaliaBuf">
+    <Desc>[命中] 下一幕对全体友方施加1层“强壮”、1层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerryBuf">
+    <Desc>[命中] 下一幕对全体友方施加3层“强壮”</Desc>
+  </BattleCardAbility>
+
+  <!-- 빛 -->
+  <BattleCardAbility ID="energy1atk">
+    <Desc>[命中] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1pw">
+    <Desc>[拼点胜利] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+
+  <!-- 피해 -->
+  <BattleCardAbility ID="damage2atk">
+    <Desc>[命中] 对目标造成2点伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage3atk">
+    <Desc>[命中] 对目标造成3点伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="damage5atk">
+    <Desc>[命中] 对目标造成5点伤害</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="break2atk">
+    <Desc>[命中] 对目标造成2点混乱伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break3atk">
+    <Desc>[命中] 对目标造成3点混乱伤害</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="break5atk">
+    <Desc>[命中] 对目标造成5点混乱伤害</Desc>
+  </BattleCardAbility>
+
+  <!-- 현재 주사위 위력 -->
+  <BattleCardAbility ID="powerPerHand">
+    <Desc>手牌中每有1张书页，威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDownNext2pwTarget">
+    <Desc>[拼点胜利] 目标下一颗骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown2targetDfn">
+    <Desc>目标当前防守型骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3targetDfn">
+    <Desc>目标当前防守型骰子的威力-3</Desc>
+  </BattleCardAbility>
+
+
+  <!-- 원래 적 기믹용 -->
+  <BattleCardAbility ID="lovetownPower">
+    <Desc>单方面攻击时，威力+10</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="lovetownNextPower">
+    <Desc>[拼点失败] 下一颗骰子的威力+6</Desc>
+  </BattleCardAbility>
+
+  
+
+  <!-- shi -->
+  <BattleCardAbility ID="yujin">
+    <Desc>若骰子的初始点数不低于4且达到最大值，则威力+45</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1atkAndHp">
+    <Desc>[命中] 若体力不高于25%，则恢复1点光芒</Desc>
+  </BattleCardAbility>
+  
+
+  <!-- circus -->
+  <BattleCardAbility ID="strength1atkMostHp">
+    <Desc>[命中] 下一幕对体力最高的友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection2atkMostHp">
+    <Desc>[命中] 下一幕对体力最高的友方施加2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1atkAllFriend">
+    <Desc>[命中] 下一幕对全体友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+
+
+  <BattleCardAbility ID="powerUpDice4highlander">
+    <Desc>若处于“唯一”状态，则威力+4</Desc>
+  </BattleCardAbility>
+
+  <!-- 연기 -->
+  <BattleCardAbility ID="bleedingXsmoke">
+    <Desc>[命中] 对目标施加“流血”，施加层数等同于目标的（“烟气”层数×0.5）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleeding3smoke">
+    <Desc>[命中] 消耗2层“烟气”；下一幕对目标施加3层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufsSmoke">
+    <Desc>[命中] 若目标的“烟气”层数不少于7，则对目标施加2层“麻痹”、1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="debufsSmokeRemake">
+    <Desc>[命中] 若目标的“烟气”层数不少于4，则对目标施加2层“麻痹”、1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawSmoke">
+    <Desc>[命中] 若目标的“烟气”层数不少于3，则抽取2张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="light1smoke3atk">
+    <Desc>[命中] 恢复1点光芒，对目标施加3层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke2selfsmoke1atk">
+    <Desc>[命中] 对目标施加2层“烟气”，获得1层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smoke3atkparalysis3atkbytagetsmoke5">
+    <Desc>[命中] 对目标施加3层“烟气”；若目标的“烟气”层数不少于5，则下一幕对目标施加3层“麻痹”</Desc>
+  </BattleCardAbility>
+
+
+  <!-- 주사위 재사용 -->
+  <BattleCardAbility ID="repeat3">
+    <Desc>这颗骰子将投掷3次</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="repeat4">
+    <Desc>这颗骰子将投掷4次</Desc>
+  </BattleCardAbility>
+
+  <!-- 충전 -->
+  <BattleCardAbility ID="charge2pw">
+    <Desc>[拼点胜利] 获得2层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge2pl">
+    <Desc>[拼点失败] 获得1层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge1atk">
+    <Desc>[命中] 获得1层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="charge8atk">
+    <Desc>[命中] 获得8层“充能”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="badaCardRemake">
+    <Desc>[使用时] 消耗4层“充能”，使本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  
+  <!-- R 충전 -->
+  <BattleCardAbility ID="deerDice">
+    <Desc>[命中] 消耗3层“充能”，对目标造成8点混乱伤害</Desc>
+  </BattleCardAbility>
+  
+  <!-- 비나 -->
+  <BattleCardAbility ID="fairy1atk">
+    <Desc>[命中] 对目标施加1层“妖精”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy2atk">
+    <Desc>[命中] 对目标施加2层“妖精”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="fairy3atk">
+    <Desc>[命中] 对目标施加3层“妖精”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="forbidReuseDice">
+    <Desc>目标的当前骰子无法再次投掷。</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="forbidCardAtk">
+    <Desc>[命中] 下一幕，目标初始费用不低于4的书页费用增加2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sealTargetAtk">
+    <Desc>[命中] 下一幕封印目标的1颗速度骰子</Desc>
+  </BattleCardAbility>
+
+  <!-- 특수: 오케스트라 -->
+  <BattleCardAbility ID="orchestraEgoDice1">
+    <Desc>[命中] 下一幕使目标的光芒减少2点</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="orchestraEgoDice2">
+    <Desc>[命中] 下一幕将目标的速度固定为1</Desc>
+  </BattleCardAbility>
+
+</BattleCardAbilityDescRoot>

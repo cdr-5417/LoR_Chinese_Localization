@@ -1,0 +1,2165 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AbnormalityCardsRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Sephirah SephirahType="Malkuth">
+    <AbnormalityCard ID="ScorchedGirl_Walk">
+      <Abnormality>焦化少女</Abnormality>
+      <CardName>脚步</CardName>
+      <AbilityDesc>[全体友方]
+与攻击目标开始交战时，若自身体力不高于20%，则对目标造成等于自身体力上限30%的伤害（最多36点）、施加1-3层“烧伤”，随后自身死亡。</AbilityDesc>
+      <FlaborText>我正朝你走去。走向不久之后，也将如我一般化作灰烬的你。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">若我终将燃尽熄灭，那便一起走吧。</Dialogue>
+        <Dialogue ID="2">孤零零地死去，未免太凄凉了……这份心情，你一定能懂吧？</Dialogue>
+        <Dialogue ID="3">等着我。你终将化作灰烬，而我正朝你走去……</Dialogue>
+        <Dialogue ID="4">一步，一步……一点点烧成焦炭。</Dialogue>
+        <Dialogue ID="5">如今已烧得焦黑的我，还能做些什么呢？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ScorchedGirl_Atk">
+      <Abnormality>焦化少女</Abnormality>
+      <CardName>灰烬</CardName>
+      <AbilityDesc>[1名友方]
+被攻击命中时，对攻击者施加1-3层“烧伤”
+被攻击命中时，有40%的概率在下一幕获得“攻击命中时对目标施加1层‘烧伤’”的能力（不可叠加）</AbilityDesc>
+      <FlaborText>“那副烧焦的身躯，是那孩子破碎的希望；而仍在燃烧的烛火，则可视作她渴求爱意的执念。”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为了将世间一切明亮之物，尽数焚毁……</Dialogue>
+        <Dialogue ID="2">我很清楚，这副烧焦的身躯，再也回不到从前了。</Dialogue>
+        <Dialogue ID="3">化作灰烬固然可怕……可我不想熄灭这团火。</Dialogue>
+        <Dialogue ID="4">透过烛光，能感受到幸福呢。还有温暖……</Dialogue>
+        <Dialogue ID="5">也许总有一天，我也能化作灰烬，自由地随风飞舞。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ScorchedGirl_Ashes">
+      <Abnormality>焦化少女</Abnormality>
+      <CardName>火柴之光</CardName>
+      <AbilityDesc>[1名友方]
+选择异想体书页后，对接下来使用的2张书页施加“火柴之光”。（[出牌时立即触发]书页除外）
+每次使用带有“火柴之光”的书页时，此司书获得1层“火种”。
+带有“火柴之光”的书页根据“火种”层数强化。但“火种”不少于4层时，使用该书页有25%的概率受到伤害。</AbilityDesc>
+      <FlaborText>那就像颗不知何时会爆炸的定时炸弹。无论心情是好是坏，都很难从表面上看出来。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">一步……一步……一点点烧成焦炭。</Dialogue>
+        <Dialogue ID="2">擦亮下一根火柴，又会浮现出什么呢？</Dialogue>
+        <Dialogue ID="3">最后一根火柴熄灭时，你也会抛下我离开吧？</Dialogue>
+        <Dialogue ID="4">唯有这点火柴的光，才是我生命中唯一的希望……</Dialogue>
+        <Dialogue ID="5">听说流星滑落，是有人去了天国。那会是谁的星星呢……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HappyTeddyBear_Hug">
+      <Abnormality>快乐泰迪</Abnormality>
+      <CardName>怀念已久的拥抱</CardName>
+      <AbilityDesc>[1名友方]
+拼点胜利时，有20%的概率对目标造成等于骰子点数的混乱伤害
+与同一目标拼点的次数越多，概率越高。</AbilityDesc>
+      <FlaborText>泰迪正紧紧地抱着某人。泰迪最喜欢拥抱了。可情况有些不对劲。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">不来紧紧地抱抱我吗？心里会舒服很多的哦。</Dialogue>
+        <Dialogue ID="2">人们都喜欢拥抱，对吧？</Dialogue>
+        <Dialogue ID="3">快来体会这柔和又温暖的感觉吧。</Dialogue>
+        <Dialogue ID="4">没事的，不用怕。我只是紧紧地抱抱你而已。</Dialogue>
+        <Dialogue ID="5">累坏了吧？到我怀里来歇一歇吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HappyTeddyBear_Memory">
+      <Abnormality>快乐泰迪</Abnormality>
+      <CardName>幸福回忆</CardName>
+      <AbilityDesc>[1名友方]
+选中手牌中费用最高的1张书页；每使用1张与其相同的书页，这类书页的费用均-1（[出牌时立即触发]书页除外）</AbilityDesc>
+      <FlaborText>可是泰迪，再也不想和主人分开了。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为什么要离开我？我们明明那么要好……</Dialogue>
+        <Dialogue ID="2">不要走好不好。只要再紧紧抱我一次，你一定会改变主意的。</Dialogue>
+        <Dialogue ID="3">又一次说再见，好难过……</Dialogue>
+        <Dialogue ID="4">你都要丢下我走了，为什么还要说下次再见？</Dialogue>
+        <Dialogue ID="5">是因为我抱得太用力，才讨厌我的吗？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HappyTeddyBear_Lonely">
+      <Abnormality>快乐泰迪</Abnormality>
+      <CardName>示爱</CardName>
+      <AbilityDesc>[1名友方]
+拼点时，所有骰子的威力增加1-2
+单方面攻击时，所有骰子的威力减少1-2。</AbilityDesc>
+      <FlaborText>它的记忆，是从温暖的拥抱开始的。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">有你陪我玩真好，我现在好幸福。</Dialogue>
+        <Dialogue ID="2">你好温柔啊。我们再玩一次吧，好不好？</Dialogue>
+        <Dialogue ID="3">原来你这么想和我一起玩呀。我好感动……</Dialogue>
+        <Dialogue ID="4">过来吧。我会温柔地抱住你，让你感受爱的温暖。</Dialogue>
+        <Dialogue ID="5">没事的，不用怕。我只是紧紧地抱抱你而已呀。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="FairyCarnival_Care">
+      <Abnormality>妖精庆典</Abnormality>
+      <CardName>妖精的照料</CardName>
+      <AbilityDesc>[1名友方]
+接下来的3幕，每幕结束时恢复等于体力上限15%的体力（最多18点）
+效果持续期间，若被攻击命中至少3次，则失去25%的当前体力（最多30点），并移除此效果</AbilityDesc>
+      <FlaborText>妖精们守护着员工。只要得到照料，一切都会归于安宁平和。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">别再担心啦！我们会好好照料你的。</Dialogue>
+        <Dialogue ID="2">别害怕。我们是来保护你的。</Dialogue>
+        <Dialogue ID="3">无论在哪里，妖精不都是神圣的吗？你大可以自信一点哦。</Dialogue>
+        <Dialogue ID="4">乐于行善、热爱自然的你，理应得到我们的照料。</Dialogue>
+        <Dialogue ID="5">你是特别的。至于那些家伙，真该好好回顾人生，反省下自己。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="FairyCarnival_Gluttony">
+      <Abnormality>妖精庆典</Abnormality>
+      <CardName>贪食</CardName>
+      <AbilityDesc>[1名友方]
+若攻击目标本幕已受到过伤害，则命中时伤害量增加1-3点，并恢复2-5点体力。</AbilityDesc>
+      <FlaborText>妖精不过是群喜欢吃肉的怪物，所谓的“保护”，只是为了让肉保持新鲜。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">问我们为什么守在你身边？当然是为了保护你呀！</Dialogue>
+        <Dialogue ID="2">尽情享受妖精的照料吧。</Dialogue>
+        <Dialogue ID="3">像你这样善良的人，绝不能死在别人手里。</Dialogue>
+        <Dialogue ID="4">只要你不做坏事，我们就不会伤害你。</Dialogue>
+        <Dialogue ID="5">你是在怀疑我们吗？原来你起了坏心思啊……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="FairyCarnival_QueenAtk">
+      <Abnormality>妖精庆典</Abnormality>
+      <CardName>捕食</CardName>
+      <AbilityDesc>[1名友方]
+其他全体友方的体力减少10点
+自身恢复等于减少量总和的体力，并在本幕获得3层“强壮”、3层“迅捷”。</AbilityDesc>
+      <FlaborText>死者的内脏和眼球像是被什么吃掉了，残缺不全。而妖精们的嘴角，正沾着不知是谁的血肉。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">妖精的数量就这么减少了啊……但这也是没办法的事。</Dialogue>
+        <Dialogue ID="2">受伤后腐烂的肉可不好吃！</Dialogue>
+        <Dialogue ID="3">我们需要新鲜的肉。变质的肉可没什么营养。</Dialogue>
+        <Dialogue ID="4">得趁着还没变质，赶紧吃掉才行呢。</Dialogue>
+        <Dialogue ID="5">受了伤的肉，味道可不怎么样。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QueenBee_Funga">
+      <Abnormality>蜂后</Abnormality>
+      <CardName>孢子</CardName>
+      <AbilityDesc>[1名友方]
+被攻击命中时，对攻击者施加1-3层“烧伤”，并在下一幕对攻击者施加1-3层“流血”。</AbilityDesc>
+      <FlaborText>经证实，孢子中含有该个体的卵，会在有机体内孵化。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">工蜂死了，也只需再造出新的工蜂补上空缺便是……</Dialogue>
+        <Dialogue ID="2">为了王国的复兴……需要更多蜜蜂……</Dialogue>
+        <Dialogue ID="3">你知道那么多工蜂都消失到哪儿去了吗？</Dialogue>
+        <Dialogue ID="4">好好将这片晴空尽收眼底吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QueenBee_Bee">
+      <Abnormality>蜂后</Abnormality>
+      <CardName>工蜂</CardName>
+      <AbilityDesc>[1名友方]
+标记对自身造成伤害最多的目标。友方攻击该敌人时，造成的伤害量增加2-4点。</AbilityDesc>
+      <FlaborText>它们只会做两件事：向蜂后提供养分，以及扩充族群的数量。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我的工蜂们啊，是时候行动了。</Dialogue>
+        <Dialogue ID="2">翅膀、腿足、大颚……都给我动起来，赶在蜂蜜被夺走前。</Dialogue>
+        <Dialogue ID="3">再快些，动作再麻利些。一刻也耽误不得。</Dialogue>
+        <Dialogue ID="4">又有谁会记得那些为王国而死的蜜蜂呢……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QueenBee_Loyalty">
+      <Abnormality>蜂后</Abnormality>
+      <CardName>忠诚心</CardName>
+      <AbilityDesc>[1名友方]
+每受到5点伤害，下一幕全体友方获得1层“强壮”</AbilityDesc>
+      <FlaborText>蜜蜂的忠诚心是一种自然形成的本能。若是能找到激发这种本能的方式，或许能改变很多事吧。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">还不快为我献上更多蜂蜜。</Dialogue>
+        <Dialogue ID="2">我即是王国，王国即是我。为了王国，追随于我吧。</Dialogue>
+        <Dialogue ID="3">即便翅膀被撕裂，只要腿还在，便应当竭尽全力。</Dialogue>
+        <Dialogue ID="4">献出生命不过是句空话。唯有活下来，才能去守护。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SnowWhite_Vine">
+      <Abnormality>白雪公主的苹果</Abnormality>
+      <CardName>藤蔓</CardName>
+      <AbilityDesc>[1名友方]
+本舞台期间，每幕开始时对随机1名敌方施加6层“束缚”
+使用突刺骰子攻击该敌方时，威力增加1-2</AbilityDesc>
+      <FlaborText>某天，身上开始长出茎蔓。那些茎蔓和叶片早已干枯凋萎、毫无生气，却依旧肆意疯长着。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">苹果孤零零地待了很久。陪在它身旁的，唯有逐渐腐烂的尸骸……</Dialogue>
+        <Dialogue ID="2">干枯得簌簌作响的藤蔓，始终紧紧环抱着那颗苹果。</Dialogue>
+        <Dialogue ID="3">我能缠住那双脚吗？那双曾因我而获得祝福，随后离去的脚。</Dialogue>
+        <Dialogue ID="4">那些啃食过苹果的家伙，也像公主一样沉入了梦乡，却再也没能醒来，只是一点点腐烂。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SnowWhite_Thorn">
+      <Abnormality>白雪公主的苹果</Abnormality>
+      <CardName>荆棘屏障</CardName>
+      <AbilityDesc>[1名友方]
+被攻击命中时，对攻击者造成2-8点伤害，并施加1-3层“束缚”
+若单次施加3层“束缚”，则恢复与本书页效果对目标造成伤害等量的体力。</AbilityDesc>
+      <FlaborText>唯独那被白雪公主咬了一口便丢在泥地上的苹果，无法获得幸福。它怀着对公主的憎恨，忍受着孤独，只是等待着腐烂成泥、化作养料的那一天。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">被丢弃在无人之地的美丽苹果。美丽的苹果……</Dialogue>
+        <Dialogue ID="2">苹果到最后都没能化作养料，身边唯有不断腐烂的杂质。</Dialogue>
+        <Dialogue ID="3">唯独那丢在泥地上的苹果，无法获得幸福。</Dialogue>
+        <Dialogue ID="4">受了伤的胸口里，生出了长满棘刺的茎蔓。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SnowWhite_malice">
+      <Abnormality>白雪公主的苹果</Abnormality>
+      <CardName>恶意</CardName>
+      <AbilityDesc>[1名友方]
+本幕开始时，对全体敌方造成伤害，自身剩余体力越少，伤害量越高（最少5点，最多30点）</AbilityDesc>
+      <FlaborText>因着与生俱来的恶意，一切生命在绽放的瞬间便碎成粉末。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">生于愤怒与诅咒的我，却为他人带去了祝福。</Dialogue>
+        <Dialogue ID="2">毫无生机的茎蔓，仍在疯长。</Dialogue>
+        <Dialogue ID="3">吞咽着骇人的复仇心、对自身的愤恨与孤独……不断生长。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  <Sephirah SephirahType="Yesod">
+    <AbnormalityCard ID="ForsakenMurderer_Tie">
+      <Abnormality>被遗弃的杀人魔</Abnormality>
+      <CardName>受缚的愤怒</CardName>
+      <AbilityDesc>[1名友方]
+打击骰子的威力增加1-3，速度固定为1。</AbilityDesc>
+      <FlaborText>尽管全身都被拘束具牢牢捆住，他却比任何人都自由，这点束缚远不足以阻止他施暴。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">就算身体被绑住……我也比任何人都自由。</Dialogue>
+        <Dialogue ID="2">给我解开……凭什么把我绑起来！</Dialogue>
+        <Dialogue ID="3">别用那种眼神看我。最可怜的，明明是你们……</Dialogue>
+        <Dialogue ID="4">这破玩意根本困不住我！</Dialogue>
+        <Dialogue ID="5">就算我变成这副模样，你们也照样得怕我。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ForsakenMurderer_Metal">
+      <Abnormality>被遗弃的杀人魔</Abnormality>
+      <CardName>金属回响</CardName>
+      <AbilityDesc>[1名友方]
+以打击骰子每命中目标1次，下一幕对目标施加1层“束缚”、1层“麻痹”（群体攻击除外）</AbilityDesc>
+      <FlaborText>“脑袋……变成金属……脑子的褶皱……被磨平了……”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">脑子里回荡着声音。那是清脆、却又聒噪的金属声……</Dialogue>
+        <Dialogue ID="2">感觉脑袋正一点点变成冰冷的铁块。</Dialogue>
+        <Dialogue ID="3">我的头，真的在变成铁吗？</Dialogue>
+        <Dialogue ID="4">脑袋一撞上去，就会回荡起轻快的声响。</Dialogue>
+        <Dialogue ID="5">等脑袋变成了铁块，脑子里的褶皱也会消失不见吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ForsakenMurderer_Violence">
+      <Abnormality>被遗弃的杀人魔</Abnormality>
+      <CardName>暴力性</CardName>
+      <AbilityDesc>[1名友方]
+所有骰子的最小值-1，最大值+3。</AbilityDesc>
+      <FlaborText>但最可怜的，还是死在我这种家伙手里的你们。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">别以为把我绑起来就算完了……</Dialogue>
+        <Dialogue ID="2">…………</Dialogue>
+        <Dialogue ID="3">结束……开始。再次结束，又再次开始……</Dialogue>
+        <Dialogue ID="4">脑袋一撞上去，就会回荡起轻快的声响。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LittleHelper_Rest">
+      <Abnormality>全能为您帮</Abnormality>
+      <CardName>充能</CardName>
+      <AbilityDesc>[1名友方]
+若幕开始时光芒全满，则本幕获得1-2层“迅捷”，伤害量增加2-7点。</AbilityDesc>
+      <FlaborText>本该安装清洁工具的手脚，如今却装着锋利的切割器具。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">哔啵……哔……电量耗尽……</Dialogue>
+        <Dialogue ID="2">需要……充电……请接入附近的电源插座……</Dialogue>
+        <Dialogue ID="3">请关闭电源……助手机器人即将关机……</Dialogue>
+        <Dialogue ID="4">即将切换至充电状态。暂时无法接收指令。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LittleHelper_Pattern">
+      <Abnormality>全能为您帮</Abnormality>
+      <CardName>重复模式识别功能</CardName>
+      <AbilityDesc>[1名友方]
+拼点每胜利3次，恢复1点光芒；下一幕获得1-2层“迅捷”。</AbilityDesc>
+      <FlaborText>第一次被送到新家庭的那天，我把那人梦寐以求的礼物交给了他们。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">每次清扫结束，大家都会夸奖我！</Dialogue>
+        <Dialogue ID="2">在很大声地下达指令呢。那我就继续这么做啦。</Dialogue>
+        <Dialogue ID="3">哔啵～哔！模式积累完毕。</Dialogue>
+        <Dialogue ID="4">大家喜欢大喊着夸奖我。</Dialogue>
+        <Dialogue ID="5">助手机器人的学习能力，非常出色。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LittleHelper_Clean">
+      <Abnormality>全能为您帮</Abnormality>
+      <CardName>清扫</CardName>
+      <AbilityDesc>[1名友方]
+自身速度高于目标时，攻击型骰子的威力随速度差增加（速度每差1点威力+1，最多+3）</AbilityDesc>
+      <FlaborText>它会将心情不佳判定为周围环境脏乱，随即进入全面清扫模式。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我是能帮您做任何事的助手机器人！</Dialogue>
+        <Dialogue ID="2">请问您需要我做什么？任何事都能办到。</Dialogue>
+        <Dialogue ID="3">污染检测完毕。开始清扫作业。</Dialogue>
+        <Dialogue ID="4">哔哔哔～哔。发现污染目标！开始处理垃圾。</Dialogue>
+        <Dialogue ID="5">我会用各式工具为您效劳。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+	  <AbnormalityCard ID="SingingMachine_Music">
+		  <Abnormality>歌唱机</Abnormality>
+		  <CardName>音乐</CardName>
+		  <AbilityDesc>[所有角色]
+本次接待期间，所有角色的伤害量增加4-8点
+被攻击命中时，额外受到4-8点混乱伤害
+每当友方击杀敌方时，该名友方恢复15点体力和混乱抗性。</AbilityDesc>
+		  <FlaborText>那是……节奏。</FlaborText>
+		  <Dialogues>
+        <Dialogue ID="1">没有什么能比人化作的音乐更美妙了。</Dialogue>
+        <Dialogue ID="2">不想听听美妙的歌声吗？方法你不是早就知道嘛。</Dialogue>
+        <Dialogue ID="3">没关系，那位朋友一定也想成为一件好乐器。</Dialogue>
+        <Dialogue ID="4">每个人身上，都藏有音乐天赋。</Dialogue>
+        <Dialogue ID="5">有勇气的人啊，快到我身边来，和我一起吧。</Dialogue>
+		  </Dialogues>
+	  </AbnormalityCard>
+	  <AbnormalityCard ID="SingingMachine_Rhythm">
+		  <Abnormality>歌唱机</Abnormality>
+		  <CardName>节奏</CardName>
+		  <AbilityDesc>[1名友方]
+本次战斗中，每幕开始时获得1层“节奏”。持有“节奏”的角色每次攻击命中时，有25%的概率在下一幕对随机1名角色施加1层“节奏”。（“节奏”：获得1层“强壮”，受击时受到的混乱伤害量增加，持续1幕）</AbilityDesc>
+		  <FlaborText>可是，没有什么能像人那样，化作如此美妙的音乐啊。</FlaborText>
+		  <Dialogues>
+        <Dialogue ID="1">原来大家都想再听一次我的歌声啊。</Dialogue>
+        <Dialogue ID="2">形形色色的声音交融在一起，便成了音乐。</Dialogue>
+        <Dialogue ID="3">大家都争先恐后地想成为乐器……</Dialogue>
+        <Dialogue ID="4">若是所有人都献出自己，定能奏出愈发甘美的音色吧。</Dialogue>
+        <Dialogue ID="5">其他音乐，你再也听不进去了。</Dialogue>
+		  </Dialogues>
+	  </AbnormalityCard>
+    <AbnormalityCard ID="SingingMachine_Atk">
+      <Abnormality>歌唱机</Abnormality>
+      <CardName>音乐成瘾</CardName>
+      <AbilityDesc>[1名友方]
+攻击型骰子的威力增加1-3
+防守型骰子的点数固定为1。</AbilityDesc>
+      <FlaborText>艺术，本就是诞生于绝望与痛苦的恶魔馈赠。不要停止演奏，直至身躯碎成齑粉。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">其他音乐，现在都只是噪音了……</Dialogue>
+        <Dialogue ID="2">让我动起来吧……快用歌声照亮我的前路！</Dialogue>
+        <Dialogue ID="3">哈哈哈……哈……怎么办？我还能做些什么？哈哈……</Dialogue>
+        <Dialogue ID="4">倘若这旋律能够永恒，不灭的幸福就属于我了……</Dialogue>
+        <Dialogue ID="5">没错！就是这个……听啊，这激昂的曲调！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Butterfly_White">
+      <Abnormality>亡蝶葬仪</Abnormality>
+      <CardName>安息</CardName>
+      <AbilityDesc>[1名友方]
+攻击当前体力最低的敌方时，伤害量增加2-7点，混乱伤害量增加2-5点</AbilityDesc>
+      <FlaborText>人们曾相信，人死后会化作长着小小翅膀的美丽生灵。多么可笑又荒唐的故事。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">愿你得获永恒的安息……安然入眠吧。</Dialogue>
+        <Dialogue ID="2">人们曾相信，人死后会化作长着小翅膀的美丽生灵。</Dialogue>
+        <Dialogue ID="3">从那些折磨你的事物中解脱吧，我会帮你的。</Dialogue>
+        <Dialogue ID="4">他们大概都已回到安息之所了吧，得偿所愿，满心欢喜。</Dialogue>
+        <Dialogue ID="5">死亡再如何可怕，又怎会比现实更残酷？倒不如说是种自由吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Butterfly_Fly">
+      <Abnormality>亡蝶葬仪</Abnormality>
+      <CardName>哀悼</CardName>
+      <AbilityDesc>[1名友方]
+敌我双方处于异常状态的角色受到的伤害量增加2-4点
+若自身在幕开始时处于异常状态，则获得1-2层“强壮”。</AbilityDesc>
+      <FlaborText>据说，背负着巨大重担的哀悼者，是为救赎一切而来。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">可怜你们悲痛难抑……我唯有致以哀悼。</Dialogue>
+        <Dialogue ID="2">予逝者以悲痛，予生者以先行的哀悼。</Dialogue>
+        <Dialogue ID="3">眼泪这般华丽的悲伤，只会濡湿翅膀。</Dialogue>
+        <Dialogue ID="4">为使哀悼不掺染任何杂念，唯以虔诚肃穆之心。</Dialogue>
+        <Dialogue ID="5">这里竟连朵像样的、足以凭吊蝴蝶的花都不曾盛开啊。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Butterfly_Casket">
+      <Abnormality>亡蝶葬仪</Abnormality>
+      <CardName>棺</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中体力不高于50%的敌方时，封印目标1颗速度骰子（每幕最多2颗，群体攻击除外）</AbilityDesc>
+      <FlaborText>他背负的是棺，一口巨大的棺木，用以凭吊那些无处可去的员工。可要安抚那些无辜的牺牲者，仅凭这口棺还远远不够。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">一口棺木，用以凭吊那些只记得虚妄信念、彷徨而无处可去之人……</Dialogue>
+        <Dialogue ID="2">人死后会去往何方？</Dialogue>
+        <Dialogue ID="3">若想背负所有白白死去的蝴蝶，那份重量恐怕难以承受吧。</Dialogue>
+        <Dialogue ID="4">纵是那般巨大的棺木，要安抚无辜的牺牲者，也显得太过狭小。</Dialogue>
+        <Dialogue ID="5">只为有朝一日的长眠，鼓动着脆弱的翅膀。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Matan_Request">
+      <Abnormality>魔弹射手</Abnormality>
+      <CardName>委托</CardName>
+      <AbilityDesc>[1名友方]
+不存在存活的“委托目标”时，对首次被攻击命中的敌人施加“委托目标”效果。
+对“委托目标”造成的伤害量增加3-5点。
+此角色击杀“委托目标”时，将混乱抗性恢复至最大值，并获得2倍数量的委托目标之书。</AbilityDesc>
+      <FlaborText>循着恶魔的法则，子弹将贯穿你所期望之处，直至永远。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">有人称我为正义的猎人，也会有人称我为染血的射手。</Dialogue>
+        <Dialogue ID="2">子弹永远沿着水平线，笔直向前。</Dialogue>
+        <Dialogue ID="3">不过是随心所欲，顺着枪口指引的方向瞄准。</Dialogue>
+        <Dialogue ID="4">前行的子弹，想来既无善意，也无恶意。</Dialogue>
+        <Dialogue ID="5">也曾帮过身陷困境的人，也打倒过恶徒。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Matan_Seven">
+      <Abnormality>魔弹射手</Abnormality>
+      <CardName>第七发子弹</CardName>
+      <AbilityDesc>[1名友方]
+攻击型骰子的伤害量增加1-7点
+自身攻击型骰子拼点平局或失败时，对目标造成等于这颗骰子点数的伤害
+第7次使用近战或远程书页时，其目标将在包含友方的范围内随机选取。</AbilityDesc>
+      <FlaborText>恶魔开出了一份幼稚的契约：最后一发子弹，将会贯穿所爱之人的头颅。一听到这话，射手便找出了自己心爱的所有人，将他们一一射杀。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">最后一发子弹，将会贯穿所爱之人的头颅。</Dialogue>
+        <Dialogue ID="2">果然……和你说的一样，这颗魔法子弹能打中任何人。</Dialogue>
+        <Dialogue ID="3">子弹将贯穿你所期望之处，直至永远。</Dialogue>
+        <Dialogue ID="4">所谓的最后一发子弹，大概永远不会有了吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Matan_Flame">
+      <Abnormality>魔弹射手</Abnormality>
+      <CardName>黑焰</CardName>
+      <AbilityDesc>[1名友方]
+本舞台期间，将所有角色的“耐性”／“抵抗”抗性改为“脆弱”／“致命”
+每幕获得1-2层“迅捷”、2-4层“强壮”。</AbilityDesc>
+      <FlaborText>射手察觉到，不知何时，一直徘徊在身旁的恶魔已消失不见了。为什么呢？他这才明白，自己的灵魂从一开始便已坠入地狱。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">那家伙最终想要的，原来是绝望吗？</Dialogue>
+        <Dialogue ID="2">我的灵魂开始渐渐灼烧，最终坠入了地狱。</Dialogue>
+        <Dialogue ID="3">感到前方空无一物的瞬间，灵魂便会死去，永无止境地坠落。</Dialogue>
+        <Dialogue ID="4">这颗颓然的心，甚至无法熊熊燃尽，只能在刺骨的寒意中一点点灼烧下去。</Dialogue>
+        <Dialogue ID="5">绝望永远不会离去，它会始终徘徊在你身旁。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  <Sephirah SephirahType="Hod">
+    <AbnormalityCard ID="ShyLookToday_Face">
+      <Abnormality>今日的羞色</Abnormality>
+      <CardName>今日的神色</CardName>
+      <AbilityDesc>[1名友方]
+表情持续变化。
+骰子的威力随当前表情改变。（最小-2，最大+2）</AbilityDesc>
+      <FlaborText>某一天，又是个阳光明媚的日子。就像很久以前悉心晾晒衣物的那天一样，它晾起了自己的脸皮。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">只是因为害羞呢。我很容易害羞的……</Dialogue>
+        <Dialogue ID="2">悲伤的表情可不适合这座都市哦。</Dialogue>
+        <Dialogue ID="3">更清楚地展现自己……应该非常重要吧。</Dialogue>
+        <Dialogue ID="4">您知道该露出什么样的表情了吗？</Dialogue>
+        <Dialogue ID="5">请您也像我一样，露出灿烂的笑容吧。这并不是什么难事，对吧？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ShyLookToday_Shy">
+      <Abnormality>今日的羞色</Abnormality>
+      <CardName>保持社交距离</CardName>
+      <AbilityDesc>[1名友方]
+防御骰子的威力增加1-2点
+反震造成的混乱伤害增加2-7点。</AbilityDesc>
+      <FlaborText>若是有人试图窥探脸皮后面的面容，迄今为止的一切都将以不幸收场。脸皮后面是只属于它的空间，不去侵犯那里，是这座都市仅存的最后一丝体贴。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">请不要往这后面看。这是最起码的礼貌吧……</Dialogue>
+        <Dialogue ID="2">我们需要保持适当的距离，一段谁都不会感到不自在的距离。</Dialogue>
+        <Dialogue ID="3">我们之间的界线就划在这里了，请您至少不要越过这条线。</Dialogue>
+        <Dialogue ID="4">不要再靠近了。请不要越过我的界线……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ShyLookToday_Normalface">
+      <Abnormality>今日的羞色</Abnormality>
+      <CardName>害羞</CardName>
+      <AbilityDesc>[1名友方]
+使用书页时，书页中每有1颗防守型骰子，该书页防御骰子的威力+1。</AbilityDesc>
+      <FlaborText>无法展露表情，或许也是一种害羞吧。偶尔有难以掩饰的情感涌上心头时，就把脸遮起来吧。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">只是因为害羞呢。我很容易害羞的……</Dialogue>
+        <Dialogue ID="2">对不起。时间长了就会习惯的……</Dialogue>
+        <Dialogue ID="3">换个角度看，这或许也是为了保护我自己。</Dialogue>
+        <Dialogue ID="4">有时，难以言喻的感情会涌上心头。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="RedShoes_Kirakira">
+      <Abnormality>红舞鞋</Abnormality>
+      <CardName>闪亮</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，敌人各有50%的概率陷入“魅惑”。
+处于“魅惑”状态的敌人造成的伤害量增加2-4点，并攻击此角色。
+与处于“魅惑”状态的敌人拼点时，威力增加1-2点</AbilityDesc>
+      <FlaborText>舞鞋原本没有颜色。
+但很快，它就会被染红了。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">不觉得这抹红，红得耀眼吗？</Dialogue>
+        <Dialogue ID="2">只要除掉这个人……舞鞋就是你的了。</Dialogue>
+        <Dialogue ID="3">没关系，只要砍断脚踝，就能把舞鞋轻松脱下来了。</Dialogue>
+        <Dialogue ID="4">你难道不想成为这里最闪亮的人吗？</Dialogue>
+        <Dialogue ID="5">这份华丽，只该属于你。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="RedShoes_Desire">
+      <Abnormality>红舞鞋</Abnormality>
+      <CardName>执着</CardName>
+      <AbilityDesc>[所有角色]
+所有角色施加的“流血”层数翻倍。</AbilityDesc>
+      <FlaborText>我会碾碎你的双腿，让你永远无法起舞。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">最受瞩目的必须是我！</Dialogue>
+        <Dialogue ID="2">为了让这世上，只有我能跳出美丽的舞……</Dialogue>
+        <Dialogue ID="3">我会让你永远无法起舞。</Dialogue>
+        <Dialogue ID="4">只要废了那双腿，我就能成为主角了吗？</Dialogue>
+        <Dialogue ID="5">让我看看你的最后一支舞吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="RedShoes_Cut">
+      <Abnormality>红舞鞋</Abnormality>
+      <CardName>斧</CardName>
+      <AbilityDesc>[1名友方]
+斩击骰子的攻击未能命中时，受到2-5点混乱伤害（群体攻击除外）
+斩击骰子的威力增加1-3点。</AbilityDesc>
+      <FlaborText>不知何时，前辈已经穿上了那双舞鞋，笑得十分满足。可、可是有些奇怪。那根本不是笑，那是……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">把斧刃磨了又磨……好能一斧砍断。</Dialogue>
+        <Dialogue ID="2">把那些积攒的欲望……那些深藏又压抑的感情，都袒露出来吧……</Dialogue>
+        <Dialogue ID="3">血红色的斧头……还有比这更美的东西吗？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SpiderBud_Cocoon">
+      <Abnormality>蜘蛛蕾</Abnormality>
+      <CardName>茧</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中时，若骰子掷出最大值，则下一幕对目标施加1-2层“麻痹”、1-2层“束缚”、1-2层“易损”（群体攻击除外）</AbilityDesc>
+      <FlaborText>没有人敢前去收回那具被缠成茧的员工尸体。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">是哪个冒失的家伙踩了我的孩子？</Dialogue>
+        <Dialogue ID="2">谁也不知道呢。缠在茧里的猎物，其实并没有死。</Dialogue>
+        <Dialogue ID="3">蜘蛛的毒液十分特殊，不会让猎物立刻死去。</Dialogue>
+        <Dialogue ID="4">小心脚下。要是不小心踩到了，就小心头顶吧。</Dialogue>
+        <Dialogue ID="5">没有人敢去救他们。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SpiderBud_BabyAtk">
+      <Abnormality>蜘蛛蕾</Abnormality>
+      <CardName>进食</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中时，若目标处于混乱状态，则为全体友方恢复2-4点体力（群体攻击除外）</AbilityDesc>
+      <FlaborText>被缠成茧的员工彼得悬挂在收容室天花板上，应该会成为蜘蛛可爱孩子们的丰盛食粮吧。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">开心点吧，你能让我的孩子们获得幸福呢。</Dialogue>
+        <Dialogue ID="2">正在长身体的孩子们，总是饥肠辘辘的。</Dialogue>
+        <Dialogue ID="3">为了活下去，这也是没办法的事嘛。</Dialogue>
+        <Dialogue ID="4">食物充足了，我也就放心了呢。</Dialogue>
+        <Dialogue ID="5">来，有好吃的了……宝贝们，都过来吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SpiderBud_Dinner">
+      <Abnormality>蜘蛛蕾</Abnormality>
+      <CardName>警戒</CardName>
+      <AbilityDesc>[1名友方]
+拼点时，目标的骰子威力-1
+拼点胜利时，有50%的概率下一幕对目标施加1层“束缚”、1层“易损”。</AbilityDesc>
+      <FlaborText>为了给饥肠辘辘的孩子们寻找猎物，它的眼瞳在黑暗中也闪烁着光芒。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为了在黑暗中看清一切……</Dialogue>
+        <Dialogue ID="2">要是让猎物跑了可就伤脑筋了。</Dialogue>
+        <Dialogue ID="3">一刻也不能移开视线。谁知道我的宝贝们会出什么事……</Dialogue>
+        <Dialogue ID="4">这次，我一定会好好盯紧你……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      <AbnormalityCard ID="Laetitia_Present">
+      <Abnormality>蕾蒂西娅</Abnormality>
+      <CardName>惊喜礼物</CardName>
+      <AbilityDesc>[1名友方]
+对选中角色首次拼点的目标施加“礼物”。
+带有“礼物”的角色与选中角色以外的目标开始拼点时，“礼物”有40%的概率爆炸。
+爆炸时，对带有“礼物”的角色造成2-7点伤害，并在下一幕施加2层“流血”。
+带有“礼物”的角色死亡时，可以重新指定目标。</AbilityDesc>
+      <FlaborText>遇到喜欢的人，小家伙就会送上亲手制作的礼物。不过礼物里装的是什么，可是秘密哦！</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">拆开礼物，你肯定会吓一大跳的哦！</Dialogue>
+        <Dialogue ID="2">你问礼物里装的是什么？那是秘密哦！说出来就没意思啦。</Dialogue>
+        <Dialogue ID="3">这是我亲手做的礼物，希望你能收下！</Dialogue>
+        <Dialogue ID="4">啊……不小心把里面装的东西说漏嘴了。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Laetitia_HeartGift">
+      <Abnormality>蕾蒂西娅</Abnormality>
+      <CardName>好玩的恶作剧</CardName>
+      <AbilityDesc>[1名友方]
+书页的第1颗骰子必定掷出最小值或最大值；掷出最小值时，受到2-7点伤害。</AbilityDesc>
+      <FlaborText>小家伙下定决心啦！在让这里重新响起笑声之前，绝不离开！</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">陪我玩嘛！和我的朋友们一起开开心心地玩吧！</Dialogue>
+        <Dialogue ID="2">我的恶作剧怎么样？很好玩吧？对吧？看你这表情就知道啦！</Dialogue>
+        <Dialogue ID="3">听不见笑声……大家都一脸难过呢。</Dialogue>
+        <Dialogue ID="4">希望我的恶作剧能让大家笑出来！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Laetitia_Friend">
+      <Abnormality>蕾蒂西娅</Abnormality>
+      <CardName>朋友</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，将“朋友”藏在手中的1张书页里。（[出牌时立即触发]书页除外）（手中已存在“朋友”书页时不发动）
+藏有“朋友”的书页威力增加2-4。
+但若2幕内未使用该书页，则对司书造成2-7点伤害并销毁。</AbilityDesc>
+      <FlaborText>孩子不忍心丢下珍贵的朋友们，正伤心着，忽然想出了个绝妙的主意！</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我实在舍不得丢下珍贵的朋友嘛……所以，就想出了个绝妙的主意！</Dialogue>
+        <Dialogue ID="2">别担心～弄疼朋友的家伙都是坏人嘛。</Dialogue>
+        <Dialogue ID="3">朋友越多，这里就越热闹哦！</Dialogue>
+        <Dialogue ID="4">希望在这里也能交到好多朋友呀～</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+      <AbnormalityCard ID="BlackSwan_Feather">
+      <Abnormality>黑天鹅之梦</Abnormality>
+      <CardName>污秽</CardName>
+      <AbilityDesc>[1名友方]
+拼点胜利时，下一幕对全体敌方施加1层“束缚”、1层“易损”、1层“流血”、1层“麻痹”（最多2次）</AbilityDesc>
+      <FlaborText>伊利亚跪倒在地，终于也与众人一同，开始呕出所有人都在呕的东西。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">湖面泛起涟漪，仿佛有数十只白天鹅振翅飞向天际。</Dialogue>
+        <Dialogue ID="2">直面了现实。自腹中翻涌而上的东西，径直倾泻而下。</Dialogue>
+        <Dialogue ID="3">与众人一同，开始呕出所有人都在呕的东西。</Dialogue>
+        <Dialogue ID="4">像是要刺穿肺腑一般，随着呼吸一同喷涌而出。</Dialogue>
+        <Dialogue ID="5">呕出了混杂着鲜血与绿色的秽物。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BlackSwan_Umbrella">
+      <Abnormality>黑天鹅之梦</Abnormality>
+      <CardName>旧阳伞</CardName>
+      <AbilityDesc>[1名友方]
+速度增加2-3点
+被攻击命中时，有30%的概率免受本次伤害，并对攻击者反射等于该伤害量2倍的混乱伤害。</AbilityDesc>
+      <FlaborText>以为自己终会成为白天鹅的黑天鹅，曾想编织荨麻衣来解除诅咒。最终留下的，唯有生前珍爱的那把旧阳伞。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">做着白天鹅之梦的黑天鹅，一旦从睡梦中醒来，会发生什么呢？</Dialogue>
+        <Dialogue ID="2">我所剩的，唯有生前珍爱的阳伞，和这枚胸针。</Dialogue>
+        <Dialogue ID="3">阳光太过刺眼，我遮住了它。</Dialogue>
+        <Dialogue ID="4">我曾渴望做一场永不醒来的梦，可现实总是无比冷酷。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BlackSwan_Family">
+      <Abnormality>黑天鹅之梦</Abnormality>
+      <CardName>亲爱的家人</CardName>
+      <AbilityDesc>[1名友方]
+获得6层“荨麻衣”。幕开始时获得与“荨麻衣”层数等量的“守护”。幕结束时“荨麻衣”减少1层。</AbilityDesc>
+      <FlaborText>她开始寻找哥哥们。那些本该穿上荨麻衣、解除诅咒的家人。那些曾与她一同憧憬幸福的人。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">虽然没能继承到什么，但他们说，我们拥有名为“正直”与“勤勉”的宝石。</Dialogue>
+        <Dialogue ID="2">我一直相信……一定有能让所有人都幸福的方法。</Dialogue>
+        <Dialogue ID="3">相信着只要努力，一切都会好起来。</Dialogue>
+        <Dialogue ID="4">那些本该穿上荨麻织成的衣裳、重获自由的家人们……</Dialogue>
+        <Dialogue ID="5">我们曾一同做过幸福的梦。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  <Sephirah SephirahType="Netzach">
+    <AbnormalityCard ID="UniverseZogak_Echo">
+      <Abnormality>宇宙中的碎片</Abnormality>
+      <CardName>异界彼方的回声</CardName>
+      <AbilityDesc>[所有角色]
+对全体敌方造成5-10点混乱伤害，为全体友方恢复5-10点混乱抗性。</AbilityDesc>
+      <FlaborText>歌声浮现在眼前。它愈发绚烂，转瞬间便向你迫近。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">歌。唱。人类。歌。耳朵。听。</Dialogue>
+        <Dialogue ID="2">歌。精神。集中。瞬间。看见。存在。</Dialogue>
+        <Dialogue ID="3">眼睛。闭上。感觉。绚烂。到来。幸福。以上。</Dialogue>
+        <Dialogue ID="4">理解。完全。瞬间。知晓。我们的知识。意义。传达。</Dialogue>
+        <Dialogue ID="5">来。一起。唱。歌。顿悟。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="UniverseZogak_Tentacle">
+      <Abnormality>宇宙中的碎片</Abnormality>
+      <CardName>触手</CardName>
+      <AbilityDesc>[1名友方]
+突刺攻击每命中1次，目标的混乱抗性上限减少5%（最多50%，群体攻击除外）</AbilityDesc>
+      <FlaborText>一旦被它的触手贯穿，人们便再也不会对当下的生活抱有任何兴趣了。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">否定。攻击。来。帮助。给予。</Dialogue>
+        <Dialogue ID="2">我们的知识。只是。给予。传达。没有。</Dialogue>
+        <Dialogue ID="3">人类。攻击。我。保护。随之。攻击。</Dialogue>
+        <Dialogue ID="4">攻击。迅速。穿刺。</Dialogue>
+        <Dialogue ID="5">人类。攻击。灵魂。消失。没有。渴望。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="UniverseZogak_Sing">
+      <Abnormality>宇宙中的碎片</Abnormality>
+      <CardName>无法理解</CardName>
+      <AbilityDesc>[1名友方]
+单方面攻击命中时，有50%的概率下一幕对目标施加1层“虚弱”、1层“解除武装”
+攻击每命中1次，触发概率增加10%（每次交战最多触发3次，群体攻击除外）</AbilityDesc>
+      <FlaborText>总而言之，他终于成功踏入了“宇宙碎片”的领域。但很显然，他小小的大脑根本无法承受这一切。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">理解。你。一起。人类。我。</Dialogue>
+        <Dialogue ID="2">渴望。理解。我。你。学习。</Dialogue>
+        <Dialogue ID="3">我。说。话。你。理解。努力。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ChildofGalaxy_Tear">
+      <Abnormality>银河之子</Abnormality>
+      <CardName>泪水</CardName>
+      <AbilityDesc>[1名友方]
+所有骰子的威力+1；此角色死亡时，所有角色受到等于当前体力50%的伤害（最多60点）</AbilityDesc>
+      <FlaborText>耳畔传来那孩子的低语和呼吸声。紧接着，便是一片漆黑……就像是初次见到那孩子的夜晚……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">和我一起漫步在银河里吧。</Dialogue>
+        <Dialogue ID="2">你也变成鹅卵石吧，和我待在一起。</Dialogue>
+        <Dialogue ID="3">让我们回到从前吧，就像那天晚上一样。</Dialogue>
+        <Dialogue ID="4">能遇见你，我真的好开心。</Dialogue>
+        <Dialogue ID="5">要是我又哭了，请帮我擦擦眼泪。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ChildofGalaxy_Friend">
+      <Abnormality>银河之子</Abnormality>
+      <CardName>友谊之证</CardName>
+      <AbilityDesc>[全体友方]
+接下来的3幕，幕开始时为全体友方恢复等于各自体力上限10%的体力（最多恢复12点）</AbilityDesc>
+      <FlaborText>落在你掌心的鹅卵石闪烁着，摇曳着，挠得微微发痒，最后化作了一片宇宙。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">绝对不许弄丢，也不许交给别人哦。</Dialogue>
+        <Dialogue ID="2">这是我们成为朋友的纪念礼物，要好好珍惜哦。</Dialogue>
+        <Dialogue ID="3">只要你带着它，我就会一直在你身边。</Dialogue>
+        <Dialogue ID="4">你一定要一直陪在我身边，好吗？可不能忘记约定哦。</Dialogue>
+        <Dialogue ID="5">朋友要是受伤了……可是件很难过的事呀。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ChildofGalaxy_Token">
+      <Abnormality>银河之子</Abnormality>
+      <CardName>鹅卵石</CardName>
+      <AbilityDesc>[1名友方]
+每幕开始时，对手中的3张书页施加“鹅卵石”效果。（[出牌时立即触发]书页除外）
+使用带有“鹅卵石”效果的书页时，恢复3-7点体力。
+使用没有“鹅卵石”效果的书页时，体力减少1-3点。</AbilityDesc>
+      <FlaborText>你更喜欢那家伙吗？比喜欢我还多？我当然知道了。不管你去了哪里，我都一清二楚。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为什么要去找那个朋友……比起我，你更喜欢那家伙吗？</Dialogue>
+        <Dialogue ID="2">我这么珍惜你，你却一点都不珍惜我啊……</Dialogue>
+        <Dialogue ID="3">不管你去哪里，做什么……我一直都在看着哦。</Dialogue>
+        <Dialogue ID="4">要是不能一直陪在我身边，那我也不需要你了。</Dialogue>
+        <Dialogue ID="5">再见了。以后再也不要来找我了。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Porccubus_Thorn">
+      <Abnormality>销魂棘乐</Abnormality>
+      <CardName>棘刺</CardName>
+      <AbilityDesc>[1名友方]
+突刺骰子每次命中时，对目标施加1层“快感”。
+对“快感”不少于3层的目标造成2-7点伤害和混乱伤害，并移除目标身上的“快感”。（群体攻击除外）</AbilityDesc>
+      <FlaborText>起初，只要拿一根刺轻轻扎进皮肤就够了。可现在，必须发了疯似的把全身往刺上蹭，才能感受到最初那样的刺激。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">好呀，我会体贴地俯下身来～好让你抚摸我。</Dialogue>
+        <Dialogue ID="2">只有第一次会害怕，之后就不难啦。</Dialogue>
+        <Dialogue ID="3">到我身下来吧，我会让你从痛苦中解脱的。</Dialogue>
+        <Dialogue ID="4">只是品尝一下小小的天堂，也没什么不好吧？</Dialogue>
+        <Dialogue ID="5">不懂幸福的家伙才可怜呢～</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Porccubus_Boom">
+      <Abnormality>销魂棘乐</Abnormality>
+      <CardName>欢愉</CardName>
+      <AbilityDesc>[1名友方]
+所有骰子的威力+1，混乱抗性上限减少50%。</AbilityDesc>
+      <FlaborText>现在，该轮到我的脑袋爆炸了。那么，再见。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">若只是一味贪求难以承受的欢愉，最后难免崩溃。</Dialogue>
+        <Dialogue ID="2">我只是想送你们一份能笑死人的欢笑呀～</Dialogue>
+        <Dialogue ID="3">起初只用一根，之后就会越用越多。</Dialogue>
+        <Dialogue ID="4">很快，你就会幸福得脑袋都要爆炸了。</Dialogue>
+        <Dialogue ID="5">一旦尝过那份甜美，就再也停不下来了吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Porccubus_Happy">
+      <Abnormality>销魂棘乐</Abnormality>
+      <CardName>笑粉</CardName>
+      <AbilityDesc>[全体友方]
+被攻击命中时，若未陷入混乱状态，则恢复2-4点混乱抗性。</AbilityDesc>
+      <FlaborText>要是棘刺上落下的粉末为世人所知，恐怕所有人都会永远深陷在沉醉的泥沼之中。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我会用幸福填满你的脑袋。</Dialogue>
+        <Dialogue ID="2">憋着不笑可是会憋出病来的。不如尽情大笑一场，怎么样？</Dialogue>
+        <Dialogue ID="3">多笑笑就会变得幸福哦～不是都说爱笑的人有福气嘛？</Dialogue>
+        <Dialogue ID="4">要是所有人都一起欢笑，那里一定是个幸福的地方吧？</Dialogue>
+        <Dialogue ID="5">来，一起笑吧～把两边的嘴角狠狠往外撕开～</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Alriune_flower">
+      <Abnormality>爱娜温</Abnormality>
+      <CardName>花瓣</CardName>
+      <AbilityDesc>[1名友方]
+本舞台期间，每受到等于体力上限10%的伤害，便对全体敌方造成4-8点混乱伤害，并恢复5-10点体力。</AbilityDesc>
+      <FlaborText>我们都曾是一捧泥土，请莫要在此言说终末。你周身绽满繁花，宛如一封遗书，向我如此诉说。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">即便没有双眼，也能看见世间万物。</Dialogue>
+        <Dialogue ID="2">与一切尚在呼吸的生命一同，归于泥土吧。</Dialogue>
+        <Dialogue ID="3">这些花并不凋零，只管肆意地开个不停呢。</Dialogue>
+        <Dialogue ID="4">明明已有了裂痕……那缝隙间，却开出了可爱的花呢。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Alriune_Bush">
+      <Abnormality>爱娜温</Abnormality>
+      <CardName>秋之将暮</CardName>
+      <AbilityDesc>[1名友方]
+受击时，对攻击者施加1层“残香”。
+（“残香”：幕开始时受到与“残香”层数等量的混乱伤害，层数减半）</AbilityDesc>
+      <FlaborText>心怀归于泥土之愿，将与一切渴求生存的生命，同归坟墓。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">伴着彻骨寒意，我的赎罪已在急促的喘息中落下帷幕。</Dialogue>
+        <Dialogue ID="2">被遗弃在幽暗的森林中，任由身心日渐消磨。</Dialogue>
+        <Dialogue ID="3">既生于泥土，便渴望再归于泥土。</Dialogue>
+        <Dialogue ID="4">请不要以为，这便是你我的终局。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Alriune_Doll">
+      <Abnormality>爱娜温</Abnormality>
+      <CardName>春之诞生</CardName>
+      <AbilityDesc>[1名友方]
+每幕对1个随机目标施加“花瓣”。
+一幕内对该目标的攻击命中至少4次时，对所有角色造成3-7点混乱伤害，下一幕不会被指定为攻击目标。</AbilityDesc>
+      <FlaborText>永不凋零的花朵，正肆意地绽放着。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">你愿意替我实现这个心愿吗？</Dialogue>
+        <Dialogue ID="2">伴着不谢的繁花，我的绝望已在迷醉中拉开序幕。</Dialogue>
+        <Dialogue ID="3">一再犯下罪孽，又一再得到宽恕，这便是春天了吧。</Dialogue>
+        <Dialogue ID="4">我们不过是在世间短暂驻足的过客。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SilentOrchestra_Music">
+      <Abnormality>寂静乐团</Abnormality>
+      <CardName>循环往复的演奏</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为3的“循环往复的演奏”书页添加至手中，其效果为：[一次性] [使用时] 强制结束本幕。下一幕开始时，将体力和混乱抗性恢复至获得本书页那一幕的数值，光芒恢复至最大值。
+舞台开始时，将“循环往复的演奏”书页添加至书页组。</AbilityDesc>
+      <FlaborText>舞台永不落幕。而后，Da capo。再一次，Da capo al Fine。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">于破碎之中，奏响最美的乐章。</Dialogue>
+        <Dialogue ID="2">立于无曲之地的独奏者。于无声处，创造声响。</Dialogue>
+        <Dialogue ID="3">即便此刻，我停下双手，它也依旧会在你心中升腾绽放吧。</Dialogue>
+        <Dialogue ID="4">这目眩神迷的舞台，转眼便会再度搭起。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+ <AbnormalityCard ID="SilentOrchestra_Affect">
+      <Abnormality>寂静乐团</Abnormality>
+      <CardName>热烈的感动</CardName>
+      <AbilityDesc>[1名友方]
+本幕及下一幕，全体敌方选择攻击目标时不区分敌我，伤害量增加2-4点。</AbilityDesc>
+      <FlaborText>乐团的乐声愈发急促，将一切推向终末。待演奏者悉数到齐，那无人能够听见，却又人人都能听见的乐曲，便就此奏响。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">无人能够听见，却又人人都能听见的乐曲……</Dialogue>
+        <Dialogue ID="2">致那些伴着哽咽的乐章，重归席位的观众们。</Dialogue>
+        <Dialogue ID="3">旋律渗入音乐，音乐渗入人心。</Dialogue>
+        <Dialogue ID="4">莫要封闭自己，为这神妙的音乐睁开双眼吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SilentOrchestra_Finale">
+      <Abnormality>寂静乐团</Abnormality>
+      <CardName>Finale</CardName>
+      <AbilityDesc>[1名友方]
+本次接待期间，每使敌方陷入混乱状态，下一幕开始时全体敌方的光芒减少1-6点。</AbilityDesc>
+      <FlaborText>“音乐将贯穿你的一切。”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">音乐将贯穿你的一切。</Dialogue>
+        <Dialogue ID="2">若你尚能以双腿站立，便请不吝献上喝彩。</Dialogue>
+        <Dialogue ID="3">献上经久不息的掌声吧，好让指挥棒再度扬起。</Dialogue>
+        <Dialogue ID="4">唯余美妙的音色，独守空无一人的舞台。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  <Sephirah SephirahType="Keter">
+    <AbnormalityCard ID="Bloodbath_Blood">
+      <Abnormality>血浴缸</Abnormality>
+      <CardName>血</CardName>
+      <AbilityDesc>[1名友方]
+防守型骰子的威力增加1-2
+被攻击命中时，额外受到3-5点混乱伤害。</AbilityDesc>
+      <FlaborText>若是望向浴缸之中，那难以承受的忧郁便会骤然袭来。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">那人只是无法坦然面对悲伤的现实。</Dialogue>
+        <Dialogue ID="2">你能承受这深切的绝望吗？</Dialogue>
+        <Dialogue ID="3">快进来吧，踏入这可怖的血泊之中。</Dialogue>
+        <Dialogue ID="4">放下一切，闭上双眼，无止境地沉沦下去吧。</Dialogue>
+        <Dialogue ID="5">无论增加多少，这浴缸中的水也不会满溢而出。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Bloodbath_Scar">
+      <Abnormality>血浴缸</Abnormality>
+      <CardName>疤痕</CardName>
+      <AbilityDesc>[1名友方]
+受到的斩击伤害减少2-5点；被攻击命中时，有20%的概率免受本次伤害。</AbilityDesc>
+      <FlaborText>当我看见她被割断的手腕上那些支离破碎的伤口时，我想起了我们的红酒柜。那天，我开了最后剩下的那瓶酒。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">在手腕上划下伤口，需要莫大的意志与勇气。</Dialogue>
+        <Dialogue ID="2">别说这些人愚蠢。最怯懦的，明明是你。</Dialogue>
+        <Dialogue ID="3">疤痕虽是失败的痕迹，却也并非毫无价值。</Dialogue>
+        <Dialogue ID="4">请温柔地抚慰这满溢的痛楚吧。</Dialogue>
+        <Dialogue ID="5">伤口的深浅，取决于那一刻的心境与意志。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>  
+    <AbnormalityCard ID="Bloodbath_Hands">
+      <Abnormality>血浴缸</Abnormality>
+      <CardName>苍白之手</CardName>
+      <AbilityDesc>[1名友方]
+攻击同一目标每命中3次，额外造成3-10点混乱伤害（攻击其他目标时重置，群体攻击除外）</AbilityDesc>
+      <FlaborText>触到了冰冷僵硬的手。
+那是我们曾深爱之人的手。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">那些你曾爱过的，或许也是我们曾爱过的手，就在这里面。</Dialogue>
+        <Dialogue ID="2">这些渴望有人来握住的手，你愿意握住它们吗？</Dialogue>
+        <Dialogue ID="3">即便想抓住那些从指缝间悄然溜走的东西……</Dialogue>
+        <Dialogue ID="4">这些苦苦渴求救助的手，无人理会。</Dialogue>
+        <Dialogue ID="5">当时肯定抖得厉害，刀都快握不住了吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HeartofAspiration_Heart">
+      <Abnormality>热望之心</Abnormality>
+      <CardName>悸动</CardName>
+      <AbilityDesc>[全体友方]
+每幕结束时：若本幕未使用攻击型骰子造成伤害，则失去等于体力上限25%的体力（最多30点）；下一幕获得1-2层“强壮”</AbilityDesc>
+      <FlaborText>过度的热望招致了错误的亢奋。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">过度的热望，会招致错误的亢奋。</Dialogue>
+        <Dialogue ID="2">为何得到了那份力量，却仍无所求？</Dialogue>
+        <Dialogue ID="3">获得力量者，理应行与之相称之事。</Dialogue>
+        <Dialogue ID="4">没错，去感受心脏的剧烈跳动吧。</Dialogue>
+        <Dialogue ID="5">看来，我们迫切渴求的是同样的东西。那我就帮你一把吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HeartofAspiration_Doki">
+      <Abnormality>热望之心</Abnormality>
+      <CardName>热望</CardName>
+      <AbilityDesc>[1名友方]
+体力上限和当前体力增加15%
+速度增加1-2点。</AbilityDesc>
+      <FlaborText>仅在借用期间，心率会上升至约2倍以上，可以切身感受到体力与攻击力的增强。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">无止境地渴望吧，直至悸动予以回应。</Dialogue>
+        <Dialogue ID="2">你难道不想看看，这仿佛快要迸裂的一切，最终会如何收场吗？</Dialogue>
+        <Dialogue ID="3">为我们曾期望过的一切，赋予意义吧。</Dialogue>
+        <Dialogue ID="4">在这炽热的悸动中，与我同在吧。</Dialogue>
+        <Dialogue ID="5">你越是渴望，悸动便愈发急促。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="HeartofAspiration_Atk">
+      <Abnormality>热望之心</Abnormality>
+      <CardName>汹涌的搏动</CardName>
+      <AbilityDesc>[1名友方]
+此角色将在接下来的第3幕结束时死亡
+死亡前，每幕获得4层“强壮”、4层“忍耐”、4层“迅捷”、4层“守护”，所有混乱伤害抗性变为“抵抗”。</AbilityDesc>
+      <FlaborText>这是颗脱离了躯体，却未停止搏动的无主心脏。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">没错，试着感受心脏的剧烈跳动吧。</Dialogue>
+        <Dialogue ID="2">若只是一味渴望，终会膨胀到不堪承受，轰然迸裂。</Dialogue>
+        <Dialogue ID="3">在这炽热的悸动中，与我同在吧。</Dialogue>
+        <Dialogue ID="4">即便终有一日会迸裂，我也想看到最后。</Dialogue>
+        <Dialogue ID="5">你越是渴望，悸动便愈发急促。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Pinocchio_Learn">
+    <Abnormality>匹诺曹</Abnormality>
+    <CardName>学习</CardName>
+    <AbilityDesc>[1名友方]
+将1张费用为2的“学习”书页添加至手中，其效果为：拼点开始时，所有骰子替换为目标书页的骰子。舞台开始时，将“学习”书页添加至书页组。</AbilityDesc>
+    <FlaborText>这孩子只是擅长通过模仿他人来“学习”。可问题恰好就出在这里。</FlaborText>
+    <Dialogues>
+      <Dialogue ID="1">我今天也在努力学习哦。要给您演示一下吗？</Dialogue>
+      <Dialogue ID="2">人们教会了我如何说话。</Dialogue>
+      <Dialogue ID="3">我并不是学得快，只是照着样子做而已。</Dialogue>
+      <Dialogue ID="4">模仿他人并不难，因为不需要思考。</Dialogue>
+      <Dialogue ID="5">虽然我学了很多东西，却一直在原地踏步呢。</Dialogue>
+    </Dialogues>
+  </AbnormalityCard>
+  <AbnormalityCard ID="Pinocchio_Lie">
+    <Abnormality>匹诺曹</Abnormality>
+    <CardName>谎言</CardName>
+    <AbilityDesc>[1名友方]
+每幕开始时，初始费用不高于3的书页费用随机变化。</AbilityDesc>
+    <FlaborText>大家不都在说谎吗？为什么说谎不好呢？</FlaborText>
+    <Dialogues>
+      <Dialogue ID="1">人们总是喜欢说反话。</Dialogue>
+      <Dialogue ID="2">他们说，那不是为了自己。是为了大家才撒的谎……</Dialogue>
+      <Dialogue ID="3">啦啦啦……我也跟着大家，唱起了那首谎言之歌。</Dialogue>
+      <Dialogue ID="4">就像你们教我的那样，我倒着看这个世界。</Dialogue>
+      <Dialogue ID="5">明明每个人都在说谎，为什么还要说这不好呢？</Dialogue>
+    </Dialogues>
+  </AbnormalityCard>
+    <AbnormalityCard ID="Pinocchio_Curious">
+      <Abnormality>匹诺曹</Abnormality>
+      <CardName>好奇心</CardName>
+      <AbilityDesc>[1名友方]
+每幕开始时，将所有书页洗入牌堆，重新抽取4张书页。</AbilityDesc>
+      <FlaborText>我今天也在努力学习哦。要给您演示一下吗？</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我还有好多想知道的事，得多学些东西才行。</Dialogue>
+        <Dialogue ID="2">看得越多……学到的也就越多吗？</Dialogue>
+        <Dialogue ID="3">这个也好奇……那个也好奇……这又是什么呢？</Dialogue>
+        <Dialogue ID="4">我第一次见到这个……它从哪里来，又是怎么来的呢？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="TheSnowQueen_Sord">
+      <Abnormality>冰雪女皇</Abnormality>
+      <CardName>霜剑</CardName>
+      <AbilityDesc>[1名友方]
+拼点胜利时，有50%的概率下一幕对目标施加1-3层“束缚”
+攻击处于“束缚”状态的目标时，额外造成2-5点混乱伤害。</AbilityDesc>
+      <FlaborText>凛冽的寒冬森林里，独住着一位女皇。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">这柄剑的剑锋，唯有锋利与冰寒。</Dialogue>
+        <Dialogue ID="2">唯有温暖的春日，能将这柄剑消融殆尽吧。</Dialogue>
+        <Dialogue ID="3">笔直伸展的剑身，清楚自己应当指向何方。</Dialogue>
+        <Dialogue ID="4">若是哪天，暖意足以融化冰雪，这柄剑也会随之消融吧。</Dialogue>
+        <Dialogue ID="5">这柄武器贯穿心脏之时，人便会暂时忘却自我。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="TheSnowQueen_Chu">
+      <Abnormality>冰雪女皇</Abnormality>
+      <CardName>亲吻</CardName>
+      <AbilityDesc>[1名友方]
+使用一张书页拼点胜利至少2次时，对目标施加“冰之碎片”。
+幕结束时，受到至少3次“冰之碎片”的角色下一幕无法行动。</AbilityDesc>
+      <FlaborText>冰雪女皇的亲吻令他的心变得冰冷，冷到再也感知不到寒意。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">唯有知晓玫瑰芬芳之人，方能终结这一切。</Dialogue>
+        <Dialogue ID="2">想来，你也曾怀揣着一颗温暖的心吧。</Dialogue>
+        <Dialogue ID="3">逐渐忘却寒冷，遗失记忆，而到了最后……</Dialogue>
+        <Dialogue ID="4">冷到无法感知寒意的心脏，还有融化的可能吗？</Dialogue>
+        <Dialogue ID="5">唯有坚毅之人，能拯救被冰封的一切。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="TheSnowQueen_Snow">
+      <Abnormality>冰雪女皇</Abnormality>
+      <CardName>暴风雪</CardName>
+      <AbilityDesc>[1名友方]
+本幕使除自身外所有角色陷入无法行动状态；下一幕对全体敌方施加6层“束缚”。</AbilityDesc>
+      <FlaborText>玫瑰盛放，冰雪宫殿轰然崩塌。再无人记得沉睡于彼处的她。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">无人知晓我正沉睡于此处吧。</Dialogue>
+        <Dialogue ID="2">倘若这片冰雪消融，我也会渐渐被人遗忘吧。</Dialogue>
+        <Dialogue ID="3">究竟是我的城堡正在消融，还是温暖的春日已然迫近……</Dialogue>
+        <Dialogue ID="4">玫瑰盛放，正宣告着春日的到来。</Dialogue>
+        <Dialogue ID="5">想来，那人也不愿再忍受严寒了吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QuietKid_Hammer">
+      <Abnormality>沉默少女</Abnormality>
+      <CardName>钉与锤</CardName>
+      <AbilityDesc>[1名友方]
+突刺骰子攻击命中时，对目标施加1层“钉”。（群体攻击除外）
+持有“钉”的角色受到打击攻击时，受到自身“钉”的层数×5的伤害，并移除“钉”。</AbilityDesc>
+      <FlaborText>钉子钉入、锤子砸下的瞬间，心中的裂痕不断扩大，直至整颗心支离破碎。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">你的心中，是否也有一道能钉入钉子的裂隙？</Dialogue>
+        <Dialogue ID="2">钉子一旦钉入裂隙，那道裂痕便会成倍扩大。</Dialogue>
+        <Dialogue ID="3">心中的郁结，本该及时化解。</Dialogue>
+        <Dialogue ID="4">心一旦出现裂痕，便再也无法复原了。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QuietKid_Eyeshine">
+      <Abnormality>沉默少女</Abnormality>
+      <CardName>眼神</CardName>
+      <AbilityDesc>[1名友方]
+造成的伤害量翻倍，受到的伤害量翻倍。</AbilityDesc>
+      <FlaborText>少女一言不发，只是用那双深邃的眼眸，静静看穿人心。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">……</Dialogue>
+        <Dialogue ID="2">…………</Dialogue>
+        <Dialogue ID="3">………………</Dialogue>
+        <Dialogue ID="4">你到底在害怕什么，怕得抖成这样？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QuietKid_Guilty">
+      <Abnormality>沉默少女</Abnormality>
+      <CardName>罪恶感</CardName>
+      <AbilityDesc>[1名友方]
+受到的混乱伤害减少1-3点
+受到攻击伤害时，对攻击者造成等量的混乱伤害。</AbilityDesc>
+      <FlaborText>但若是遇到心怀罪恶感，或是看上去充满恐惧的人，她便会拿出藏在身后的钉与锤。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">到现在都还背负着痛苦的回忆活着啊……可怜的家伙。</Dialogue>
+        <Dialogue ID="2">别把责任推卸给他人。痛苦应当独自背负。</Dialogue>
+        <Dialogue ID="3">你只是一直忙着逃跑而已，不是吗？</Dialogue>
+        <Dialogue ID="4">你呀，看上去……很不安呢？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="Tiphereth">
+    <AbnormalityCard ID="QueenOfHatred_Laser">
+      <Abnormality>憎恶皇后</Abnormality>
+      <CardName>爱</CardName>
+      <AbilityDesc>[1名友方]
+每次使用攻击型骰子拼点胜利，为随机1名友方恢复3-5点体力
+每次使用防守型骰子拼点胜利，为随机1名友方恢复2-4点混乱抗性。</AbilityDesc>
+      <FlaborText>以爱与正义之名～闪亮登场！</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">别担心！有我在，你们就安全啦！</Dialogue>
+        <Dialogue ID="2">交给我吧！我会好好保护你们的。</Dialogue>
+        <Dialogue ID="3">真正的魔法少女，无论面对什么都不会逃跑！</Dialogue>
+        <Dialogue ID="4">要是出了什么事，一定要马上告诉我哦？我可以帮忙的。</Dialogue>
+        <Dialogue ID="5">呐，万一遇到危险，就叫我吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QueenOfHatred_Gun">
+      <Abnormality>憎恶皇后</Abnormality>
+      <CardName>正义</CardName>
+      <AbilityDesc>[1名友方]
+将上一幕对友方造成伤害最多的敌人标记为“坏蛋”。
+攻击带有“坏蛋”标记的敌人时，造成的伤害量增加3-5点。</AbilityDesc>
+      <FlaborText>既然我站在善的一方，那就必须要有恶的存在。要是没有坏蛋的角色，我也就不存在了。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">坏蛋终于出现了！大家千万小心。</Dialogue>
+        <Dialogue ID="2">没关系，坏蛋就交给我来打倒吧！</Dialogue>
+        <Dialogue ID="3">以爱与正义之名，闪亮登场～！</Dialogue>
+        <Dialogue ID="4">对扰乱社会的邪恶，必须降下相应的制裁。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="QueenOfHatred_Snake">
+      <Abnormality>憎恶皇后</Abnormality>
+      <CardName>憎恶</CardName>
+      <AbilityDesc>[1名友方]
+每次拼点失败，受到2-4点混乱伤害；下一幕获得1层“强壮”（每幕最多2层）
+若本幕拼点失败3次，则手牌中费用最高的书页费用-1（每幕限1次）</AbilityDesc>
+      <FlaborText>曾决意要爱这世间的一切，可最后留下的，只有一颗逐渐破碎的心。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为什么大家都那么幸福？这样，我不就没有存在的理由了吗……</Dialogue>
+        <Dialogue ID="2">我是被选中的。要是没有我，谁来守护这个世界？</Dialogue>
+        <Dialogue ID="3">到头来，我也没能守住……</Dialogue>
+        <Dialogue ID="4">我讨厌和平的世界……那就好像……就好像不再需要我了……</Dialogue>
+        <Dialogue ID="5">我有资格成为大家的英雄。我就是为此而生的……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="KnightOfDespair_Gaho">
+      <Abnormality>绝望骑士</Abnormality>
+      <CardName>加护</CardName>
+      <AbilityDesc>[1名友方]
+若上一幕受到过攻击伤害，则本幕将受到伤害最多的属性的对应抗性改为“耐性”
+（伤害抗性和混乱伤害抗性分别计算）</AbilityDesc>
+      <FlaborText>那份渴望守护的心，似乎仍一如往昔。即便如今身陷囚笼，她也依旧执着于守护他人，从不停歇。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">所剩的，唯有那点饱经磨损、卑微可怜的骑士骄傲。</Dialogue>
+        <Dialogue ID="2">要是能再给我一次守护的机会……</Dialogue>
+        <Dialogue ID="3">别担心。这次，我定会护你周全。</Dialogue>
+        <Dialogue ID="4">让你能安心入眠……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="KnightOfDespair_Sword">
+      <Abnormality>绝望骑士</Abnormality>
+      <CardName>泪锋之剑</CardName>
+      <AbilityDesc>[1名友方]
+突刺攻击命中时，若骰子掷出最大值，则额外造成等于目标体力上限10%的伤害（最多12点，群体攻击除外）</AbilityDesc>
+      <FlaborText>一旦正义再度化为背叛，数十柄利刃便将失去方向，漫无目的地游荡。剑锋最终所指的，将是那些她未能守护的人。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">以泪水与绝望锻成的这柄剑，剑锋所向始终分明。</Dialogue>
+        <Dialogue ID="2">我曾对着这柄以绝望为砺石、以泪水打磨的利剑立下誓言。</Dialogue>
+        <Dialogue ID="3">不择手段乃是禁忌。但同样，也绝不能心慈手软……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="KnightOfDespair_Despair">
+      <Abnormality>绝望骑士</Abnormality>
+      <CardName>绝望</CardName>
+      <AbilityDesc>[全体友方]
+司书死亡时，下一幕对其他全体友方施加1-3层“强壮”、1-3层“迅捷”，并对全体敌方施加2层“易损”。</AbilityDesc>
+      <FlaborText>悲伤莫不如是，分担的人越多，那份痛楚便也逐渐淡去了吧。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">绝望层层堆积，再也盛装不下，自眼与心中满溢而出……</Dialogue>
+        <Dialogue ID="2">这绝望……于我又有何意义？</Dialogue>
+        <Dialogue ID="3">为何我总要一再失去……为何……</Dialogue>
+        <Dialogue ID="4">无尽的绝望，再度盈满胸膛……</Dialogue>
+        <Dialogue ID="5">分明立誓要守护到底，却又这样失去了……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Greed_Break">
+      <Abnormality>贪婪国王</Abnormality>
+      <CardName>无节制</CardName>
+      <AbilityDesc>[1名友方]
+若第1颗骰子拼点胜利，则有25%的概率摧毁敌方剩余的所有骰子。</AbilityDesc>
+      <FlaborText>最初的欲望之种，源于对幸福的纯粹渴求。那颗起初小小的种子，因不知满足而日渐膨胀，逐渐变得坚硬。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">脑海中回荡着那被贪婪浸染的念头——必须去追逐幸福。</Dialogue>
+        <Dialogue ID="2">花就在眼前，贪求花蜜又有什么错？</Dialogue>
+        <Dialogue ID="3">起初所求的，想来只是纯粹的幸福。</Dialogue>
+        <Dialogue ID="4">那颗贪求幸福的心，至今也未曾改变吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Greed_Protect">
+      <Abnormality>贪婪国王</Abnormality>
+      <CardName>幸福之路</CardName>
+      <AbilityDesc>[1名友方]
+拼点每胜利1次，下一幕获得1层“忍耐”（最多3层）</AbilityDesc>
+      <FlaborText>幸福化作执着，执着化作贪婪，而贪婪永远凝固，化作金色的琥珀。最初的那份幸福，仍带着微笑封存其中。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">终于，那曾经纯粹的渴求化作金色的琥珀，彻底凝固。</Dialogue>
+        <Dialogue ID="2">这份贪婪，将永远绽放华美的光彩吧。</Dialogue>
+        <Dialogue ID="3">如此耀眼之物，又有什么理由不去渴求呢？</Dialogue>
+        <Dialogue ID="4">要祈愿众人的幸福，我自己也必须幸福……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Greed_Eat">
+      <Abnormality>贪婪国王</Abnormality>
+      <CardName>贪婪</CardName>
+      <AbilityDesc>[1名友方]
+拼点判定时，若骰子点数不低于对方点数+4，则额外造成3-7点伤害，并恢复2-5点体力（对自身和拼点目标均适用）</AbilityDesc>
+      <FlaborText>不再是魔法少女的魔法少女，吞下了太多东西。地位、金钱、名誉，以及其余种种欢愉。待她环顾四周，才发现自己早已将一切吞噬殆尽。如今，只余下源自本能的贪婪。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">宝石让饥饿的欲望愈发高涨。</Dialogue>
+        <Dialogue ID="2">可是，欲望却渴求着永恒。渴望着深不见底的永恒。</Dialogue>
+        <Dialogue ID="3">无论装进多少，那只篮子也永远不会有装满的一天吧。</Dialogue>
+        <Dialogue ID="4">四周已然一无所剩，唯有源自本能的贪婪充斥其间。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Angry_Angry">
+      <Abnormality>愤怒侍从</Abnormality>
+      <CardName>愤怒</CardName>
+      <AbilityDesc>[1名友方]
+选中的角色进入“愤怒”状态。
+处于“愤怒”状态的角色无法操纵，将不分敌我地攻击随机目标。
+此外，每幕获得2层“强壮”，恢复2点光芒，额外抽取2张书页。</AbilityDesc>
+      <FlaborText>侍从背弃了信念，天真地交出真心，最终既遭到背叛，也沦为了背叛者。如今的她，正被对自己的愤怒吞噬。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">唔唔唔！！！</Dialogue>
+        <Dialogue ID="2">唔唔唔……啊啊啊！！！</Dialogue>
+        <Dialogue ID="3">啊啊啊啊！！！！！</Dialogue>
+        <Dialogue ID="4">异界的罪人们！！！你们这群邪恶的化身！！！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Angry_Friend">
+      <Abnormality>愤怒侍从</Abnormality>
+      <CardName>挚友</CardName>
+      <AbilityDesc>[1名友方]
+不存在存活的“挚友”时，对首次被攻击命中的敌人施加“挚友”。此角色击杀持有“挚友”的敌人时，所有司书分别恢复3点光芒、10点体力和10点混乱抗性。</AbilityDesc>
+      <FlaborText>愤怒侍从比任何人都更看重正义与均衡，却与身为敌人的隐者分享知识，暗中成了朋友。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">呼唤我吧……呼唤我的名字吧……</Dialogue>
+        <Dialogue ID="2">朋友……我的朋友……彼此需要的朋友……</Dialogue>
+        <Dialogue ID="3">我们……我们真的是朋友，对吧？</Dialogue>
+        <Dialogue ID="4">比什么都珍贵的缘分，怎会走到如此境地……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Angry_Poison">
+      <Abnormality>愤怒侍从</Abnormality>
+      <CardName>毒液</CardName>
+      <AbilityDesc>[所有敌方角色]
+对所有敌方角色施加5层“腐蚀”。持有“腐蚀”期间，所有敌方角色获得与“腐蚀”层数等量的“束缚”。
+（“腐蚀”：幕结束时受到与当前层数等量的伤害，层数减少1。受击时额外受到与层数等量的物理和混乱伤害。）</AbilityDesc>
+      <FlaborText>终于到了他们相见的那天，隐者却带来大批手下，将侍从的世界彻底摧毁。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">均衡崩塌，正义消散……</Dialogue>
+        <Dialogue ID="2">所以我败了，被深爱的挚友击溃了。</Dialogue>
+        <Dialogue ID="3">利用和被利用。这就是我们。</Dialogue>
+        <Dialogue ID="4">从前也有过这样的事……为了她，不惜推翻一切……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NihilClown_Card">
+      <Abnormality>虚无小丑</Abnormality>
+      <CardName>魔法少女</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，在手中费用低于4的书页中，对费用最高的1张书页施加“魔法少女标记”。
+使用带有“魔法少女标记”的书页拼点失败4次时，本次接待期间，幕开始时获得5层“守护”，不会被施加异常状态；受击时，下一幕对目标施加1层“腐蚀”和1层“易损”。（每幕最多2次）</AbilityDesc>
+      <FlaborText>小丑重走了所有人都曾走过的路，而那条路的尽头总是它自己。究竟是她们聚在一起成了它，还是它变得像她们一样，小丑已无从得知。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">是你们造就了我，还是我造就了你们？</Dialogue>
+        <Dialogue ID="2">我像所有人，而所有人聚在一起，又与我相似。</Dialogue>
+        <Dialogue ID="3">慢慢重走了一遍。你们曾走过的路。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NihilClown_Nihil">
+      <Abnormality>虚无小丑</Abnormality>
+      <CardName>空虚</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为3的“空虚”书页添加至手中，其效果为：[一次性] [战斗开始时] 销毁手中的所有书页。从下一幕开始，每幕获得与销毁的书页数量等量的“强壮”和“忍耐”。
+舞台开始时，将“空虚”书页添加至书页组。</AbilityDesc>
+      <FlaborText>小丑陷入了沉思。可怜的小丑啊，身边连只为它引路的勇敢小狗都没有，却仍迈着毫无意义的步伐。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">正确的路在何方？我又该去往何处？</Dialogue>
+        <Dialogue ID="2">也不知道前面是悬崖，还是水沟。</Dialogue>
+        <Dialogue ID="3">那只能为我引路的机灵小狗，到底在哪儿？</Dialogue>
+        <Dialogue ID="4">内心一片空虚，思绪一片空虚。越是这样，便越无所畏惧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NihilClown_fusion">
+      <Abnormality>虚无小丑</Abnormality>
+      <CardName>虚无</CardName>
+      <AbilityDesc>[1名友方]
+仅在此角色持有“贪婪”“憎恶”“绝望”“愤怒”异想体书页效果时发动。
+每幕开始时，对自身以外的所有角色施加5层“虚弱”、5层“解除武装”和5层“束缚”。“贪婪”“憎恶”“愤怒”书页的负面效果消失。</AbilityDesc>
+      <FlaborText>小丑决定相信自己的直觉。它念着一路上遇见的每个人的名字，一步步向前走去。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">愚行所向的前路，没有任何指引。</Dialogue>
+        <Dialogue ID="2">被感官的欲望蒙蔽双眼，一步步走向悬崖。</Dialogue>
+        <Dialogue ID="3">即便眼下没有正确的方法，陷入迷茫，也要相信自己的直觉！</Dialogue>
+        <Dialogue ID="4">所有人的痛苦合而为一。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  <Sephirah SephirahType="Gebura">
+    <AbnormalityCard ID="Redhood_Hunt">
+      <Abnormality>小红帽雇佣兵</Abnormality>
+      <CardName>猎物</CardName>
+      <AbilityDesc>[1名友方]
+选择书页后，对首次攻击的敌人施加“猎物”。
+攻击持有“猎物”的敌人时，造成的伤害量增加2-6点。</AbilityDesc>
+      <FlaborText>我这一生钟爱的，唯有那匹恶狼的死。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我是这行的专家，这种程度的活儿不在话下。</Dialogue>
+        <Dialogue ID="2">别移开视线。盯紧那家伙的动作，直到最后。</Dialogue>
+        <Dialogue ID="3">一旦锁定目标，就要死死盯住，绝不放弃。</Dialogue>
+        <Dialogue ID="4">盯紧那家伙，抱着非杀了它不可的决心冲上去。</Dialogue>
+        <Dialogue ID="5">只要委托我，我就会帮你们。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Redhood_Revenge">
+      <Abnormality>小红帽雇佣兵</Abnormality>
+      <CardName>复仇</CardName>
+      <AbilityDesc>[1名友方]
+下一幕开始时，在上一幕每受到5点伤害，获得1层“强壮”（最多2层）</AbilityDesc>
+      <FlaborText>我们之间不存在什么胜利。满脑子想的，只有怎么用比上一次更残忍、更痛苦的方式撕碎对方。所以用不着举杯庆贺。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我日复一日地打磨刀刃，只为砍下那颗不可一世的狗头。</Dialogue>
+        <Dialogue ID="2">把那可憎又狡猾的杂种交给我。</Dialogue>
+        <Dialogue ID="3">等我把那颗脑袋挂在床头，大概就不会再每晚做噩梦了吧。</Dialogue>
+        <Dialogue ID="4">刚才只是为了摸清对手的路数。现在，该如数奉还了。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Redhood_RedScar">
+      <Abnormality>小红帽雇佣兵</Abnormality>
+      <CardName>猩红创痕</CardName>
+      <AbilityDesc>[1名友方]
+幕结束时，若剩余体力不高于50%/35%/25%，则下一幕分别获得1/2/4层“强壮”。</AbilityDesc>
+      <FlaborText>当我的日常从采花变成打磨斧刃时，我才15岁。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">这可不是什么死里逃生的勋章。这是拼命求生的证明。</Dialogue>
+        <Dialogue ID="2">身上的伤痕越多，求生的念头就越强烈。</Dialogue>
+        <Dialogue ID="3">别把这些伤疤当成荣耀，它们只能说明你还不够强。</Dialogue>
+        <Dialogue ID="4">……每次看到这些伤疤，我都会起一身鸡皮疙瘩，恨得咬牙切齿。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+     <AbnormalityCard ID="BigBadWolf_Claw">
+      <Abnormality>又大又坏的狼</Abnormality>
+      <CardName>凶恶利爪</CardName>
+      <AbilityDesc>[1名友方]
+每受到等于体力上限25%的伤害，下一幕无法被选为目标，无法拼点
+该幕获得2层“强壮”，攻击型骰子每命中1次，下一幕对目标施加1层“流血”。</AbilityDesc>
+      <FlaborText>这双利爪曾剖开无数生灵的肚腹，将它们的内脏搅得稀烂……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">这双爪子也如此锋利，倒符合我生来被赋予的使命……</Dialogue>
+        <Dialogue ID="2">因为狼生来就是要作恶，然后接受惩罚的……</Dialogue>
+        <Dialogue ID="3">凶暴的利爪只会扑向新鲜的血肉，深深刺入其中……</Dialogue>
+        <Dialogue ID="4">想翻搅谁的内脏，可没什么比这双爪子更好使的了……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BigBadWolf_Eat">
+      <Abnormality>又大又坏的狼</Abnormality>
+      <CardName>本能</CardName>
+      <AbilityDesc>[1名友方]
+拼点胜利时，最后1颗骰子的威力增加1-2点
+该骰子的攻击命中时，恢复3-7点体力。</AbilityDesc>
+      <FlaborText>久违的血肉，美味无比。从那以后，它越来越难以控制自己。可它转念一想，这又有什么关系呢。毕竟它注定是一头又大又“坏”的狼。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">浓烈的恶臭弥漫着……它在呼唤我……</Dialogue>
+        <Dialogue ID="2">就像用黑暗填满空虚的月亮，我也该填满自己的肚子了……</Dialogue>
+        <Dialogue ID="3">尽是些叫我流口水的家伙啊……</Dialogue>
+        <Dialogue ID="4">只要能填饱肚子……我就满足了……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="BigBadWolf_Change">
+      <Abnormality>又大又坏的狼</Abnormality>
+      <CardName>狼的角色</CardName>
+      <AbilityDesc>[1名友方]
+反击骰子的威力增加1-2点
+使用反击骰子拼点胜利时，对目标施加1-2层“易损”（每幕最多3次）</AbilityDesc>
+      <FlaborText>狼必须有分寸地作恶，不能越过界线。然后接受惩罚，永远充当反面教材。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">无所谓了……反正我注定是一头又大又坏的狼……</Dialogue>
+        <Dialogue ID="2">既然大家都这么叫我，那我就是这样的存在吧……古老的故事总不会出错……</Dialogue>
+        <Dialogue ID="3">狼不需要名字，只需要照着生来被赋予的角色活下去……</Dialogue>
+        <Dialogue ID="4">没有人愿意靠近可怕的狼……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Mountain_Eat">
+      <Abnormality>微笑的尸山</Abnormality>
+      <CardName>吸收</CardName>
+      <AbilityDesc>[1名友方]
+本舞台期间，每击杀1名敌方，恢复等于体力上限20%的体力（最多20点）
+每幕开始时，本舞台每累计恢复等于体力上限10%的体力，便获得1层“强壮”（最多3层）</AbilityDesc>
+      <FlaborText>它唯一渴求的，是我们浸透鲜血的肉。一旦嗅到气味，它便会转瞬袭来。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">肉……好吃的……肉……</Dialogue>
+        <Dialogue ID="2">闻到气味了……是……这边吗……</Dialogue>
+        <Dialogue ID="3">还……不够……还得……吃更多……</Dialogue>
+        <Dialogue ID="4">身体……越多……就会……越强……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Mountain_Shout">
+      <Abnormality>微笑的尸山</Abnormality>
+      <CardName>笑声</CardName>
+      <AbilityDesc>[1名友方]
+体力不高于50%时，受击将触发怪叫。（每幕最多3次）
+怪叫触发时，对所有敌人造成2-5点混乱伤害，并在下一幕施加1层“易损”。</AbilityDesc>
+      <FlaborText>在那座尸山之上，死者们造就了新生。他们全都面带笑容，化作了彼此的身体。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">咕噜噜……咕噜……咕嘟……</Dialogue>
+        <Dialogue ID="2">互相……帮助……成为彼此的脚……成为彼此的……手……</Dialogue>
+        <Dialogue ID="3">大家……都面带……笑容……好幸福啊……</Dialogue>
+        <Dialogue ID="4">我们……在一起……互相……帮助……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Mountain_Vomit">
+      <Abnormality>微笑的尸山</Abnormality>
+      <CardName>尸山</CardName>
+      <AbilityDesc>[1名友方]
+除选定司书外，其他所有司书死亡
+根据死亡司书的人数，永久增加光芒上限和光芒恢复量，并获得“强壮”、“守护”、“迅捷”。</AbilityDesc>
+      <FlaborText>它越过的尸体越多，形体便越发完整。可它永远不会满足。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">重新……得重新合为……一体……</Dialogue>
+        <Dialogue ID="2">得回去……必须……快点……</Dialogue>
+        <Dialogue ID="3">不行……这么下去……很……危险……</Dialogue>
+        <Dialogue ID="4">不要分开……必须重新拼合……我们是一体的……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Nosferatu_BloodHope">
+      <Abnormality>诺斯费拉图</Abnormality>
+      <CardName>恐水症</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中时，下一幕对目标施加1层“流血”，并获得1层“血”。（群体攻击除外）
+根据“血”的层数，投掷攻击型骰子时将以减少体力为代价，使造成的伤害量增加、受到混乱伤害或威力增加。</AbilityDesc>
+      <FlaborText>一副彷徨无措的模样。它似乎在寻找着什么，却连自己在找什么都不知道。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">血……我要鲜红的血！</Dialogue>
+        <Dialogue ID="2">放纵一切欲望的夜晚……永无尽头的血色之夜。</Dialogue>
+        <Dialogue ID="3">比什么都鲜红、清澈的血！赐予我不灭的幸福吧！</Dialogue>
+        <Dialogue ID="4">死亡与众人共舞，被吞噬的命运亦一视同仁！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Nosferatu_Wine">
+      <Abnormality>诺斯费拉图</Abnormality>
+      <CardName>红酒</CardName>
+      <AbilityDesc>[1名友方]
+击杀持有“流血”的目标时，全体友方恢复10点体力，下一幕开始时，此角色的“血”层数增加至最大值。</AbilityDesc>
+      <FlaborText>虽仍维持着人类的模样，但只要有一滴血，它就会化作凶暴的怪物，度过狂乱的夜晚。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">啊……忍受干渴的痛苦，可算不上优雅。</Dialogue>
+        <Dialogue ID="2">现在午睡还太早……不来一同享乐吗？</Dialogue>
+        <Dialogue ID="3">抛下徒劳的希望，将人类的体面也一并忘了吧……</Dialogue>
+        <Dialogue ID="4">伴着灼烧般的干渴，我饮尽那杯中之物。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Nosferatu_Vampire">
+      <Abnormality>诺斯费拉图</Abnormality>
+      <CardName>吸血</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中处于“流血”状态的目标时，伤害量增加2-4点，并恢复2-5点体力（群体攻击除外）</AbilityDesc>
+      <FlaborText>而那股干渴，恐怕永远不会平息。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">死亡与众人共舞！所有人都会被公平地吞噬！</Dialogue>
+        <Dialogue ID="2">享用美餐的时候到了！尽情沉醉于这浸染疯狂的血色之夜吧！</Dialogue>
+        <Dialogue ID="3">根本没办法摆脱这股干渴！</Dialogue>
+        <Dialogue ID="4">全部嚼碎，一滴不剩地咽下去！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NothingThere_Goodbye">
+      <Abnormality>一无所有</Abnormality>
+      <CardName>Good Bye</CardName>
+      <AbilityDesc>[1名友方]
+每幕最后使用的骰子，其威力翻倍。</AbilityDesc>
+      <FlaborText>一旦确认它已双足站立，您能做的事便只剩一件：端正姿势，双手合十，向您所信仰的神明祈祷，静候事态发展。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">救……命……救……救命啊！！！</Dialogue>
+        <Dialogue ID="2">有……有没有……人？！有没有人啊！！！</Dialogue>
+        <Dialogue ID="3">死……不……死……不想……我不想死……</Dialogue>
+        <Dialogue ID="4">你好。你好。你……好……你好。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NothingThere_Hello">
+      <Abnormality>一无所有</Abnormality>
+      <CardName>Hello？</CardName>
+      <AbilityDesc>[1名友方]
+每幕第1颗投掷的骰子造成伤害时，恢复等量的体力。</AbilityDesc>
+      <FlaborText>可怕的是，它还试图装成人类的样子。无论是照镜子、自顾自地嘟囔些什么，还是试着调整骨架的位置，这些举动都让我觉得它是在模仿“我们”。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">怪……物。那……怪……物……那怪物……为什么会在这里……</Dialogue>
+        <Dialogue ID="2">……管！！！……管！！！救……命啊！</Dialogue>
+        <Dialogue ID="3">那……那……可怕……的……怪物……怪物……</Dialogue>
+        <Dialogue ID="4">好……您好……你好？您好……你好？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="NothingThere_Skin">
+      <Abnormality>一无所有</Abnormality>
+      <CardName>躯壳</CardName>
+      <AbilityDesc>[1名友方]
+受到攻击时，免受混乱伤害。</AbilityDesc>
+      <FlaborText>尽管有着酷似人类的外形，但它绝非人类。它会周期性地吞食员工，并披上对方的躯壳活下去。由于在此过程中骨骼与内脏未能完全归位，它才会呈现出如此怪诞的形态。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">爱……爱……你……我爱你……</Dialogue>
+        <Dialogue ID="2">躯壳……想要……躯壳……</Dialogue>
+        <Dialogue ID="3">谢……谢……谢谢。谢谢。</Dialogue>
+        <Dialogue ID="4">真棒……真棒。真棒。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+  <Sephirah SephirahType="Chesed">
+    <AbnormalityCard ID="ScareCrow_Wisdom">
+      <Abnormality>索求智慧的稻草人</Abnormality>
+      <CardName>被扯走的智慧</CardName>
+      <AbilityDesc>[1名友方]
+每使用1张书页，从手牌中随机弃置1张书页，并恢复1点光芒（[出牌时立即触发]书页除外）</AbilityDesc>
+      <FlaborText>归来时，他的头上多了一道长长的伤疤。人们问他是否已经痊愈，他说，感觉脑袋轻了不少。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">智慧……把我没有的智慧给我……</Dialogue>
+        <Dialogue ID="2">脑袋空空的我……不过是一捆破烂的稻草……</Dialogue>
+        <Dialogue ID="3">人们说话总是不过脑子……要是把脑子给我，明明能派上更大的用场……</Dialogue>
+        <Dialogue ID="4">拥有智慧是什么感觉呢……应该会无所不知吧……</Dialogue>
+        <Dialogue ID="5">要是重新接上就能变得更好，那把脑袋摘下来也无所谓……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Scarecrow_Harvest">
+      <Abnormality>索求智慧的稻草人</Abnormality>
+      <CardName>收获</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中混乱抗性高于自身的目标时，恢复2-5点混乱抗性，并额外造成2-4点混乱伤害（群体攻击除外）</AbilityDesc>
+      <FlaborText>它对部分员工表现出攻击性，试图摘取他们的大脑。而这些员工都曾在智力测试中取得优异的成绩。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我好像真的变聪明了……现在，我什么都能想明白了……</Dialogue>
+        <Dialogue ID="2">好……太好了……吃得越多，就会变得越聪明吧……？</Dialogue>
+        <Dialogue ID="3">我变得更有智慧了吗……？现在我脑袋里装的不再是稻草了，而是……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Scarecrow_Rake">
+      <Abnormality>索求智慧的稻草人</Abnormality>
+      <CardName>钉耙</CardName>
+      <AbilityDesc>[1名友方]
+使目标陷入混乱状态时，复制目标持有的2张书页并添加至自身手中，这些书页的费用减少2。
+复制的书页使用后销毁。（近战只能复制近战，远程只能复制远程；对“摇曳”状态的目标不发动）</AbilityDesc>
+      <FlaborText>钉耙耕作的并非田地，而是人脑。我们之中，又有多少贤明之人在这钉耙下丧命？</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">把你的智慧，全部耙过来……</Dialogue>
+        <Dialogue ID="2">我也想变得像其他人那样聪明……</Dialogue>
+        <Dialogue ID="3">赐予我……足以迈步向前的智慧吧……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LumberJack_Cut">
+      <Abnormality>心怀温暖的樵夫</Abnormality>
+      <CardName>温暖的心</CardName>
+      <AbilityDesc>[1名友方]
+若幕开始时光芒不低于3点，则攻击型骰子的威力增加1-2点。</AbilityDesc>
+      <FlaborText>盛怒之下挥落的巨斧，砍穿了魔法师的心脏。那颗心脏温暖而有力地跳动着。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">这就是……心跳……</Dialogue>
+        <Dialogue ID="2">心跳声越响……我就能行动得越快……</Dialogue>
+        <Dialogue ID="3">越是心怀温暖之人的心脏……越能温暖我的胸膛……</Dialogue>
+        <Dialogue ID="4">心可真是奇妙……现在，我也能露出笑容了……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LumberJack_Tree">
+      <Abnormality>心怀温暖的樵夫</Abnormality>
+      <CardName>砍伐</CardName>
+      <AbilityDesc>[1名友方]
+若目标的光芒多于自身，则目标每剩余1点光芒，攻击型骰子的威力+1（最多+2）</AbilityDesc>
+      <FlaborText>这片森林里有着数不清的心脏。无论怎么砍伐，森林也依旧葱郁。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">无论怎么砍伐……森林也依旧葱郁……</Dialogue>
+        <Dialogue ID="2">想变得温暖……就需要更强劲的……</Dialogue>
+        <Dialogue ID="3">已经抓到什么都往这空铁桶里塞了……可还是……这么冷……</Dialogue>
+        <Dialogue ID="4">为了砍伐更多的树木，一刻也不敢懈怠地磨利斧刃……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LumberJack_Heart">
+      <Abnormality>心怀温暖的樵夫</Abnormality>
+      <CardName>心脏</CardName>
+      <AbilityDesc>[1名友方]
+若本幕对敌方造成了不低于15点伤害，则手牌中2张费用最高的书页费用-1
+若击杀敌方，则效果变更为费用降为0
+因本效果降费的书页，使用后恢复至降费前的费用。</AbilityDesc>
+      <FlaborText>无论得到多少心脏，都远远不够。曾经的樵夫不再砍树，开始砍人。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我需要……能填满这片空洞的东西……</Dialogue>
+        <Dialogue ID="2">再也不想感受这份空虚与寂寥了……</Dialogue>
+        <Dialogue ID="3">铅制的心脏……坚硬而冰冷。</Dialogue>
+        <Dialogue ID="4">怀抱着空荡的心，悲伤不已……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="House_LionAtk">
+      <Abnormality>回家的路</Abnormality>
+      <CardName>勇气</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，获得“强壮”和“守护”，层数均等于“存活友方数量-2”（结果为负时，改为获得相应层数的“虚弱”和“易损”）</AbilityDesc>
+      <FlaborText>我能永远跟着你吗？好让我把他们撕成碎片……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">朋友，有你在身边，我就什么都不怕！</Dialogue>
+        <Dialogue ID="2">大家聚在一起，走在路上～一路跳着舞！</Dialogue>
+        <Dialogue ID="3">朋友，朋友们～！别再犹豫啦！</Dialogue>
+        <Dialogue ID="4">什么都阻挡不了我们！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="House_BigHouse">
+      <Abnormality>回家的路</Abnormality>
+      <CardName>家</CardName>
+      <AbilityDesc>[全体友方]
+幕开始时，根据当前存活的司书数量，指定3／2／2／1／1名目标。
+本幕按照目标标记上的顺序每攻击1名目标，造成的伤害量增加3点。</AbilityDesc>
+      <FlaborText>最终，她再也没能回家，就这么踏上了永无止境的冒险。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">别欺负我们了！放我们回家！</Dialogue>
+        <Dialogue ID="2">啊～是那家伙！那个可恶的魔法师！</Dialogue>
+        <Dialogue ID="3">这可恶的魔法师，竟然把我的朋友们……！</Dialogue>
+        <Dialogue ID="4">朋友，朋友们，我们还能回家吗？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="House_Home">
+      <Abnormality>回家的路</Abnormality>
+      <CardName>同行的路</CardName>
+      <AbilityDesc>[1名友方]
+其他友方通过拼点接下原本指向此角色的攻击时，其对应书页的威力增加1-2点</AbilityDesc>
+      <FlaborText>我们一起出发吧，去美丽的世界，去梦中的世界……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我本来正睡着，一切却突然开始了。</Dialogue>
+        <Dialogue ID="2">呼哟哟～我们一起走吧～</Dialogue>
+        <Dialogue ID="3">跳着舞，我们一起回家吧！</Dialogue>
+        <Dialogue ID="4">这条路的尽头，一定会有美丽的梦中世界……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Ozma_Boom">
+      <Abnormality>奥兹玛</Abnormality>
+      <CardName>过去的力量</CardName>
+      <AbilityDesc>[1名友方]
+战斗书页的费用+1，所有骰子的威力增加3-4点。</AbilityDesc>
+      <FlaborText>奥兹玛抓起雕南瓜用的小刀，不顾一切地朝魔法师所在的地方奔去。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我是奥兹玛……被某人夺走了一切……</Dialogue>
+        <Dialogue ID="2">我不想再过任人掠夺的日子了……</Dialogue>
+        <Dialogue ID="3">你们也来感受一下吧……忘却一切……失去一切的痛楚……</Dialogue>
+        <Dialogue ID="4">这一次，轮到我来掠夺你们了……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Ozma_forgotten">
+      <Abnormality>奥兹玛</Abnormality>
+      <CardName>忘却</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为3的“忘却”书页添加至手中，其效果为：[一次性] [出牌时立即触发] 本幕无法行动，不会被指定为目标。
+幕结束时恢复40%体力上限的体力（最多48点），将光芒恢复至最大值。
+舞台开始时，将“忘却”书页添加至书页组。</AbilityDesc>
+      <FlaborText>一位端庄秀丽的女子，正一脸难以置信地望着奥兹玛。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为什么我会更相信别人的话呢……为什么……</Dialogue>
+        <Dialogue ID="2">我甚至不敢摸自己的脸……因为害怕……</Dialogue>
+        <Dialogue ID="3">这样的日子，充其量只是勉强活着而已……</Dialogue>
+        <Dialogue ID="4">被遗忘在地下深处……为什么我非得落得这般境地……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Ozma_Immortal">
+      <Abnormality>奥兹玛</Abnormality>
+      <CardName>生命之粉</CardName>
+      <AbilityDesc>[全体友方]
+本次接待中，每名友方至多触发1次：受到足以致死的伤害时，免受本次伤害，并恢复等于体力上限20%的体力（最多24点）</AbilityDesc>
+      <FlaborText>最后，她撒上自己最爱的肉桂粉，将那颗南瓜紧紧拥入怀中。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">如今留在我身边的……就只有这些孩子了。</Dialogue>
+        <Dialogue ID="2">孩子啊……我会赐予你新的生命。</Dialogue>
+        <Dialogue ID="3">快回来吧，别再留我孤单一人了……</Dialogue>
+        <Dialogue ID="4">不要……求你不要再夺走我的东西……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Oz_Emerald">
+      <Abnormality>说谎的大人</Abnormality>
+      <CardName>翡翠</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为5的“翡翠”书页添加至手中，其效果为：[出牌时立即触发] [指定敌人] 随机解除目标已装配的2张战斗书页。
+本幕攻击每次命中目标时，恢复1点光芒。（最多2次）
+舞台开始时，将“翡翠”书页添加至书页组。</AbilityDesc>
+      <FlaborText>奥兹的脑中闪过一个绝妙的主意，那双翡翠色的眼眸似乎愈发闪亮了。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">翡翠色的道路依旧闪耀着美丽的光芒。</Dialogue>
+        <Dialogue ID="2">真是个可怜的孩子……一个眼神与我相仿的孩子。</Dialogue>
+        <Dialogue ID="3">顺着这条路走吧，说不定就能找到你想要的东西呢。</Dialogue>
+        <Dialogue ID="4">我会实现你们的愿望。你们想要什么？</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Oz_Gift">
+      <Abnormality>说谎的大人</Abnormality>
+      <CardName>虚假的礼物</CardName>
+      <AbilityDesc>[1名友方]
+将费用为0的“虚假的礼物”书页各1张添加至E.G.O书页列表，其效果为：[出牌时立即触发] 获得“涌现勇气的药水”／“装着锯末的袋子”／“铅制的心脏”／“回不去的家”／“变异”。
+舞台开始时，将“虚假的礼物”书页添加至E.G.O书页列表。</AbilityDesc>      
+      <FlaborText>可怜的奥兹玛。那时的她大概还不明白，满口谎言的大人，从不会无缘无故地接近他人。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">到这里来吧，我会让你忘掉所有的忧愁与烦恼。</Dialogue>
+        <Dialogue ID="2">你不是机器吗？机器可用不着心脏这种东西。</Dialogue>
+        <Dialogue ID="3">喝下这瓶涌现勇气的药水吧，你会变得比谁都勇敢。</Dialogue>
+        <Dialogue ID="4">穿上这双鞋，向着你日思夜想的故乡出发吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Oz_Control">
+      <Abnormality>说谎的大人</Abnormality>
+      <CardName>魔术</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为4的“魔术”书页添加至手中，其效果为：[出牌时立即触发] 将手中所有书页的费用变为0。
+费用变为0的书页在使用后恢复为此效果生效前的费用。
+舞台开始时，将“魔术”书页添加至书页组。</AbilityDesc>
+      <FlaborText>没过多久，奥兹便被人们奉为“魔法师”。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">可怜的稻草人啊，我赐予你能冷静思考一切的智慧。</Dialogue>
+        <Dialogue ID="2">冰冷的樵夫啊，我赐予你能宽恕并爱着所有人的心。</Dialogue>
+        <Dialogue ID="3">胆小的狮子啊，我赐予你敢于迎战一切的勇气。</Dialogue>
+        <Dialogue ID="4">最后，彷徨的路啊，我送你回故乡。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+
+
+  <Sephirah SephirahType="Binah">
+    <AbnormalityCard ID="Bigbird_Eye">
+      <Abnormality>大鸟</Abnormality>
+      <CardName>监视之眼</CardName>
+      <AbilityDesc>[1名友方]
+选择本书页时，此角色恢复全部光芒
+每幕使随机1名友方无法恢复光芒，此角色则恢复2点光芒。</AbilityDesc>
+      <FlaborText>鸟儿的眼睛总是闪烁着光芒，如同夜空中的繁星般熊熊燃烧。但为了守护森林，它们还是将眼睛献给了大鸟。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">每拯救一条森林里的生命，便会多出一只眼睛。</Dialogue>
+        <Dialogue ID="2">要想守护这里的安全，就必须仔细检查。</Dialogue>
+        <Dialogue ID="3">不能漏掉任何一个小小的生灵……</Dialogue>
+        <Dialogue ID="4">别担心，我会保护你的……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Bigbird_Lamp">
+      <Abnormality>大鸟</Abnormality>
+      <CardName>永恒燃烧之灯</CardName>
+      <AbilityDesc>[1名友方]
+无视速度，此角色攻击的目标均会转为攻击此角色。</AbilityDesc>
+      <FlaborText>“只要我先杀死这些生灵，它们就不会死在怪兽手里了呀！”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">看着这盏灯，跟我走吧。我会拯救你们的。</Dialogue>
+        <Dialogue ID="2">我用全身的羽毛……换来了永不熄灭的光。</Dialogue>
+        <Dialogue ID="3">过来吧，我会帮你的。</Dialogue>
+        <Dialogue ID="4">照亮前路吧，让我看清那些亟待拯救的生命。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Bigbird_Save">
+      <Abnormality>大鸟</Abnormality>
+      <CardName>救赎</CardName>
+      <AbilityDesc>[1名友方]
+与速度高于自身的目标拼点时，所有骰子的威力+1
+若目标的体力不高于25%，则拼点胜利时摧毁目标的所有骰子</AbilityDesc>
+      <FlaborText>对那个异想体来说，死亡本身就是一种救赎。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">只要我先动手杀掉它们，就不会有生灵死在怪兽手里了呀！</Dialogue>
+        <Dialogue ID="2">这片森林里住着可怕的怪兽！很危险。</Dialogue>
+        <Dialogue ID="3">遇到危险的孩子，我得好好保护才行。</Dialogue>
+        <Dialogue ID="4">为了那些可怜而无力自保的生灵……我必须挺身而出。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SmallBird_Punishment">
+      <Abnormality>惩戒鸟</Abnormality>
+      <CardName>惩戒</CardName>
+      <AbilityDesc>[1名友方]
+受到伤害时，下一幕使用的第1张书页中第1颗骰子的威力增加2-4点（[出牌时立即触发]书页除外）</AbilityDesc>
+      <FlaborText>一定是因为没有谁去惩罚坏人吧。只要有人担起这个职责，世上就再也不会发生坏事了吧？</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">只要我来惩罚，坏人就会消失了吧？</Dialogue>
+        <Dialogue ID="2">不必宽恕。因为他们干了坏事。</Dialogue>
+        <Dialogue ID="3">没错！一定是因为世上没人去惩罚那些坏家伙。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="SmallBird_Beak">
+      <Abnormality>惩戒鸟</Abnormality>
+      <CardName>惩罚之喙</CardName>
+      <AbilityDesc>[1名友方]
+每有1幕未受到攻击伤害，造成的伤害量便增加1点（最多10点）</AbilityDesc>
+      <FlaborText>人类自古以来便作恶不断。明知错误却仍执意为之，究竟是为什么？</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">明知错误却仍执意为之，究竟是为什么？</Dialogue>
+        <Dialogue ID="2">得狠狠教训他们一顿，让他们再也不敢干坏事。</Dialogue>
+        <Dialogue ID="3">不许再干坏事啦！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Smallbird_Fly">
+      <Abnormality>惩戒鸟</Abnormality>
+      <CardName>扑扇小翅膀</CardName>
+      <AbilityDesc>[1名友方]
+闪避骰子的威力增加1-2点
+使用闪避骰子拼点胜利时，自身下一颗攻击型骰子的威力增加1-2点</AbilityDesc>
+      <FlaborText>这只小巧而自信的鸟儿，会惩罚恶人、罪人，以及一切不敬之徒。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我离开了森林，再也没有回去。</Dialogue>
+        <Dialogue ID="2">奋力飞翔吧，愿这世界变得更加美好。</Dialogue>
+        <Dialogue ID="3">说不定，这小翅膀扑扇几下，真能改变世界！</Dialogue>
+        <Dialogue ID="4">它满心雀跃，行动也更卖力了。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LongBird_Sin">
+      <Abnormality>审判鸟</Abnormality>
+      <CardName>罪孽之重</CardName>
+      <AbilityDesc>[1名友方]
+每当骰子掷出最小值，受到2-7点伤害；下一幕获得1-2层“强壮”、1-2层“忍耐”。</AbilityDesc>
+      <FlaborText>它的天秤，从不会忽视任何罪孽的重量。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">来称量你的罪孽吧。</Dialogue>
+        <Dialogue ID="2">我不会忽视任何罪孽的重量。</Dialogue>
+        <Dialogue ID="3">你的罪孽有多重，惩罚便有多重。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="LongBird_Scale">
+      <Abnormality>审判鸟</Abnormality>
+      <CardName>倾斜的天平</CardName>
+      <AbilityDesc>[1名友方]
+攻击命中当前体力最高的敌方时，为当前体力最低的1名友方恢复2-8点体力（每幕最多3次，群体攻击除外）</AbilityDesc>
+      <FlaborText>如今，只剩那架不公的天秤。高鸟仍未停止它的审判。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">这架天平总能给出明确的结果，好让我作出妥善的审判。</Dialogue>
+        <Dialogue ID="2">我的主观判断，或许会影响判决的公正。</Dialogue>
+        <Dialogue ID="3">可倘若有一天，天平不再偏向任何一边……那可不行吧。</Dialogue>
+        <Dialogue ID="4">或许直到恶人彻底消失的那天，这架天平都不会停下吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="LongBird_Judgement">
+      <Abnormality>审判鸟</Abnormality>
+      <CardName>审判</CardName>
+      <AbilityDesc>[1名友方]
+所有角色在幕开始时有50%的概率获得1层“罪”。
+“罪”不少于5层时，幕开始时受到最大体力10%的伤害，层数重置。
+对其他角色造成伤害时可转移“罪”。（每张书页1次）</AbilityDesc>
+      <FlaborText>“可倘若有一天，天平不再偏向任何一边，那该怎么办？”高鸟听了这话，忧心不已。为了“让审判无论何时都能给出明确的结果”，它举起了只会偏向一边的天平。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">举起这架天秤之时，我祈愿赐予罪人永生。</Dialogue>
+        <Dialogue ID="2">我将辨明恶行，做出公正的判决……</Dialogue>
+        <Dialogue ID="3">为守护森林，举起天平吧。赐予他们永恒的审判。</Dialogue>
+        <Dialogue ID="4">为了审判栖息在这片森林里的所有怪兽……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_BigEye">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>大眼</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，对所有敌人施加“蛊惑”。
+受到“蛊惑”的敌人造成的伤害量增加2-4点，并攻击此角色。
+与受到“蛊惑”的敌人拼点时，威力增加1-2点；拼点胜利时，恢复2-5点体力和混乱抗性。</AbilityDesc>
+      <FlaborText>大眼囚禁了光芒。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">囚禁明亮的光芒。</Dialogue>
+        <Dialogue ID="2">在直面恐惧前，先获得解脱吧。</Dialogue>
+        <Dialogue ID="3">一次援手，便能赐予永恒而安宁的长眠。</Dialogue>
+        <Dialogue ID="4">得时刻留意有无入侵者。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_SmallPeak">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>小喙</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为0的“小喙”书页添加至手中，其效果为：[出牌时立即触发] [发动后返回手中] 受到5%体力上限的伤害，恢复1点光芒。
+舞台开始时，将“小喙”书页添加至书页组。</AbilityDesc>
+      <FlaborText>小喙絮絮低语，永不停歇……</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">絮絮低语，永不停歇……</Dialogue>
+        <Dialogue ID="2">我们虽已因罪受罚，但罪恶之根必将再度滋长。</Dialogue>
+        <Dialogue ID="3">故需降下惩罚，铲除罪孽的萌芽。</Dialogue>
+        <Dialogue ID="4">需以小巧而有力的喙降下惩罚。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="ApocalypseBird_LongArm">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>长臂</CardName>
+      <AbilityDesc>[1名友方]
+选中的角色不受异常状态（“烧伤”、“流血”、“妖精”、“罪”）造成的伤害。</AbilityDesc>
+      <FlaborText>长臂隐匿了时间。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">隐匿时间。</Dialogue>
+        <Dialogue ID="2">即便定了你的罪，你仍会再度积累罪孽，永无止境。</Dialogue>
+        <Dialogue ID="3">今后，这审判台将再无一日不倾斜。</Dialogue>
+        <Dialogue ID="4">以公正的天平，裁断谁更为邪恶。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_Apocalypse">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>怪兽</CardName>
+      <AbilityDesc>[1名友方]
+此角色同时持有“大眼”、“小喙”与“长臂”时发动：
+此角色攻击的目标，以及攻击此角色的目标，其所有骰子的最小值和最大值减少3点，且不受威力影响。
+幕结束时，对自身以外的所有角色造成15点伤害，并将自身光芒恢复至最大值。</AbilityDesc>
+      <FlaborText>大鸟的眼睛能望见百里之外，高鸟能审判任何人的罪孽，小鸟的巨口能吞噬万物。三者合而为一之日，黑暗笼罩了森林。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">绝不能让恶人夺走一切珍视之物。</Dialogue>
+        <Dialogue ID="2">若是能将周围的一切尽数吞噬……</Dialogue>
+        <Dialogue ID="3">正是为了守护更多生灵，我们才聚在一起。</Dialogue>
+        <Dialogue ID="4">得尽快找到那头怪兽，绝不能让它搅乱这里……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="ApocalypseBird_Gate">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>森林守望者</CardName>
+      <AbilityDesc>[1名友方]
+本次接待期间，全体司书在每幕开始时获得1层“迅捷”
+若5名司书各持有1张异想体书页，则额外获得1-2层“强壮”、1-2层“忍耐”。</AbilityDesc>
+      <FlaborText>于是，它们决定挺身而出，成为森林的守望者。它们比谁都热爱这片森林，因而想要守护林中的生灵，维系森林的和平。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">为了守护我们比谁都深爱的地方。</Dialogue>
+        <Dialogue ID="2">期盼着一个能让可怜生灵安心栖息的世界。</Dialogue>
+        <Dialogue ID="3">能保护这里的，只有我们了。</Dialogue>
+        <Dialogue ID="4">就由我们担任守望者，守护这些生灵吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+<AbnormalityCard ID="ApocalypseBird_Atk">
+      <Abnormality>终末鸟</Abnormality>
+      <CardName>和平</CardName>
+      <AbilityDesc>[1名友方]
+不存在持有“入侵者”效果的目标时，从下一幕开始，对此角色攻击首次命中的目标施加“入侵者”效果。（群体攻击除外）
+（“入侵者”：受到此角色攻击造成的所有伤害和混乱伤害减少2-4点。受击时额外受到1-2点伤害）</AbilityDesc>
+      <FlaborText>那只鸟开始在森林中徘徊，寻找怪兽的踪迹。然而，那里空无一物。没有生灵，没有日月，也没有怪兽。只剩下一只鸟，和那片“黑森林”。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">承受恐惧之人，终将抵达和平……</Dialogue>
+        <Dialogue ID="2">任何事物都将无法伤害你。</Dialogue>
+        <Dialogue ID="3">因抵达终点之时，恐惧便不复存在……</Dialogue>
+        <Dialogue ID="4">森林又恢复了宁静与和平呢。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+
+  <Sephirah SephirahType="Hokma">
+    <AbnormalityCard ID="Bloodytree_Wing">
+      <Abnormality>渗透天堂</Abnormality>
+      <CardName>枯瘦的血色之翼</CardName>
+      <AbilityDesc>[1名友方]
+触发反震时，对目标额外造成等于防御骰子点数一半的伤害。</AbilityDesc>
+      <FlaborText>一旦察觉到你的关注和专注中断，它便会展开双翼。宛如天使一般，那对羽翼会向着天空不断伸展，最终连阳光也一并遮蔽。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">在众人的视线与关注之中……它终于结出果实，展开双翼。</Dialogue>
+        <Dialogue ID="2">展开双翼之人，虽已牺牲了一切……</Dialogue>
+        <Dialogue ID="3">若有朝一日再度睁开双眼，我们能否在视线之中得见那果实？</Dialogue>
+        <Dialogue ID="4">不要来这里……此地唯有荆棘，无处供你休憩……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Bloodytree_Gaze">
+      <Abnormality>渗透天堂</Abnormality>
+      <CardName>他人的视线</CardName>
+      <AbilityDesc>[1名友方]
+单方面攻击的伤害量增加2-4点
+拼点时，伤害量减少3-6点，防御骰子的威力增加1-3点</AbilityDesc>
+      <FlaborText>所谓视线，便是如此。是关注，是无形的连结之线，是纯粹的专注。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">只需闭上双眼。没错，就是这样……</Dialogue>
+        <Dialogue ID="2">若无法看见，便无从触及。</Dialogue>
+        <Dialogue ID="3">因无法触及，欲望便愈发膨胀。而若执意踏上那条路……前方唯有荆棘。</Dialogue>
+        <Dialogue ID="4">一旦落入你的认知……它便会再度回到这里，回到深邃黑暗的地下……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Bloodytree_Forcus">
+      <Abnormality>渗透天堂</Abnormality>
+      <CardName>关注与专注</CardName>
+      <AbilityDesc>[1名友方]
+造成和受到的反震伤害均翻倍。</AbilityDesc>
+      <FlaborText>不要移开目光，就这么看着它，将它留在你的视线之中。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">面对这般奇景，竟连眼都不眨一下啊。</Dialogue>
+        <Dialogue ID="2">就这么看着……静静地……仍活着，注视着，不是吗？</Dialogue>
+        <Dialogue ID="3">将它留在你的视线之中吧……</Dialogue>
+        <Dialogue ID="4">你凝视着我……而我也凝视着你……</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Clock_Time">
+      <Abnormality>沉默的代价</Abnormality>
+      <CardName>时间</CardName>
+      <AbilityDesc>[全体友方]
+战斗书页选择阶段限时30秒
+所有司书的威力增加1-2点</AbilityDesc>
+      <FlaborText>光阴如人生般流逝，人生亦如光阴般流逝。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">所谓时间不够，不过是无谓的抱怨。</Dialogue>
+        <Dialogue ID="2">明日可至，亦可不至。</Dialogue>
+        <Dialogue ID="3">它将赐予你比所失更多的时间。</Dialogue>
+        <Dialogue ID="4">赐予众人的时间本是公平，命运却令其有失公允。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Clock_Thirteen">
+      <Abnormality>沉默的代价</Abnormality>
+      <CardName>第十三声钟响</CardName>
+      <AbilityDesc>[1名友方]
+每使用13张书页，第13张书页的骰子威力增加1-2点（[出牌时立即触发]书页除外）
+这些骰子获得以下效果：[命中] 对目标额外造成等于目标体力上限×（这颗骰子的点数）%的伤害。</AbilityDesc>
+      <FlaborText>我知晓何为绝对的孤独。我将自己的沉默分予他人，自当收取报偿。待原主归来之时，便将索取代价。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">那灾厄般的钟声再度响起。</Dialogue>
+        <Dialogue ID="2">随着钟声传来的惨叫，终于打破了沉默……</Dialogue>
+        <Dialogue ID="3">那本以为永不会听见的最后一声钟响，回荡开来。</Dialogue>
+        <Dialogue ID="4">我将自己的沉默分予他人，故而收取这份代价。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="Clock_Kill">
+      <Abnormality>沉默的代价</Abnormality>
+      <CardName>沉默</CardName>
+      <AbilityDesc>[1名友方]
+将费用为0的“沉默”书页与“加速”书页各1张添加至手中。
+“沉默”效果：[出牌时立即触发] 自身以外的所有角色速度减少5点。自身受到最大体力15%的伤害。
+“加速”效果：[出牌时立即触发] 自身速度增加5点。自身受到最大体力10%的伤害。
+舞台开始时，将“沉默”与“加速”书页添加至书页组。</AbilityDesc>
+      <FlaborText>偶尔，会生出时间仿佛静止的错觉。刹那的沉默，于转瞬间降临。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">沉默带来的，并非只有安宁。</Dialogue>
+        <Dialogue ID="2">仿佛时间静止般，那刹那的沉默。</Dialogue>
+        <Dialogue ID="3">时间静止，沉默便会降临。又怎能说二者截然不同。</Dialogue>
+        <Dialogue ID="4">即便万物静止，灵魂亦不会消亡。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="BlueStar_martyrdom">
+      <Abnormality>蓝星</Abnormality>
+      <CardName>殉道</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为0的“殉道”书页添加至手中，其效果为：[出牌时立即触发] 本幕攻击命中时，自身受到1-3点伤害，目标受到4-6点混乱伤害。
+舞台开始时，将“殉道”书页添加至书页组。</AbilityDesc>
+      <FlaborText>很快我们就会化作星星相见啦。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">在这宇宙的尽头，一同沉浸于永恒的幸福之中吧。</Dialogue>
+        <Dialogue ID="2">生命无法违抗本能，终有一日都将回归那里。</Dialogue>
+        <Dialogue ID="3">我们并不是要死去，只是去往本应在的地方而已。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="BlueStar_Atonement">
+      <Abnormality>蓝星</Abnormality>
+      <CardName>赎罪</CardName>
+      <AbilityDesc>[1名友方]
+幕开始时，若有角色处于混乱状态，则处于混乱状态的角色受到3-7点伤害，全体友方在本幕获得1层“强壮”。</AbilityDesc>
+      <FlaborText>只有我们的“蓝星”，才是接纳罪人的唯一归处。我们将在那里洗尽一切罪孽。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">彻底褪去污秽的躯壳，最终璀璨闪耀吧。</Dialogue>
+        <Dialogue ID="2">别再急于抹去过错、将其遗忘，为此暗自煎熬了。</Dialogue>
+        <Dialogue ID="3">因为我们终将回归那里，洗尽一切罪孽。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="BlueStar_Melody">
+      <Abnormality>蓝星</Abnormality>
+      <CardName>怀念之声</CardName>
+      <AbilityDesc>[全体友方]
+本幕全体友方的混乱伤害量增加2-4点，此后每3幕触发1次本书页效果。</AbilityDesc>
+      <FlaborText>星辰升起，便是崭新的开端。难道你没听见，那悠长的号角声吗？</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">你听见这声音了吗？感受到这苦苦追寻、魂牵梦萦的回响了吗？</Dialogue>
+        <Dialogue ID="2">啊啊……终于……！它终于呼唤我们了！</Dialogue>
+        <Dialogue ID="3">只有那声呼唤，能指引我们去往唯一接纳我们的地方……！</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="WhiteNight_Bless">
+      <Abnormality>白夜</Abnormality>
+      <CardName>洗礼</CardName>
+      <AbilityDesc>[1名友方]
+将1张费用为2的“洗礼”书页添加至手中，其效果为：[出牌时立即触发] [使用时不从手中消失] 恢复目标6点体力，本幕施加1层“忍耐”（每幕仅生效1次）。
+舞台开始时，将“洗礼”书页添加至书页组。</AbilityDesc>
+      <FlaborText>“我将治愈你所有的疾病，使你痊愈。”</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">我为治病而来。</Dialogue>
+        <Dialogue ID="2">请将您的信仰托付于我。只有我能帮您。</Dialogue>
+        <Dialogue ID="3">为何不医治自己的伤口呢？</Dialogue>
+        <Dialogue ID="4">我会治愈你们所有的病。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+        <AbnormalityCard ID="WhiteNight_Red">
+      <Abnormality>白夜</Abnormality>
+      <CardName>降临</CardName>
+      <AbilityDesc>[1名友方]
+本次接待期间，每幕恢复2点光芒。
+若此角色持有“洗礼”书页，则“洗礼”的效果强化为：[出牌时立即触发] 恢复目标12点体力，本幕施加2层“忍耐”。</AbilityDesc>
+      <FlaborText>我是死亡，亦是生命。我是光明，亦是黑暗。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">浸染罪孽之人，起身迎接我。</Dialogue>
+        <Dialogue ID="2">我以这般姿态显现，并非为降下审判。</Dialogue>
+        <Dialogue ID="3">我将解开囚禁你们的枷锁，引你们前往众生共享的乐园。</Dialogue>
+        <Dialogue ID="4">我将与你们同在，带你们脱离那死亡的恐怖。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="WhiteNight_Confess">
+      <Abnormality>白夜</Abnormality>
+      <CardName>告解</CardName>
+      <AbilityDesc>[全体友方]
+恢复全部混乱抗性，移除所有异常状态（包括处于混乱状态的司书）
+本次接待期间，被攻击命中时受到的混乱伤害减少2点。</AbilityDesc>
+      <FlaborText>单是前去背负苦难，便足以洗清一半的罪孽了吧。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">……</Dialogue>
+        <Dialogue ID="2">…………</Dialogue>
+        <Dialogue ID="3">………………</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="WhiteNight_Guard">
+      <Abnormality>白夜</Abnormality>
+      <CardName>护卫</CardName>
+      <AbilityDesc>[1名友方]
+本次接待期间，若仍有其他可被选为攻击目标的友方，则自身无法被选为攻击目标
+接待结束时，若此角色仍存活，则每击杀1名来宾，获得的书籍数量+1。</AbilityDesc>
+      <FlaborText>您是祂的圣子，您是君王。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">蒙恩之人啊，欢欣吧。因我与你同在。</Dialogue>
+        <Dialogue ID="2">引你们前往那众生共享的乐园。</Dialogue>
+        <Dialogue ID="3">我与你们同在，带你们脱离那可怕的死亡恐惧。</Dialogue>
+        <Dialogue ID="4">谁也不会离开，我们一起享受这永远相伴的福祉吧。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="WhiteNight_White">
+      <Abnormality>白夜</Abnormality>
+      <CardName>权能</CardName>
+      <AbilityDesc>[1名友方]
+此角色存活时，自身以外的所有友方每幕获得2层“守护”。
+若此角色使用过白夜的E.G.O书页，则额外吸收不超过3点的伤害。</AbilityDesc>
+      <FlaborText>不要惧怕。我是你的救主。我必与你同在。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">安心吧。再无任何灾厄能阻挡你们。</Dialogue>
+        <Dialogue ID="2">既能获得脱离堕落的肉体，又怎能说这并非救赎。</Dialogue>
+        <Dialogue ID="3">信我者，永不归于黑暗。</Dialogue>
+        <Dialogue ID="4">我既圣洁，你们也当圣洁。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+    <AbnormalityCard ID="WhiteNight_Apostle">
+      <Abnormality>白夜</Abnormality>
+      <CardName>使徒</CardName>
+      <AbilityDesc>[1名友方]
+此角色存活时，自身以外的所有友方造成的伤害量增加2-7点。
+本次接待中，若此角色使用“洗礼”书页至少12次，则威力额外增加1点。</AbilityDesc>
+      <FlaborText>我不是拣选了你们十二人吗？我的仆众当尽数起身迎接我。</FlaborText>
+      <Dialogues>
+        <Dialogue ID="1">当追寻和平与圣洁。若非如此，你便不得见我。</Dialogue>
+        <Dialogue ID="2">唯有坚守到底、矢志不渝者，方得继续前行。</Dialogue>
+        <Dialogue ID="3">接受我的恩典，我便会忘记你们的过错。</Dialogue>
+        <Dialogue ID="4">顺从我吧，一同享受那无尽的欢呼与生命。</Dialogue>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+  
+  
+  <Sephirah SephirahType="None">
+    <AbnormalityCard ID="Enemy_Fight">
+      <Abnormality/>
+      <CardName>？？？</CardName>
+      <AbilityDesc>每幕开始时获得1层“强壮”。</AbilityDesc>
+      <FlaborText/>
+      <Dialogues>
+        <Dialogue ID="1"/>
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Gloom">
+      <Abnormality/>
+      <CardName>？？？</CardName>
+      <AbilityDesc>每幕开始时获得1层“虚弱”、2层“忍耐”。</AbilityDesc>
+      <FlaborText/>
+      <Dialogues>
+        <Dialogue ID="1"/>
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Friend">
+      <Abnormality/>
+      <CardName>？？？</CardName>
+      <AbilityDesc>其他友方受到攻击时，下一幕获得1层“强壮”（每幕最多2次）</AbilityDesc>
+      <FlaborText/>
+      <Dialogues>
+        <Dialogue ID="1"/>
+      </Dialogues>
+    </AbnormalityCard>
+
+    <AbnormalityCard ID="Enemy_Bind">
+      <Abnormality/>
+      <CardName>？？？</CardName>
+      <AbilityDesc>每幕开始时获得1层“忍耐”。</AbilityDesc>
+      <FlaborText/>
+      <Dialogues>
+        <Dialogue ID="1"/>
+      </Dialogues>
+    </AbnormalityCard>
+  </Sephirah>
+</AbnormalityCardsRoot>

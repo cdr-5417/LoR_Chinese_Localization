@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <BattleCardDesc ID="703411">
+      <LocalizedName>汪汪汪！！</LocalizedName>
+      <Ability>[战斗开始时] 本幕施加2层“虚弱”</Ability>
+      <Behaviour ID="2">[拼点胜利] 下一幕对随机1名敌方施加1层“虚弱”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703412">
+      <LocalizedName>汪汪！汪～！！！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对目标施加2层“束缚”和2层“解除武装”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加2层“束缚”和2层“解除武装”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703413">
+      <LocalizedName>咯咯咯！！！</LocalizedName>
+      <Ability>[可指定友方] [战斗开始时] 若目标为友方，则本幕对其施加2层“强壮”</Ability>
+      <Behaviour ID="0">[拼点胜利] 下一幕对随机1名友方施加1层“强壮”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703414">
+      <LocalizedName>喔喔喔～！！！！</LocalizedName>
+      <Ability>[战斗开始时] 对全体友方施加1层“强壮”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703415">
+      <LocalizedName>咴咴咴咴咴！！！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对目标施加“感化”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703416">
+      <LocalizedName>咴咴咴～！！！</LocalizedName>
+      <Ability/>
+      <Behaviour ID="0">[命中] 下一幕对目标施加1层“麻痹”</Behaviour>
+      <Behaviour ID="1">[命中] 下一幕对目标施加1层“麻痹”</Behaviour>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703421">
+      <LocalizedName>强劲的筋腱之音</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703422">
+      <LocalizedName>永生难忘的旋律</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703423">
+      <LocalizedName>阴暗的音乐圣地</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703424">
+      <LocalizedName>爆裂的旋律</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703425">
+      <LocalizedName>合奏</LocalizedName>
+      <Ability>[战斗开始时] 对随机1名友方施加2层“强壮”、2层“忍耐”、2层“迅捷”和2层“守护”，对目标施加2层“虚弱”、2层“解除武装”、2层“束缚”和2层“易损”</Ability>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703426">
+      <LocalizedName>巅峰合唱</LocalizedName>
+      <Ability>[战斗开始时] 下一幕对指定目标施加10层“易损”和5层“麻痹”</Ability>
+    </BattleCardDesc>
+
+
+    <!--브레멘 2차-->
+    <BattleCardDesc ID="707401">
+      <LocalizedName>不祥之音</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707402">
+      <LocalizedName>协奏</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707403">
+      <LocalizedName>华丽的音律</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707404">
+      <LocalizedName>音乐疗法</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="707405">
+      <LocalizedName>和声</LocalizedName>
+    </BattleCardDesc>
+
+  </cardDescList>
+</BattleCardDescRoot>

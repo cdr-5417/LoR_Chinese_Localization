@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardAbilityDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <BattleCardAbility ID="energy1">
+    <Desc>[使用时] 恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy2">
+    <Desc>[使用时] 恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy4">
+    <Desc>[使用时] 恢复4点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energy1paralysis1">
+    <Desc>[使用时] 恢复1点光芒；下一幕受到1层“麻痹”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawAndEnergy">
+    <Desc>[使用时] 恢复1点光芒，抽取1张书页。</Desc>
+  </BattleCardAbility>
+    
+  <BattleCardAbility ID="recoverHp1">
+    <Desc>[使用时] 恢复1点体力</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="quickness1">
+    <Desc>[使用时] 下一幕获得1层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="quickness2">
+    <Desc>[使用时] 下一幕获得2层“迅捷”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2">
+    <Desc>[使用时] 下一幕获得2层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance1emotion">
+    <Desc>[使用时] 下一幕获得1层“忍耐”，若情感等级不低于3级，则改为获得2层</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="protection2">
+    <Desc>[使用时] 下一幕获得2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="protection3">
+    <Desc>[使用时] 下一幕获得3层“守护”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="strength1">
+    <Desc>[使用时] 下一幕获得1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength2">
+    <Desc>[使用时] 下一幕获得2层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength3">
+    <Desc>[使用时] 下一幕获得3层“强壮”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="protection3start">
+    <Desc>[战斗开始时] 获得3层“守护”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="protection1friend">
+    <Desc>[使用时] 下一幕对全体友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="endurance1friend">
+    <Desc>[使用时] 下一幕对全体友方施加1层“忍耐”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="endurance2friend">
+    <Desc>[使用时] 下一幕对全体友方施加2层“忍耐”</Desc>
+  </BattleCardAbility>
+    
+  <BattleCardAbility ID="discard_lowest">
+    <Desc>[使用时] 弃置1张费用最低的书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardall">
+    <Desc>[使用时] 弃置所有书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discardAndEnergy">
+    <Desc>[使用时] 弃置1张费用最低的书页，恢复2点光芒</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="drawDiscard">
+    <Desc>弃置本书页时，抽取1张书页</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="drawCard">
+    <Desc>[使用时] 抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard2">
+    <Desc>[使用时] 抽取2张书页</Desc>
+  </BattleCardAbility>
+  
+  
+  <BattleCardAbility ID="power_2">
+    <Desc>[使用时] 本书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2fullCard">
+    <Desc>[使用时] 若自身手牌数量不少于7张，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2speed6">
+    <Desc>[使用时] 若速度不低于6，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry1">
+    <Desc>[使用时] 若自身体力不高于25%，则所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1Hp">
+    <Desc>[使用时] 若自身体力不高于25%，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2Hp">
+    <Desc>[使用时] 若自身体力不高于25%，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="clashPowerUp">
+    <Desc>[拼点开始时] 对自身造成5点伤害，本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="otherAlly2protection2">
+    <Desc>[使用时] 对随机2名其他友方施加2层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="gainNegative1">
+    <Desc>[使用时] 积累1点负面情感</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1self">
+    <Desc>[使用时] 本书页的费用减少1（最多2次）</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="tomerry2">
+    <Desc>[使用时] 对自身造成7点伤害，所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+    
+  <BattleCardAbility ID="ally2protection1thisRound">
+    <Desc>[战斗开始时] 对随机2名友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="enemy1weak1thisRound">
+    <Desc>[战斗开始时] 对随机1名敌方施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="enemy2weak1thisRound">
+    <Desc>[战斗开始时] 对随机2名敌方施加1层“虚弱”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally1strength1thisRound">
+    <Desc>[战斗开始时] 对随机1名友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="ally2strength1thisRound">
+    <Desc>[战斗开始时] 对随机2名友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="energy1hp">
+    <Desc>[使用时] 若体力不高于50%，则恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperUnique">
+    <Desc>[使用时] 获得“坚韧”效果，持续4幕</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="sweeperOnly">
+    <Desc>[使用时] 本书页所有攻击型骰子获得“[命中] 恢复2点体力”</Desc>
+  </BattleCardAbility>
+  
+  <!-- warp crew -->
+  <BattleCardAbility ID="warpSkill">
+    <Desc>[使用时] 成功概率等于（“充能”层数×9.9）%，消耗全部“充能”。</Desc>
+    <Desc>[成功] 本书页所有骰子的威力+8
+[失败] 对自身造成20点伤害</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="power3costCharge"> <!-- If no '충전',  '이 책장의 모든 주사위 위력 +3' is not activated.-->
+    <Desc>[使用时] 消耗3层“充能”，使本书页所有骰子的威力+3</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpOvercharge">
+    <Desc>[使用时] 获得10层“充能”；下一幕陷入“无法行动”状态</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge3">
+    <Desc>[使用时] 获得3层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge4">
+    <Desc>[使用时] 获得4层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge5">
+    <Desc>[使用时] 获得5层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge6">
+    <Desc>[使用时] 获得6层“充能”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="warpCharge2energy1">
+    <Desc>[使用时] 获得2层“充能”，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCardWarp">
+    <Desc>[使用时] 下一幕获得1层“迅捷”。消耗3层“充能”，抽取2张书页。</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="badaCard">
+    <Desc>[拼点开始时] 消耗3层“充能”，使目标书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="badaCardRemake">
+    <Desc>[使用时] 消耗4层“充能”，使本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeProtection">
+    <Desc>[使用时] 消耗2层“充能”，本幕对全体友方施加1层“守护”；下一幕对全体友方施加1层“守护”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="chargeEnergy">
+    <Desc>[使用时] 消耗4层“充能”，恢复3点光芒</Desc>
+  </BattleCardAbility>
+  
+    <!-- 연기 -->
+  <BattleCardAbility ID="smokeSelf2">
+    <Desc>[使用时] 获得2层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf3">
+    <Desc>[使用时] 获得3层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf4">
+    <Desc>[使用时] 获得4层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf7">
+    <Desc>[使用时] 获得7层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokeSelf8">
+    <Desc>[使用时] 获得8层“烟气”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke">
+    <Desc>[使用时] 获得2层“烟气”，恢复1点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="energySmoke2">
+    <Desc>[使用时] 获得2层“烟气”，恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp2smoke">
+    <Desc>[使用时] 消耗2层“烟气”，使本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerup2byselfsmoke9">
+    <Desc>[使用时] 若自身的“烟气”层数不少于9，则本书页所有骰子的威力+2</Desc>
+  </BattleCardAbility>
+  
+    
+  <BattleCardAbility ID="philipEgo">
+    <Desc>仅在情感等级不低于3级时可用</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="liuUnique">
+    <Desc>[使用时] 每有2级情感等级，本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="costDown1emotion3">
+    <Desc>若情感等级不低于3级，则本书页的费用-1</Desc>
+  </BattleCardAbility>
+  <!-- card ability -->
+  <BattleCardAbility ID="gainPositive1">
+    <Desc>[使用时] 积累1点正面情感</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet1">
+    <Desc>[使用时] 向手牌中添加1张随机子弹书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="AddBullet2">
+    <Desc>[使用时] 向手牌中添加2张随机子弹书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard1">
+    <Desc>[使用时] 弃置1张费用最低的书页。</Desc>
+    <Desc>若弃置了子弹书页，则本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="discard2draw1">
+    <Desc>[使用时] 弃置2张费用最低的书页，抽取1张书页。</Desc>
+    <Desc>通过此能力每弃置1张子弹书页，本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="negatePower">
+    <Desc>使用本书页期间，双方的骰子均无法受到威力效果的影响</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUpFriend3">
+    <Desc>[使用时] 下一幕全体友方攻击型骰子的伤害量+2</Desc>
+  </BattleCardAbility>
+  
+  <!-- balance update-->
+  <BattleCardAbility ID="AddBullet1AndDraw">
+    <Desc>[使用时] 向手牌中添加1张随机子弹书页，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <!-- 톱니 신도-->
+  <BattleCardAbility ID="smokeSelf4draw">
+    <Desc>[使用时] 获得4层“烟气”，抽取1张书页</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="smokePowerUp">
+    <Desc>[使用时] 若目标的“烟气”层数不少于2，则本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <!-- 아르갈리아 -->
+  <BattleCardAbility ID="nullifyPower">
+    <Desc>[使用时] 目标下一幕无法受到威力效果的影响</Desc>
+  </BattleCardAbility>
+  <!-- 네짜흐 EGO -->
+  <BattleCardAbility ID="cardPowerDown2target">
+    <Desc>[拼点开始时] 目标书页所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="cardPowerDown4target">
+    <Desc>[拼点开始时] 目标书页所有骰子的威力-4</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="redshoesEgo">
+    <Desc>[战斗开始时] 本幕全体敌方投掷攻击型骰子时，“流血”层数不会减少</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="strength1friendKill">
+    <Desc>击杀目标时，下一幕对全体友方施加1层“强壮”</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="cardPowerDown1targetHighlander">
+    <Desc>[拼点开始时] 若处于“唯一”状态，则目标书页所有骰子的威力-1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="draw1CardAndHighlanderEnergy">
+    <Desc>[使用时] 抽取1张书页，若处于“唯一”状态，则恢复2点光芒</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerUp1highlander">
+    <Desc>[使用时] 若处于“唯一”状态，则本书页所有骰子的威力+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="drawCard3highlander">
+    <Desc>[使用时] 若处于“唯一”状态，则抽取3张书页</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="discard4bullet">
+    <Desc>[使用时] 弃置费用为0的书页，最多4张</Desc>
+    <Desc>通过此能力每弃置1张子弹书页，本书页所有攻击型骰子的威力+1</Desc>
+  </BattleCardAbility>  
+  <BattleCardAbility ID="voidEgo">
+    <Desc>[使用时] 若手牌为空，则本幕对全体敌方施加4层“虚弱”、4层“解除武装”、4层“束缚”、4层“麻痹”；下一幕同样对全体敌方施加上述状态各4层</Desc>
+  </BattleCardAbility>
+
+  <BattleCardAbility ID="slashUp2thisRound">
+    <Desc>[战斗开始时] 本幕斩击威力+2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="dmgUp1thisRound">
+    <Desc>[战斗开始时] 本幕所有攻击型骰子的伤害量+1</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="bleedingSlash1thisRound">
+    <Desc>[战斗开始时] 本幕以斩击攻击命中时，下一幕对目标施加1层“流血”</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="burnPlus">
+    <Desc>[战斗开始时] 本幕通过战斗书页施加“烧伤”时，施加的“烧伤”层数+1</Desc>
+  </BattleCardAbility>
+  
+  <BattleCardAbility ID="powerDown2thisRound">
+    <Desc>[战斗开始时] 本幕所有骰子的威力-2</Desc>
+  </BattleCardAbility>
+  <BattleCardAbility ID="powerDown3thisRound">
+    <Desc>[战斗开始时] 本幕所有骰子的威力-3</Desc>
+  </BattleCardAbility>
+
+</BattleCardAbilityDescRoot>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Zwei Association</GroupName>
+  <Character ID="San">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我不想再失去了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">这次一定要把马斯和璐璐的书……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">照平时的做法来就好……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">马斯和璐璐的事……我并不打算怪罪这里。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">你们尽你们的职责，我尽我的本分，仅此而已。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">璐璐、马斯……还有信任我、愿意跟我来的茱莉亚……对不起。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">小心点，搞不好连我也会死在这里。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……至少给我留一点默哀的时间吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">这种局面，还有希望吗……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我只是抓准了出手的时机。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">现在……也不是说对不起的时候吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">得暂时把私人感情放在一边。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">马斯和璐璐……是你杀的吗？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">……你说得对。你做你该做的，我做我该做的，仅此而已。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">茱莉亚……现在的我，还剩下什么呢……？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Julia">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我会冷静应对的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">希望我们都能平安无事……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">既然躲不掉……那为了大家，我也要赢下来。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">成功了……大家都能平安回去了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">嗯，回去后把这次的冒险好好讲给伊莎多拉听吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">衫……对不起，没能帮上你的忙。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">腿在发抖……我已经撑不下去了吗？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">哪怕只是为了他……我也必须振作起来。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……稍微难过一会儿，应该没关系吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">这种事常有，不能因此动摇。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我也能干得很漂亮嘛！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">虽然难过，但也无可奈何吧……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">衫！！不要……不要就这么离开我……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Walter">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我们和之前来的那些家伙可不一样。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">别自己放下盾牌……也别因他人之故而不慎放下盾牌。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">这可不是儿戏，打起精神来。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">结局早已注定。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">轻而易举。这些书，我们会好好利用的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">是太过轻敌了吗……</BattleDialog>
+      <BattleDialog ID="DEATH_1">还以为十拿九稳的……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">这种事司空见惯。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">虽然遗憾，但活着的人总得活下去。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">浪费时间。你就不该来碍事。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">就这样逐个解决吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">算不上什么难题。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">也太不堪一击了吧，一群乌合之众。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Isadora">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……就是你们这帮家伙，夺走了衫和茱莉亚吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">那么残忍地杀害他们……看来不是什么好对付的角色。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">我可没打算原谅你们……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">赢了……衫、茱莉亚，我替你们报仇了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">……你们落得那般下场，我也有责任。这下，我总算不欠你们了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">该死……这笔账还没跟你们算完呢……！</BattleDialog>
+      <BattleDialog ID="DEATH_1">再给我一次，只要再给我一次机会就好……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不管谁死在这里，我都得做好分内的事。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……我还是没能习惯这种事啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">有人倒下了！请求……支援。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">部长，这边已处理完毕。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">就当是你们罪有应得吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">您刚才就该好好挡下来的。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

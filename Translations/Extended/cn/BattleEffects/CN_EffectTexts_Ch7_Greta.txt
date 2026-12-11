@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Resistance">
+      <Name>抵抗</Name>
+      <Desc>可以抵挡异常状态{0}次。每次抵挡异常状态时，“抵抗”层数减少1。
+与特定书页拼点胜利时，可额外减少“抵抗”层数。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Greta_Meat">
+      <Name>食材！</Name>
+      <Desc>成为格蕾塔的攻击目标。格蕾塔的攻击每次命中此角色时，格蕾塔恢复8点体力。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Greta_Meat_Librarian">
+      <Name>被捕获的司书</Name>
+      <Desc>体力降至0时，被困的司书死亡。受到司书攻击时只受混乱伤害。陷入混乱状态时，下一幕失去体力和混乱抗性并恢复原状。</Desc>
+    </BattleEffectText>
+    
+    <BattleEffectText ID="Resistance_simple">
+      <Name>抵抗</Name>
+      <Desc>可以抵挡异常状态{0}次。每次抵挡异常状态时，“抵抗”层数减少1。</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

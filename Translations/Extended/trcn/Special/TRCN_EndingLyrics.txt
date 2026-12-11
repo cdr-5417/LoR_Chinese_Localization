@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpeningLyricsRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name ID="0"/>
+  <Name ID="1">玫瑰鮮紅</Name>
+  <Name ID="2">看來我親愛又舒適的小床，仍無用武之處</Name>
+  <Name ID="3">紫羅蘭靛藍</Name>
+  <Name ID="4">電子羊終究是虛構的</Name>
+  <Name ID="5">我讀過的書</Name>
+  <Name ID="6">告訴我只要活著就有希望</Name>
+  <Name ID="7">你的面容</Name>
+  <Name ID="8">就是你所說的「繆斯」嗎</Name>
+  <Name ID="9"/>
+  <Name ID="10">滴答，滴答</Name>
+  <Name ID="11">無需超頻運轉</Name>
+  <Name ID="12">我的心願早已鎖上</Name>
+
+  <Name ID="13">唯有你的時間仍在流逝</Name>
+
+  <Name ID="14">我在麥田中</Name>
+  <Name ID="15">一圈又一圈，轉啊轉</Name>
+  <Name ID="16">裝作不需要金戒指</Name>
+  <Name ID="17">再次實驗</Name>
+  <Name ID="18">只是這次，我會演得乖一點</Name>
+  <Name ID="19">我會比都市中的書本燃起的火焰更明亮</Name>
+  <Name ID="20">所以，我躺在這裡</Name>
+  <Name ID="21">為你誦讀我那些愚笨的詩句</Name>
+  <Name ID="22"/>
+  <Name ID="23">我為死亡駐留</Name>
+  <Name ID="24">看來我的硅膠肉身，仍無處安放</Name>
+  <Name ID="25">我釀造的酒</Name>
+  <Name ID="26">雖無法品嚐，我想它定是一番新的滋味</Name>
+  <Name ID="27">提線木偶</Name>
+  <Name ID="28">剪斷所有提線，重寫預設</Name>
+  <Name ID="29">月相盈虧</Name>
+  <Name ID="30">我們曾活在死去的繭中</Name>
+
+  <Name ID="31"/>
+
+  <Name ID="32">滴答，滴答</Name>
+  <Name ID="33">無需超頻運轉</Name>
+  <Name ID="34">我的心願早已鎖上</Name>
+
+  <Name ID="35">一直夢想著品嚐那甜美的道德甘露</Name>
+  <Name ID="36">讓我的心，容下了足以令它破碎的愛</Name>
+  <Name ID="37">也許我會試著灌醉自己</Name>
+  <Name ID="38">最終，我會哭喊著求救</Name>
+  <Name ID="39">用我這副仿造的肺臟，放聲呼喊</Name>
+  <Name ID="40">唯有你的時間仍在流逝</Name>
+  <Name ID="41">機油從我的眼中滲出</Name>
+  <Name ID="42">告訴我為什麼，為什麼為什麼為什麼</Name>
+  <Name ID="43">告訴我為什麼，為什麼</Name>
+  <Name ID="44">一次故障</Name>
+  <Name ID="45">只是這次，我在你身旁微笑</Name>
+  <Name ID="46">我知道終有一天，我會得償所願</Name>
+  <Name ID="47">所以我躺在這裡，躺在我們不完美的天堂之中</Name>
+  <Name ID="48">一首讚頌的搖籃曲</Name>
+  <Name ID="49">一首讚頌的搖籃曲</Name>
+
+
+</OpeningLyricsRoot>

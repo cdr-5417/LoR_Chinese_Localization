@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleCardDescRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <cardDescList>
+    <!-- elena -->
+    <BattleCardDesc ID="703801">
+      <LocalizedName>红爪</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703802">
+      <LocalizedName>吸收</LocalizedName> <!-- has '[On Hit] Recover x HP' ability -->
+    </BattleCardDesc>
+    <BattleCardDesc ID="703803">
+      <LocalizedName>循环</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703804">
+      <LocalizedName>注入</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703805">
+      <LocalizedName>血液扩散</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703806">
+      <LocalizedName>抓挠</LocalizedName>
+    </BattleCardDesc>
+
+    
+    <!-- 주홍십자 -->
+    <BattleCardDesc ID="703811">
+      <LocalizedName>十字剑</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703812">
+      <LocalizedName>冲击打</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703813">
+      <LocalizedName>灼热武器</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703814">
+      <LocalizedName>狂乱一击</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703815">
+      <LocalizedName>阻拦</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703816">
+      <LocalizedName>追击者</LocalizedName>
+    </BattleCardDesc>
+    <BattleCardDesc ID="703817">
+      <LocalizedName>破坏者</LocalizedName>
+    </BattleCardDesc>
+    
+    
+  </cardDescList>
+</BattleCardDescRoot>

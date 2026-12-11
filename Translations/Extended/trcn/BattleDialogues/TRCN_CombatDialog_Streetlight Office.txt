@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Streetlight Office</GroupName>
+  <Character ID="San">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">大家，和平時一樣，別急……穩住。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">想得太多，反而會猶豫不決。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">大家別太勉強自己。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">辛苦大家了！果然，能信得過的只有你們。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">工作也順利完成了，我們差不多該回去了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">都怪我考慮不周……不該憑著含糊的情報就帶你們過來……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">畢竟，彼此都有不能退讓的地方。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這種事……果然還是不適合我啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這也是沒辦法的事。我們也有我們的難處……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mars">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">前輩，現在就開始嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">這把劍看著是大得離譜……但拿來戰鬥完全沒問題。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">不是說裡面有怪物嗎……這不就是正常人嘛。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">劍這種東西，果然還是得看是誰在用啊。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">前輩，您看見了吧？我解決得可比那個小豌豆快多了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">明明再加把勁就能成的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">早知道在來之前跟她說句話了，也不至於留下遺憾。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">跟傳聞比起來，也沒什麼了不起的嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">這種程度的話……我們有勝算。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">感覺馬上就能解決了。只要再撐一會兒……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Lulu">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……前輩，對方看上去不好對付呢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">來啊！放馬過來啊！看我把你們全轟飛！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">打起精神來。只要不掉以輕心，就能贏。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">前輩，見識到我的本事了吧？是不是超級靠得住呀？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">和某個走後門進來的關係戶不一樣，我可是幹得漂漂亮亮的～</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……情況太糟了，我先撤了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哼哼～這種程度，小菜一碟啦！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好好～就讓璐璐來把他們統～統解決掉吧！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">沒剩幾個了！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="LuluAgain">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">來啊，你們這幫狗雜種！！！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">居然還有臉站在這兒。可惡的混賬東西……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">他來這裡，不是為了死得那麼慘的……都是你們害的……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">我為你報仇了，馬斯。這下算是對得起那塊蛋糕了吧？……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">蠢貨……居然栽在這麼弱的傢伙手裡……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">不能就這麼死在這裡……不能連我也死在這裡啊！！！</BattleDialog>
+      <BattleDialog ID="DEATH_1">我還得把那幫混賬的腦袋……全轟飛……！</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">死了一個。得打起精神來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……現在也沒餘力去顧及別人了吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">馬斯他……可是一直戰鬥到了最後。我也不能輸。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要不是因為你，馬斯根本不會死得那麼慘！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">看清楚了吧？我比你們這幫雜碎強多了！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我可沒打算就這麼停下！！！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">沒錯，就是你……我非把你劈開不可。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">嗚啊啊啊啊啊！！！！！閉嘴！！！我一定要砸死你……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">對……就是你。那幫混賬的走狗。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">給我閉嘴！！！</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>RedMist</GroupName>
+  <Character ID="RedMist_MeetBinah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……这氛围可不寻常。你什么来头？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">你说话怎么一副认识我的口气？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……确实不是什么好对付的角色。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……拜托了，给我撕碎敌人的力量。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">那就动真格吧。把你们统统碾碎……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">那股力量……是奇点……？大意了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……在这种地方，居然有人掌握那种力量？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="RedMist_MeetGebura">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……这是在耍什么花招？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">有够恶劣的。你是故意变成我这副模样的？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">那就让我看看，你的本事跟不跟得上我吧……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……还以为有几分像我，结果就只是拙劣的模仿啊。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">这才刚刚开始……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">我还不能停在这儿……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">该死……我要把你们全砸碎……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">动作和我这么像……你到底是……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="RedMist_MeetRoland">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">带给我试炼的，就是你们吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">还是先摸清敌人的实力吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">你们也是收尾人？还是哪个帮派的？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">原来也就是群装腔作势的家伙。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">好吧……你们的斤两，我已经摸清楚了。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">……守护好各自珍视的东西吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">……！妈的，露出破绽了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我可不能输给你们这群莫名其妙的家伙……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Binah_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">且先顾好自身吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">孩子啊……如今这般与你相见，倒生出几分感慨。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">你们愿随我同行，倒也难能可贵。只是莫要太过勉强。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……碎裂吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">退下吧。此处似乎不该由你们插手。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">于如今的你而言，还是太过凶险了啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">是啊。想挡下那孩子的力量，终究还是勉强了些。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">尚未彻底结束，不是吗？</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">倒是有趣。没想到你在那么久以前，便已能驾驭那股力量了……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Gebura_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">过去的……我吗。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">她是我最了解的人，也是我最不了解的人。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">过去的也没什么两样。你们应该很清楚我的战斗方式吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">心情可算不上痛快啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……是啊。那玩意的性能可不容小觑。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">别怕。要相信我们一定能赢。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">气势一旦被压住，就等于输了。别就这么垮了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">光凭我们也足够应付。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">就是那身铠甲吧。为了守护大家而披上的……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">总会有办法破解的。别被吓住。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Roland_MeetRedMist">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">过去的殷红迷雾啊……没什么实感呢。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……这力量真是不讲理啊。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">果然还是招架不住吗……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">还撑得住。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">剩下的人手也还够用。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……冷静点。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">这算是热完身了吗……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

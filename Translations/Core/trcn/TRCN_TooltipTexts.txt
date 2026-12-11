@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!--캐릭터 스탯관련--> 
+  <text id="ui_tooltip_content_ability_hp">體力</text>
+  <text id="ui_tooltip_content_ability_break">混亂抗性</text>
+  <text id="ui_tooltip_content_ability_speeddice">速度骰子</text>
+  <text id="ui_tooltip_content_resistance_slash">&lt;color=#ff0000ff&gt;斬擊&lt;/color&gt;傷害抗性</text>
+  <text id="ui_tooltip_content_resistance_penetrate">&lt;color=#ff0000ff&gt;突刺&lt;/color&gt;傷害抗性</text>
+  <text id="ui_tooltip_content_resistance_hit">&lt;color=#ff0000ff&gt;打擊&lt;/color&gt;傷害抗性</text>
+  <text id="ui_tooltip_content_resistancebreak_slash">&lt;color=#ffff00ff&gt;斬擊&lt;/color&gt;混亂抗性</text>
+  <text id="ui_tooltip_content_resistancebreak_penetrate">&lt;color=#ffff00ff&gt;突刺&lt;/color&gt;混亂抗性</text>
+  <text id="ui_tooltip_content_resistancebreak_hit">&lt;color=#ffff00ff&gt;打擊&lt;/color&gt;混亂抗性</text>
+
+
+  <!--Auto tooltip-->
+  
+  <text id="ui_autotooltip_invitation_storyslot_title">來賓設置</text>
+  <text id="ui_autotooltip_invitation_storyslot_content">&lt;color=#ff5622ff&gt;「接待」&lt;/color&gt;的第一步，是向來賓發送&lt;color=#ff5622ff&gt;「邀請函」&lt;/color&gt;。</text>
+
+  <text id="ui_autotooltip_invitation_storyslotlevelicon_title">故事</text>
+  <text id="ui_autotooltip_invitation_storyslotlevelicon_content">選擇要進行的章節。</text>
+
+  <text id="ui_autotooltip_invitation_invrightdropbookslot_title">所需書籍</text>
+  <text id="ui_autotooltip_invitation_invrightdropbookslot_content">進行該章節所需的書籍。</text>
+
+  <text id="ui_autotooltip_invitation_invcenterdropbookslot_title">持有書籍</text>
+  <text id="ui_autotooltip_invitation_invcenterdropbookslot_content">圖書館當前持有的書籍列表。</text>
+
+  <text id="ui_autotooltip_invitation_sendbutton_title">提交按鈕</text>
+  <text id="ui_autotooltip_invitation_sendbutton_title_pad">提交按鈕 &lt;sprite index=4&gt;</text>
+  
+  <text id="ui_autotooltip_invitation_sendbutton_content">這是準備邀請函的最後一步。</text>
+
+  <text id="ui_autotooltip_invitation_confirmbutton_title">發送按鈕</text>
+  <text id="ui_autotooltip_invitation_confirmbutton_content">邀請函準備完畢後即可發出。</text>
+
+  <!-- Before battle -->
+  <text id="ui_autotooltip_before_battle_character_title">司書信息</text>
+  <text id="ui_autotooltip_before_battle_character_content">參與&lt;color=#ff5622ff&gt;「接待」&lt;/color&gt;的司書信息。</text>
+
+  <text id="ui_autotooltip_before_battle_detail_title">詳細信息</text>
+  <text id="ui_autotooltip_before_battle_detail_content">可以查看所選角色的詳細信息。</text>
+
+  <text id="ui_autotooltip_before_battle_card_title">戰鬥書頁</text>
+  <text id="ui_autotooltip_before_battle_card_content">可查看所選角色在&lt;color=#ff5622ff&gt;「接待」&lt;/color&gt;中使用的戰鬥書頁。</text>
+
+  <text id="ui_autotooltip_before_battle_enemy_title">來賓信息</text>
+  <text id="ui_autotooltip_before_battle_enemy_content">收到邀請函進入圖書館的來賓信息。</text>
+
+  <text id="ui_autotooltip_before_battle_start_title">開幕按鈕</text>
+  <text id="ui_autotooltip_before_battle_start_content">確認所有信息後，點擊該按鈕即可開始戰鬥。</text>
+
+
+  <!-- after battle -->
+  <text id="ui_autotooltip_after_battle_book_title">獲得書籍信息</text>
+  <text id="ui_autotooltip_after_battle_book_content">顯示在&lt;color=#ff5622ff&gt;「接待」&lt;/color&gt;中獲得的書籍信息。
+若戰鬥失敗，則顯示失去的書籍信息。</text>
+
+  <text id="ui_autotooltip_after_battle_gift_title">獲得戰鬥表徵信息</text>
+  <text id="ui_autotooltip_after_battle_gift_content">顯示通過&lt;color=#ff5622ff&gt;「接待」&lt;/color&gt;獲得的戰鬥表徵信息。</text>
+
+  <text id="ui_autotooltip_after_battle_end_title">閉幕按鈕</text>
+  <text id="ui_autotooltip_after_battle_end_content">結束已經完成的&lt;color=#ff5622ff&gt;『接待』&lt;/color&gt;舞臺。</text>
+
+  
+  <!--Feeding Book-->
+  <text id="ui_autotooltip_feedingbook_controlbutton_title">燃燒所獲書籍</text>
+  <text id="ui_autotooltip_feedingbook_controlbutton_content">可以燃燒獲得的書籍。</text>
+
+  <text id="ui_autotooltip_feedingbook_centerbook_title">書籍信息</text>
+  <text id="ui_autotooltip_feedingbook_centerbook_content">可以查看獲得的書籍信息。
+獲得的書籍後續還會用於章節邀請，因此建議保留&lt;color=#ff5622ff&gt;「至少1本」&lt;/color&gt;。</text>
+
+  <text id="ui_autotooltip_feedingbook_rewarditems_title">書籍燃燒獎勵</text>
+  <text id="ui_autotooltip_feedingbook_rewarditems_content">可以查看燃燒書籍後可獲得的獎勵。</text>
+
+  <text id="ui_autotooltip_feedingbook_feedbookbutton_title">燃燒按鈕</text>
+  <text id="ui_autotooltip_feedingbook_feedbookbutton_content">開始燃燒書籍。
+一次&lt;color=#ff5622ff&gt;「最多可燃燒20本」&lt;/color&gt;書籍。</text>
+
+  <!--START BATTLE-->
+
+  <text id="ui_autotooltip_battle_speeddicestop_title">投擲速度骰子</text>
+  <text id="ui_autotooltip_battle_speeddicestop_content">戰鬥開始後，按下空格鍵即可擲骰並確定「速度骰子」的點數。</text>
+
+  <text id="ui_autotooltip_battle_speeddicestop_content_pad">戰鬥開始後，按下&lt;sprite index=0&gt;即可擲骰並確定「速度骰子」的點數。</text>
+
+  <text id="ui_autotooltip_battle_speeddiceinfo_title">速度骰子</text>
+  <text id="ui_autotooltip_battle_speeddiceinfo_content">速度骰子的點數越高，行動越有利：
+-可以攔截速度骰子點數較低的敵方攻擊，使其攻擊目標轉為自己。
+-速度骰子點數越高，行動順序越靠前。</text>
+
+  <text id="ui_autotooltip_battle_selectspeeddice_title">司書速度骰子</text>
+  <text id="ui_autotooltip_battle_selectspeeddice_content">選擇司書的速度骰子。</text>
+
+  <text id="ui_autotooltip_battle_selectcard_title">司書戰鬥書頁</text>
+  <text id="ui_autotooltip_battle_selectcard_content">司書當前持有的戰鬥書頁。
+選擇其中一張。</text>
+
+  <text id="ui_autotooltip_battle_selectenemydice_title">敵方速度骰子</text>
+  <text id="ui_autotooltip_battle_selectenemydice_content">選擇敵方的速度骰子，將其指定為攻擊目標。</text>
+
+  <text id="ui_autotooltip_battle_autubattlealarm_title">快速擲骰</text>
+  <text id="ui_autotooltip_battle_autubattlealarm_content">可通過Q鍵或該圖標開啟或關閉快速擲骰。
+開啟後，戰鬥中的每次拼點會自動擲骰並確定點數，讓戰鬥流程更流暢。
+若關閉該功能，玩家需要在每次拼點時手動按鍵擲骰。</text>
+  
+  <text id="ui_autotooltip_battle_autubattlealarm_content_pad">可開啟或關閉快速擲骰。
+開啟後，戰鬥中的每次拼點會自動擲骰並確定點數，讓戰鬥流程更流暢。
+若關閉該功能，玩家需要在每次拼點時手動按鍵擲骰。</text>
+
+
+  <text id="ui_autotooltip_battle_autoequipcard_title">自動分配戰鬥書頁</text>
+  <text id="ui_autotooltip_battle_autoequipcard_content">自動裝備戰鬥書頁。
+攻擊目標將隨機指定。
+可以更快速地進行戰鬥。</text>
+
+
+  <text id="ui_autotooltip_battle_battlearrowview_title">攻擊目標顯示圖標</text>
+  <text id="ui_autotooltip_battle_battlearrowview_content">可以查看司書與來賓的攻擊目標。
+按下小鍵盤1、2、3或點擊圖標即可查看。</text>
+  <text id="ui_autotooltip_battle_battlearrowview_content_pad">可以查看司書與來賓的攻擊目標。
+點擊圖標即可查看。</text>
+  
+  
+  <text id="ui_autotooltip_battle_startbattle_title">戰鬥開始</text>
+  <text id="ui_autotooltip_battle_startbattle_content">擲出速度骰子後，按下空格鍵或點擊圖標即可開始戰鬥。</text>
+
+  <text id="ui_autotooltip_battle_startbattle_content_pad">擲出速度骰子後，按下&lt;sprite index=4&gt;即可開始戰鬥。</text>
+  
+  
+  
+  <!--Creature Battle-->
+  <text id="ui_autotooltip_creaturebattle_selectenemy_title">選擇目標</text>
+  <text id="ui_autotooltip_creaturebattle_selectenemy_content">點擊目標。</text>
+  <text id="ui_autotooltip_creaturebattle_selectenemy_content_pad">選擇目標。</text>
+
+  <text id="ui_autotooltip_creaturebattle_passivealarm_title">被動能力</text>
+  <text id="ui_autotooltip_creaturebattle_passivealarm_content">可以查看所選目標的被動能力。</text>
+
+  <text id="ui_autotooltip_creaturebattle_tolerancealarm_title">抗性</text>
+  <text id="ui_autotooltip_creaturebattle_tolerancealarm_content">可以查看所選目標的抗性。</text>
+
+
+  <!--Librarian Character Slot-->
+  <text id="ui_autotooltip_sephirah_librarianslot_title">司書欄</text>
+  <text id="ui_autotooltip_sephirah_librarianslot_content">選擇該樓層的司書，即可進入戰鬥書頁界面。</text>
+
+
+  
+  <!--20210521 add-->
+  <text id="ui_autotooltip_battlepage_currentequiped_title">當前裝備的戰鬥書頁</text>
+  <text id="ui_autotooltip_battlepage_currentequiped_content">可以查看當前裝備的戰鬥書頁。</text>
+
+  <text id="ui_autotooltip_battlepage_inventory_title">持有的戰鬥書頁</text>
+  <text id="ui_autotooltip_battlepage_inventory_content">玩家當前持有的戰鬥書頁。</text>
+
+  <text id="ui_autotooltip_librarianinfo_customizebutton_title">自定義司書</text>
+  <text id="ui_autotooltip_librarianinfo_customizebutton_content">可以自定義司書。</text>
+
+  <text id="ui_autotooltip_librarianinfo_gift_title">戰鬥表徵</text>
+  <text id="ui_autotooltip_librarianinfo_gift_content">可以查看持有的戰鬥表徵。</text>
+
+  <text id="ui_autotooltip_librarianinfo_battlepage_title">戰鬥書頁</text>
+  <text id="ui_autotooltip_librarianinfo_battlepage_content">可以從司書信息切換至戰鬥書頁。</text>
+
+  <text id="ui_autotooltip_librarianinfo_equippage_title">核心書頁</text>
+  <text id="ui_autotooltip_librarianinfo_equippage_content">可以從司書信息切換至核心書頁。</text>
+ <!--update complete 20210521-->
+  
+  <!-- 번역 보내야하는 곳 -->
+  <!--20210525-->
+  <!--EquipPage-->
+  <text id="ui_autotooltip_equippage_clickinvenbook_title">持有的核心書頁</text>
+  <text id="ui_autotooltip_equippage_clickinvenbook_content">玩家&lt;color=#ff5622ff&gt;持有&lt;/color&gt;的核心書頁。</text>
+
+  <text id="ui_autotooltip_equippage_invenbookinfo_title">所選核心書頁信息</text>
+  <text id="ui_autotooltip_equippage_invenbookinfo_content">所選核心書頁的信息。
+可以查看其擁有的&lt;color=#ff5622ff&gt;戰鬥書頁、被動能力和抗性&lt;/color&gt;。</text>
+  
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_title">當前裝備的核心書頁信息</text>
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_content">當前裝備的核心書頁信息。</text>
+
+  <text id="ui_autotooltip_equippage_equipbuttonalarm_title">裝備按鈕</text>
+  <text id="ui_autotooltip_equippage_equipbuttonalarm_content">點擊該按鈕即可裝備核心書頁。</text>
+
+  <text id="ui_autotooltip_equippage_changecurrentequipalarm_title">更換後的核心書頁信息</text>
+  <text id="ui_autotooltip_equippage_changecurrentequipalarm_content">可以查看更換後的核心書頁信息。</text>
+
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_emptybattlepagealarm_title">戰鬥書頁已清空</text>
+  <text id="ui_autotooltip_equippage_selfequipedbookinfo_emptybattlepagealarm_content">戰鬥書頁將歸屬於核心書頁。
+更換核心書頁後，請重新確認戰鬥書頁。</text>
+
+  <!--Keter Levelup Possible-->
+  <text id="ui_autotooltip_keter_questalarm_title">當前樓層課題</text>
+  <text id="ui_autotooltip_keter_questalarm_content">每個樓層都有各自的&lt;color=#ff5622ff&gt;課題&lt;/color&gt;。
+完成課題後即可進行異想體戰鬥。</text>
+
+  <text id="ui_autotooltip_keter_possiblecreaturebattle_title">異想體戰鬥</text>
+  <text id="ui_autotooltip_keter_possiblecreaturebattle_content">完成指定樓層的&lt;color=#ff5622ff&gt;課題後，將開啟異想體戰鬥&lt;/color&gt;。
+在異想體戰鬥中獲勝後，樓層的完成階段將會提升。</text>
+
+  <text id="ui_autotooltip_keter_librarylevelalarm_title">當前圖書館危險度</text>
+  <text id="ui_autotooltip_keter_librarylevelalarm_content">顯示圖書館當前的危險度。
+樓層的完成階段提升時，危險度也會隨之上升。
+危險度達到最大值後，&lt;color=#ff5622ff&gt;圖書館評級&lt;/color&gt;將會提升。</text>
+
+
+
+  <!--Battle Setting Remain Wave-->
+  <text id="ui_autotooltip_battlesetting_remainstagebuttonalarm_title">剩餘舞臺</text>
+  <text id="ui_autotooltip_battlesetting_remainstagebuttonalarm_content">一次接待有時會包含多個舞臺。
+可以查看本次接待的剩餘舞臺數。</text>
+
+
+  <text id="ui_autotooltip_battlesetting_remainstageinfoalarm_title">戰鬥順序</text>
+  <text id="ui_autotooltip_battlesetting_remainstageinfoalarm_content">可以直觀地查看舞臺的進行順序和數量。</text>
+
+  <!--Battle Setting Possible Floor-->
+  <text id="ui_autotooltip_battlesetting_possiblefloorinfo_title">可接待樓層</text>
+  <text id="ui_autotooltip_battlesetting_possiblefloorinfo_content">顯示可以參與接待的樓層。</text>
+  
+  <!--Malkuth Open-->
+  <text id="ui_autotooltip_malkuth_firstopen_allsephirahhighlight_title">已開放樓層</text>
+  <text id="ui_autotooltip_malkuth_firstopen_allsephirahhighlight_content">顯示當前可以使用的樓層信息。</text>
+  
+  <text id="ui_autotooltip_malkuth_firstopen_floorhighlight_title">新開放的樓層</text>
+  <text id="ui_autotooltip_malkuth_firstopen_floorhighlight_content">滿足條件後將開放新的樓層。
+該樓層會顯示新的司書。</text>
+  
+  <text id="ui_autotooltip_malkuth_firstopen_floorinfohighlight_title">新開放樓層信息</text>
+  <text id="ui_autotooltip_malkuth_firstopen_floorinfohighlight_content">顯示新開放樓層的信息。
+會顯示各樓層的司書、樓層課題、異想體書頁等信息。</text>
+
+
+</localize>

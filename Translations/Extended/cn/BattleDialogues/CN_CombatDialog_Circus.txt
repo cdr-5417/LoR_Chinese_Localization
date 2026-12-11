@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Circus</GroupName>
+  <Character ID="Ema">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">大家都过来，开始演出吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哪怕眼前一片漆黑，我也不会害怕。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">敌人就在前面，大概七步远。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">小心点，千万别乱动。我会给你指路的。</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">安吉拉大人看到我们的演出了吗？</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">这么一来，团长就能把幸福带给更多人了吧。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_2">……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_3">像这样一步步来就好。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_4">好像比想象中适应得更快呢。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_5">你可得看清楚了告诉我哦？我一个人可做不到。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_6">没关系，我相信诺亚，听你的指挥就好。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_7">面前还有多少敌人……又有谁死了……我全都不知道。</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_8">什么都看不见……好害怕，真的好害怕啊……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_9">没有了替我指路的朋友……我该怎么迈出脚步才好……？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">但愿这能让演出变得更加华丽……</BattleDialog>
+      <BattleDialog ID="DEATH_1">谢谢各位……陪伴我们直到演出结束。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Noah">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">大家都过来，开始演出吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哪怕眼前一片漆黑，我也不会害怕。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">敌人就在前面，大概七步远。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">小心点，千万别乱动。我会给你指路的。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……什么都听不见，也什么都看不见。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

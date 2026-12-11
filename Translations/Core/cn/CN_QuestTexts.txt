@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<localize xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<text id="quest_keter1_1">发送邀请函</text>
+	<text id="quest_keter1_2">获得[芬恩]之书</text>
+	<text id="quest_keter2_1">开放图书馆下层的所有楼层</text>
+	<text id="quest_keter2_2">达成都市怪谈</text>
+	<text id="quest_keter2_3">达成都市传说</text>
+	<text id="quest_keter3_1">开放图书馆中层的所有楼层</text>
+	<text id="quest_keter3_2">达成都市恶疾</text>
+	<text id="quest_keter3_3">达成都市梦魇</text>
+  <text id="quest_keter4_1">开放图书馆上层的所有楼层</text>
+  <text id="quest_keter4_2">达成都市之星</text>
+  <text id="quest_keter5_1">？？？</text>
+
+  <text id="quest_malkuth1_1">获得[钢铁兄弟]之书</text>
+	<text id="quest_malkuth2_1">在战斗中对司书使用异想体书页</text>
+	
+	<text id="quest_malkuth2_3">获得[扭曲]之书</text>
+	<text id="quest_malkuth3_1">获得[谢肉祭]之书</text>
+	<text id="quest_malkuth3_2">获得[视线事务所]之书</text>
+	<text id="quest_malkuth3_3">获得[阿洛科]之书</text>
+  <text id="quest_malkuth4_1">获得[清道夫]之书</text>
+  <text id="quest_malkuth4_2">获得[食指奉行者]之书</text>
+  
+	<text id="quest_yesod1_1">获得[杰克]之书</text>
+	<text id="quest_yesod1_2">获得[皮埃尔]之书</text>
+	<text id="quest_yesod2_1">3名司书达到情感等级2后完成舞台</text>
+	<text id="quest_yesod2_2">获得[沃尔特]之书</text>
+	<text id="quest_yesod2_3">查看Malkuth的第三段剧情</text>
+	<text id="quest_yesod3_1">获得[句点事务所]之书</text>
+	<text id="quest_yesod3_2">获得[李伟]之书</text>
+	<text id="quest_yesod3_3">获得[视线事务所]之书</text>
+  <text id="quest_yesod4_1">获得[汤吗丽]之书</text>
+  <text id="quest_yesod4_2">获得[人偶]之书</text>
+  <text id="quest_yesod4_3">获得[WARP清扫人员]之书</text>
+  <text id="quest_yesod5_1">完成历史层完全开放</text>
+  
+	<text id="quest_hod1_1">获得[璐璐]之书</text>
+	<text id="quest_hod2_1">仅使用费用为奇数的书页完成一场接待</text>
+	<text id="quest_hod2_2">获得[奥尔佳]之书</text>
+	<text id="quest_hod2_3">查看Yesod的第三段剧情</text>
+	<text id="quest_hod3_1">获得[谢肉祭]之书</text>
+	<text id="quest_hod3_2">获得[萨尔瓦多]之书</text>
+  <text id="quest_hod4_1">获得[し协会]之书</text>
+  <text id="quest_hod4_2">获得[笑面]之书</text>
+  <text id="quest_hod5_1">完成科技层完全开放</text>
+  
+	<text id="quest_netzach1_1">获得[Zwei南部6科之书Ⅰ]</text>
+	<text id="quest_netzach2_1">在没有司书阵亡的情况下完成一场接待</text>
+	<text id="quest_netzach2_2">获得[景美]之书</text>
+	<text id="quest_netzach2_3">查看Hod的第三段剧情</text>
+	<text id="quest_netzach3_1">获得[句点事务所]之书</text>
+	<text id="quest_netzach3_2">获得[萨尔瓦多]之书</text>
+  <text id="quest_netzach4_1">获得[楔子事务所]之书</text>
+  <text id="quest_netzach4_2">获得[艾玛]之书</text>
+  <text id="quest_netzach4_3">获得[不稳定的哭泣之子]之书</text>
+  <text id="quest_netzach5_1">完成文学层完全开放</text>
+
+  <text id="quest_tiphereth1_1">获得[小夜]之书</text>
+  <text id="quest_tiphereth1_2">获得[喵呜]之书</text>
+  <text id="quest_tiphereth2_1">获得[汤吗丽]之书</text>
+  <text id="quest_tiphereth2_2">获得[奥斯卡]之书</text>
+  <text id="quest_tiphereth2_3">完成[楔子事务所]接待</text>
+	<text id="quest_tiphereth3_1">获得[不稳定的哭泣之子]之书</text>
+  <text id="quest_tiphereth4_1">完成[六协会1科]接待</text>
+  <text id="quest_tiphereth4_2">获得[六协会1科]之书</text>
+  <text id="quest_tiphereth4_3">获得[椿]之书</text>
+  <text id="quest_tiphereth5_1">完成历史层完全开放</text>
+
+  <text id="quest_gebura1_1">获得[清道夫]之书</text>
+  <text id="quest_gebura1_2">获得[し协会]之书</text>
+  <text id="quest_gebura1_3">获得[柳真]之书</text>
+  <text id="quest_gebura2_1">获得[食指奉行者]之书</text>
+  <text id="quest_gebura2_2">获得[笑面]之书</text>
+  <text id="quest_gebura2_3">获得[王]之书</text>
+  <text id="quest_gebura3_1">完成[苍蓝残响]接待</text>
+  <text id="quest_gebura3_2">获得[齿轮信徒]之书</text>
+  <text id="quest_gebura4_1">获得[殷红迷雾]之书</text>
+  <text id="quest_gebura5_1">完成自然层完全开放</text>
+
+  <text id="quest_chesed1_1">获得[人偶]之书</text>
+  <text id="quest_chesed1_2">获得[沉重人偶]之书</text>
+  <text id="quest_chesed1_3">获得[艾玛]之书</text>
+  <text id="quest_chesed2_1">获得[食指奉行者]之书</text>
+  <text id="quest_chesed2_2">获得[WARP清扫人员]之书</text>
+  <text id="quest_chesed2_3">获得[萝丝]之书</text>
+  <text id="quest_chesed3_1">获得[尼莫]之书</text>
+  <text id="quest_chesed3_2">获得[玛蒂娜]之书</text>
+  <text id="quest_chesed3_3">获得[巴达]之书</text>
+  <text id="quest_chesed4_1">获得[食指]之书</text>
+  <text id="quest_chesed4_2">获得[以斯帖]之书</text>
+  <text id="quest_chesed4_3">获得[尼可莱]之书</text>
+  <text id="quest_chesed5_1">完成语言层完全开放</text>
+
+  <text id="quest_binah1_1">获得[罗威尔]之书</text>
+  <text id="quest_binah1_2">获得[梅]之书</text>
+  <text id="quest_binah1_3">获得[塞希尔]之书</text>
+  <text id="quest_binah2_1">获得[六协会1科]之书</text>
+  <text id="quest_binah2_2">获得[椿]之书</text>
+  <text id="quest_binah3_1">获得[殷红迷雾]之书</text>
+  <text id="quest_binah3_2">获得[尼可莱]之书</text>
+  <text id="quest_binah3_3">获得[缪]之书</text>
+  <text id="quest_binah4_1">获得[邵]之书</text>
+  <text id="quest_binah4_2">获得[하나协会]之书</text>
+  <text id="quest_binah4_3">完成社会层完全开放</text>
+  <text id="quest_binah4_4">总类层完成阶段达到5</text>
+  
+  <text id="quest_hokma1_1">获得[卡洛]之书</text>
+  <text id="quest_hokma1_2">获得[鲍里斯]之书</text>
+  <text id="quest_hokma1_3">获得[卡特丽尔]之书</text>
+  <text id="quest_hokma1_4">获得[丹尼斯]之书</text>
+  <text id="quest_hokma2_1">获得[以斯帖]之书</text>
+  <text id="quest_hokma2_2">获得[休伯特]之书</text>
+  <text id="quest_hokma2_3">获得[格洛丽亚]之书</text>
+  <text id="quest_hokma3_1">获得[鲁道夫]之书</text>
+  <text id="quest_hokma3_2">获得[马克西姆]之书</text>
+  <text id="quest_hokma4_1">获得[rnfmabj]之书</text>
+  <text id="quest_hokma4_2">获得[하나协会]之书</text>
+  <text id="quest_hokma4_3">完成艺术层完全开放</text>
+  <text id="quest_hokma4_4">总类层的完成阶段达到5</text>
+  
+  <text id="quest_getbook">获得[???]之书</text>
+  <text id="quest_battle">完成[???]接待</text>
+</localize>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<WhiteNightTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <param key="first" index="1">“你是使徒，我要把我的教会建造在这磐石上，阴间的权柄，不能胜过他。”</param>
+
+  <param key="second" index="2">“请告诉我们，什么时候有这些事呢？”</param>
+
+  <param key="third" index="3">“您要我们吩咐火从天上降下来，烧灭他们吗？”</param>
+
+  <param key="fourth" index="4">“他给那两名使徒起名叫半尼其，就是‘雷子’的意思。”</param>
+
+  <param key="fifth" index="5">“使徒说：‘将父显给我们看，我们就知足了。’”</param>
+
+  <param key="sixth" index="6">“他看见使徒，就对他说：‘跟从我来。’使徒就起来跟从了他。”</param>
+
+  <param key="seventh" index="7">“从前，那城里有一个人，名叫使徒，向来在那城里行邪术，妄自尊大，使百姓惊奇。”</param>
+
+  <param key="eighth" index="8">“使徒对其他门徒说：‘我们也去和他同死吧！’”</param>
+
+  <param key="ninth" index="9">“使徒回答说：‘您是他的儿子，您是王。’”</param>
+
+  <param key="tenth" index="10">“使徒问说：‘为什么向我们显现自己，却不向世人显现呢？’”</param>
+
+  <param key="eleventh" index="11">“从今以后，人都不要搅扰我，因为我身上带着他的印记。”</param>
+
+  <param key="twelveth" index="12">“我不是拣选了你们十二个吗？但你们中间有一个是魔鬼。”</param>
+</WhiteNightTextRoot>

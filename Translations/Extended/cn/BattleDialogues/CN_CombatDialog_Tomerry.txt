@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Tomerry</GroupName>
+  <Character ID="Tomerry">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">妈妈说，只要把书带回去就会给我们奖励。会是什么奖励呢！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">这里好像比我们的小镇还要宽敞……还有好多像妈妈一样小小的人……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">乖孩子不管做什么都不能抱怨！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要是把这一大堆书全抱回去，妈妈一定会很高兴吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">说不定不只是妈妈，连爸爸都会夸我们呢！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……好空虚。感觉自己像是消失了一样。好难过……要哭出来了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">他们好像比欺负小镇的那些坏家伙还要厉害……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我的朋友们……都好疼、好难受……该怎么办呀……？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">啊……妈、妈妈可能会惩罚我们……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">我们是来守护小镇的居民与和平的！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">只要像这样努力……妈妈就会夸奖我们了吧？好开心……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">你们也喜欢一起玩吗？我也超喜欢，太好玩了！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Tomerry_Phase2">
+    <Type ID="START_BATTLE"/>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">一个人太孤单了，我受不了了……我到哪里去了？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……你在哪？我好害怕……快到我身边来。汤米……汤米。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">既然不懂爱的力量……那就好好体会一下吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">这就是欺负我的惩罚。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……为了亲爱的妈妈。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="LoveTownPeople">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">打下去……再……打下……去……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">大家一起……把他们……折成星星吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">坏……人必须受到严厉的……惩罚……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">我会为了……大……家，加油的……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">我讨厌疼……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">我要成为……能帮上大家的人……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">妈……妈说过，不要勉强自己……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">爱是美……好的东西……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">没关系……只要有我们的爱……就能战胜一切……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">要去领……奖励了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">这次会给什……么奖励呢……我也想变得像汤吗丽那么大……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">我绝不会……输给任何人……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">这就是爱……的力量……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">不要小看这份浓烈的爱……的力量……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不……想死……</BattleDialog>
+      <BattleDialog ID="DEATH_1">我想和亲爱的小镇居民们在……一起……</BattleDialog>
+      <BattleDialog ID="DEATH_2">我……被打倒……了……</BattleDialog>
+      <BattleDialog ID="DEATH_3">好可怕……救……救救我……</BattleDialog>
+      <BattleDialog ID="DEATH_4">我知……道错……了……以后再也不敢……了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">好像……要只剩我一个人了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我不想……被欺负……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">要是能一起懂得爱，该多好啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">不要欺……负我们的镇……民……求你了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">不……不是该逃跑了吗……？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">照……样揍回去就……行了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">没……事的……那种程……度还打……不中我……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">那家伙……被我打……倒了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">我们……一定能做……到的……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">还……还能继……续战斗……</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>HanaAssociation</GroupName>
+  <Character ID="Hana_Fixer_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">活得久了，還真是什麼稀奇古怪的地方都能來上一遭啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">和報告裡說的一樣呢。雖然……完全不像圖書館就是了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">還看到了些眼熟的裝束呢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">就是這麼奪走踏入此地的來賓們的力量嗎……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">不管怎樣……今後應該會經常見面，請多指教了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">果然很棘手啊……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">但願這些書能幫我們摸清這座圖書館的底細。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">回去之後可有得彙報了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">不知部長是否平安無事……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">似乎已經處理好了……我們回去吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">太不小心了……</BattleDialog>
+      <BattleDialog ID="DEATH_1">這也是無可奈何的結果嗎……</BattleDialog>
+      <BattleDialog ID="DEATH_2">果然……單憑我們的力量……</BattleDialog>
+      <BattleDialog ID="DEATH_3">至少……拖住他們的腳步……</BattleDialog>
+      <BattleDialog ID="DEATH_4">雖然遺憾……但也差不多該放棄了吧。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……還是得竭盡全力。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">應該還撐得住……肯定沒問題。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……其他各位都沒什麼大礙吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">就快結束了……大家再堅持一下。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">還不至於致命。至少現在還不至於……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">露出破綻了。看來您相當急躁呢。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">已經沒剩多少了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我們這邊好像也不太輕鬆啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">絕不放過！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">繼續警戒四周。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Fixer_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">美里奈大人，可以開始了嗎？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">請別擔心，我們會妥善處理的。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">是，我會在旁協助。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">總之……今後應該會經常見面，請多指教了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">我會照常進行的。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">果然很棘手呢……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">但還是順利解決了，沒出什麼大問題呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">各位都沒事吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">每次接這種委託，我都提心吊膽的……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">我應該沒什麼大礙……大家先檢查一下自己的傷勢吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我……沒什麼不甘心的。</BattleDialog>
+      <BattleDialog ID="DEATH_1">抱歉……我恐怕沒法再……</BattleDialog>
+      <BattleDialog ID="DEATH_2">果然……單憑我們的力量……</BattleDialog>
+      <BattleDialog ID="DEATH_3">是我疏忽了……本該更加留心的……</BattleDialog>
+      <BattleDialog ID="DEATH_4">大意了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">還不至於致命。至少現在還不至於……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……還是盡力而為吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">應該還撐得住。肯定沒問題。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">……其他各位都沒什麼大礙吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">既然橫豎無路可逃，那便堅持到底，絕不倒下。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">露出破綻了。看來您相當焦躁啊。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">不剩多少了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我們這邊也沒什麼餘力。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">絕不放過！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">請繼續警戒四周。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Mirinae">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">集中精神。我們還沒摸清對方的實力。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">拿出成果來吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">希望大家都能充分發揮出自己的實力。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">還指望你們不會這麼輕易落敗呢。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">既有所求，便要做好有所失的覺悟……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">保持鎮定。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">若是辦不到，我們的命數也就到此為止了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">我們也不是毫無準備就來的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">甚至無需預判。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">直到最後都不要放鬆警惕。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">倒是你們，未免太小看我們了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Hana_Harold">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">距離很近……先觀察對手的動向吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">哪怕是這裡，也跟其他都市之星沒什麼兩樣吧……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">美里奈部長，您準備好了嗎？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">倒也沒什麼難的……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">已經是顆高懸於天際的星了嗎……</BattleDialog>
+      <BattleDialog ID="DEATH_1">這股吞噬一切的力量……比想象中還要……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">已經連退路都沒有了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">至少我們這些剩下的人，得振作起來。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">……是啊。再這麼下去，我們會被解決掉的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">要是能就這樣順利解決就好了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">……差不多快結束了。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">他們每個人都強得不容小覷啊……</BattleDialog>
+    </Type>
+    <Type ID="ERROR"/>
+  </Character>
+</BattleDialogRoot>

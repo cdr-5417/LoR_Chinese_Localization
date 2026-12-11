@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>SmilingFaces</GroupName>
+  <Character ID="Wang">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">呵呵，大哥托付的事儿，可得麻溜儿办妥喽。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">那边的，你们也深吸一口气呗～又不是啥坏东西，甭担心。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">哎哟，比打外头瞅着还金碧辉煌呐，晃得人眼都花喽～</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">这都啥玩意儿？就要这几本书是吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">可把人累坏喽～咱这就去接着吃大餐吧？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">挨了一下……有点儿扎得慌啊……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">咱这朋友怪可怜的，这可咋整哟……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">哎呀呀……还没找着乐子呢，这就先走一步喽。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">也就稍微有点儿疼哈～可别叫得太夸张咯～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">可得当心喽～自个儿的身子，得自个儿照看好。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">呼……这烟辣丝丝的，够带劲儿吧？</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Mi">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">打起精神上喽！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">瞅着挺有意思～咱也来活动活动筋骨？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">呼……今儿个这味儿够劲，舒坦呐。呵呵……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">一帮没劲的家伙～我还以为总算能找点乐子了呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">让我瞅瞅……一、二……数儿刚好～</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">甭管啦……是我自个儿一个不留神，挨了这一下子。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">这可不太妙啊……咱还能回得去不？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这帮家伙还挺唬人！咱可不能先怂了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哎呀，真够呛……差点儿栽了个大跟头。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">哎呀，还寻思收拾得差不多了……咋还有剩的呢？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">哎，对喽。这一下可结结实实打中喽～</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Jin">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">可不是嘛，可不是嘛。麻溜儿干完，咱好去吃山珍海味喽。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">那可不，你不说我也正准备着呢。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">要不那啥，咱直接先下手为强，给他们都拿下得了。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">呵呵呵。这帮小子算老几啊，还想跟咱整这出？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">来来，把书都交出来吧。可得好生攒着～拿去孝敬大哥不是？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">最后再嘬一口……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">这可咋整……大哥托付的事儿，咱也推不掉啊……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">瞅着越来越悬乎了，不要紧吧？</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">就这两下子还想护住？一点儿都不疼哟～</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我还寻思是帮硬茬子呢，这么一瞅……净是些没意思的家伙。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这帮家伙可要彻底完犊子喽。</BattleDialog>
+    </Type>
+  </Character>
+	<Character ID="SmilingFaces">
+		<Type ID="START_BATTLE">
+			<BattleDialog ID="START_BATTLE_0">哎呀妈呀？咱干啥非得跟这帮小崽子死磕呀。</BattleDialog>
+			<BattleDialog ID="START_BATTLE_1">听说把这帮家伙拾掇了就能弄到书？苍蓝大哥正用得着呢。</BattleDialog>
+			<BattleDialog ID="START_BATTLE_2">呵呵，敢情大哥也迷上看书啦？</BattleDialog>
+			<BattleDialog ID="START_BATTLE_3">还真挺稀奇哈……那还能咋整，赶紧准备起来吧。</BattleDialog>
+			<BattleDialog ID="START_BATTLE_4">稳着点儿来哟～一个不小心可得栽大跟头。</BattleDialog>
+		</Type>
+		<Type ID="BATTLE_VICTORY">
+			<BattleDialog ID="BATTLE_VICTORY_0">嚯，这给的书瞅着还真不少呢！</BattleDialog>
+			<BattleDialog ID="BATTLE_VICTORY_1">麻溜儿回去吧，别让苍蓝大哥等急喽！</BattleDialog>
+			<BattleDialog ID="BATTLE_VICTORY_2">哎哟，吵死个人啦！你不催我也正打算揣上书走呢。</BattleDialog>
+		</Type>
+		<Type ID="DEATH">
+			<BattleDialog ID="DEATH_0">那啥……这帮家伙可不是善茬儿啊……</BattleDialog>
+			<BattleDialog ID="DEATH_1">这帮家伙吃啥长大的，咋这么猛呢……大意了啊……</BattleDialog>
+			<BattleDialog ID="DEATH_2">这下可坏菜了……往后可咋整啊……？</BattleDialog>
+		</Type>
+		<Type ID="COLLEAGUE_DEATH">
+			<BattleDialog ID="COLLEAGUE_DEATH_0">还扛得住，大伙儿甭瞎操心哈。</BattleDialog>
+			<BattleDialog ID="COLLEAGUE_DEATH_1">我的娘哎……怪吓人的。真没事儿吧……</BattleDialog>
+			<BattleDialog ID="COLLEAGUE_DEATH_2">刚瞅见咱们的人被砍成那样，还要接着硬拼吗？</BattleDialog>
+		</Type>
+		<Type ID="KILLS_OPPONENT">
+			<BattleDialog ID="KILLS_OPPONENT_0">我的娘哎，“砰”一下就没影儿啦？呵呵呵！</BattleDialog>
+			<BattleDialog ID="KILLS_OPPONENT_1">那可不，还能拾掇不了这几个小崽子？</BattleDialog>
+			<BattleDialog ID="KILLS_OPPONENT_2">把心放肚子里，甭瞎操心喽～</BattleDialog>
+		</Type>
+	</Character>
+</BattleDialogRoot>

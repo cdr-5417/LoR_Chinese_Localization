@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>AwlOfNight</GroupName>
+
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">做好準備。說到底，我們來這兒是為了活命。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">別抱怨了，還能多活一陣就該謝天謝地了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">只要把事情辦妥了……至少能免遭肅清吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……回去吧。還得趕緊收拾殘局呢。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">還剩幾個人？還能動嗎？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">雖說……死在哪兒都一樣……</BattleDialog>
+      <BattleDialog ID="DEATH_1">都怪那傢伙，害我們……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">都給我掙扎到最後一刻。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">就這點能耐？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">不想白白送死就給我打起精神來。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……剩下的也趕緊解決吧。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">活著出去才是最要緊的。集中精神。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">……招數還真是五花八門啊。</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="AwlOfNight">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">來這裡，到底是不是個好選擇呢……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">要我說，死在哪兒都沒什麼兩樣。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">怎麼偏偏攤上那種傢伙當頭目……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">都怪那傢伙，連累我們也跟著遭殃。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">不過，要是能帶回有價值的情報，應該還有商量的餘地吧……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">看來已經清理完了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">回去晚了可沒什麼好處，還是趕緊動身吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">真的能拿這些情報……去談判嗎？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">要是他們能睜一隻眼閉一隻眼就好了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">反正也沒地方逃了……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">為什麼我們非得落到這種地步……</BattleDialog>
+      <BattleDialog ID="DEATH_1">這幫瘋子……怎麼會有那種力量……</BattleDialog>
+      <BattleDialog ID="DEATH_2">不管押哪邊，都是白費力氣啊……</BattleDialog>
+      <BattleDialog ID="DEATH_3">早知道會這樣……當時還不如試著逃跑呢……</BattleDialog>
+      <BattleDialog ID="DEATH_4">……也該學會願賭服輸了吧。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這都叫什麼事啊。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">趁現在收手不是更好嗎？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">這局勢可真夠「妙」的。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">只能硬著頭皮上了……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">事態比預想的還要嚴峻了。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">最好儘快解決掉。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">要是能儘快處理完，說不定他們還會重新接納我們。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">怎麼會攤上這種事……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">現在還不是鬆懈的時候。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">只有精準刺穿要害……才能徹底解決吧。</BattleDialog>
+    </Type>
+  </Character>
+  
+</BattleDialogRoot>

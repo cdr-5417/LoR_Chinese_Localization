@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Jaeheon_PuppetThread">
+      <Name>人偶线</Name>
+      <Desc>速度骰子+1。死亡时2幕后复活。层数每减少1，受到8点混乱伤害。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Jaeheon_Mark">
+      <Name>红色标记</Name>
+      <Desc>持续1幕。成为“人偶线”效果添加的速度骰子以及安吉丽卡人偶的所有速度骰子的攻击目标。</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

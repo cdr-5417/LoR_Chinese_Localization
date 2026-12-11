@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Oswald_Daze">
+      <Name>蠱惑</Name>
+      <Desc>持續2幕。無法控制，攻擊友方。拼點失敗時，受到相當於最大混亂抗性5%的混亂傷害。幕結束時若處於混亂狀態，則解除效果，下一幕完全恢復混亂抗性。</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

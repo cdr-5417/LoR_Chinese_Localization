@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Index_1</GroupName>
+  <Character ID="Index">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我们只是遵从指令行事。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">遵从指令的指引……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">无论生死，皆是指令的意志。我并不畏惧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">闭上眼吧……如此便不会看见多余之物……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">即便看不见前方，也依然能感知到吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_5">只需顺从既定的安排，将身体托付出去。指令自会驱使我行动。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_6">你们无权评判我们的所作所为。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_7">我的意志是错的。唯有指令才是正道。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_8">我将灵魂交托于指令之手……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">指令总会引领我们走向正确的道路。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">我们只是恪尽职守，并无恶意。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">指令已执行……我们回去吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">一切都已达成……全都顺利完成了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">那些书不过是执行指令时的附带所得，我们并无贪念。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我不明白……为何要指引我们走上这样的道路……</BattleDialog>
+      <BattleDialog ID="DEATH_1">这亦是指令的意志……我接受。</BattleDialog>
+      <BattleDialog ID="DEATH_2">这便是我的宿命吧，我没有异议……</BattleDialog>
+      <BattleDialog ID="DEATH_3">不应对既定的命运心怀不满。</BattleDialog>
+      <BattleDialog ID="DEATH_4">指令……已执行，这就足够了。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">无可奈何，命运终究无法改变。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">辛苦了。余下的事务就由我们协助处理。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">安心闭上双眼，顺着指令定下的道路前行……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">愿指令与你同在……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">遵从指令而迎来的死亡，是光荣的。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">这是指令的意志，还望理解。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">不做无谓的争斗。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">尚未结束。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">没有问题。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">很遗憾，无法与你们一同走上指令所引领的道路。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

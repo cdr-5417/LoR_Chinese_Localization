@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Pluto_Contracted_1">
+      <Name>契約：自由</Name>
+      <Desc>幕開始時，原始費用不高於3的書頁費用隨機變為0-3。本幕若使用費用為{0}的戰鬥書頁，則幕結束時體力減少25%。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_2">
+      <Name>契約：增幅</Name>
+      <Desc>費用為{0}的戰鬥書頁威力增加3（幕開始時從0-3中隨機決定）。其他戰鬥書頁的威力減少3。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_3">
+      <Name>契約：迅捷</Name>
+      <Desc>幕開始時獲得3層「迅捷」。下一幕獲得「虛弱」和「解除武裝」，層數等於本幕進行單方面攻擊的次數。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_4">
+      <Name>契約：力量</Name>
+      <Desc>幕開始時獲得2層「強壯」。若使用原本具有至少2顆攻擊型骰子的戰鬥書頁（反擊骰子除外），則下一幕陷入混亂狀態。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Contracted_5">
+      <Name>契約：光</Name>
+      <Desc>幕開始時將光芒恢復至最大值。幕結束時，受到與剩餘光芒點數成正比的體力傷害（傷害量＝最大體力×剩餘光芒點數×10%）</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="Pluto_Barrier">
+      <Name>封印結界</Name>
+      <Desc>無法行動，司書可以攻擊。陷入混亂狀態時解除此狀態。</Desc>
+    </BattleEffectText>
+
+    <!-- 플루토 뒤틀림-->
+    <BattleEffectText ID="UnfairProtect">
+      <Name>不當的契約：守護</Name>
+      <Desc>該角色持有「不當的契約：守護」。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="UnfairAtk">
+      <Name>不當的契約：攻擊</Name>
+      <Desc>該角色持有「不當的契約：攻擊」。</Desc>
+    </BattleEffectText>
+    <BattleEffectText ID="UnfairLight">
+      <Name>不當的契約：光</Name>
+      <Desc>該角色持有「不當的契約：光」。</Desc>
+    </BattleEffectText>
+
+  </effectTextList>
+</BattleEffectTextRoot>

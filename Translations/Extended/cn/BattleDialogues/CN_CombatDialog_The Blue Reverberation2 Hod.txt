@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Blue Reverberation2 Hod</GroupName>
+  <Character ID="H_G_Greta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">哈哈哈！那就开始处理食材吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">这些食材还真有意思啊！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">不知道其他家伙干得怎么样了！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">这可真是……碰上稀罕的美味了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH"/>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哎呀……没法再下厨了吗？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">真没劲！全是些不够塞牙缝的家伙。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">这味道可不怎么爽口啊！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">新食谱的灵感正源源不断地冒出来啊！</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Hod">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">这段时间一直看着大家，我也学到了很多。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……只要多少帮上了一点忙就好。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我还撑得住……你们还好吗？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">……得想个好办法。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">嗯、嗯。我没事，我不会就这么倒下的！</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">我并不想践踏您的梦想，只是……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_1">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">Hod大人，您还好吗？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……这也是我自作自受。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">不行……越是轻举妄动，局面越是对我们不利。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">我们还没到完全无路可走的地步。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">必须看清她的动作……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……算是挺过这一关了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_2">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我们现在的处境，也没法担心别人了吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我一点忙都没……帮上……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">只能冷静地……继续前进了。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">粗暴到了极点……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">情况还不算太糟……大概吧……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">还好我们把她解决掉了……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_3">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">真担心其他楼层……大家都平安无事吧……？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">我应该……已经拼尽全力撑到现在了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">对不起，我现在能做的……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">一不小心……可能连我也会……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">局势还没有明显倒向对方……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">总算是……拦下来了……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="H_G_Librarian_4">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">她身上到底长了多少张嘴啊……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY"/>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">该死……大意了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">得看准她的动作，小心躲开……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">那条臭鲨鱼……也太横冲直撞了吧？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">她是真打算把我们当成食材宰了吗……</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">哈啊……那把沉甸甸的武器有够吓人的。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

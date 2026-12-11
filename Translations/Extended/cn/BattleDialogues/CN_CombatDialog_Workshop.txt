@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>Workshop</GroupName>
+  <Character ID="Named">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">准备好开始测试了吗？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">压力……合适。烟气浓度……正好！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">刚好最近浑身发僵呢……来得正好！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">哇哦～！感觉这次的新作会大卖啊！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">正好我有一肚子的问题想搞清楚呢。书在哪儿？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">彻底失败了啊……</BattleDialog>
+      <BattleDialog ID="DEATH_1">不……我还以为……终于能弄明白了……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">越惊险才越刺激嘛！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">反正你也用不上了，这个零件我就借走啦！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">别担心！下次应该不会失败了！</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">头一回见到这种技术！是怎么做到的？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">你们可真有意思！还有什么别的能露一手的吗？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">好，没剩多少了吧？</BattleDialog>
+    </Type>
+  </Character>
+
+  <Character ID="Workshop">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">好，没问题！出发吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">还没在实战里试过……应该没问题吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">对手看着也不怎么难对付嘛！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">只要确认没问题，马上就能交货了。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">我看看……都装填好了吗？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">您辛苦了！我们回去吧？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">还挺好用的嘛！回去就能直接交货了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">不知道能在这里找到什么样的书？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">要是能多收集些情报就好了……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">来都来了，最好能顺便弄到其他帮派的情报。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">糟了……是哪里做错了吗……</BattleDialog>
+      <BattleDialog ID="DEATH_1">不应该啊……到底是哪里出错了……？</BattleDialog>
+      <BattleDialog ID="DEATH_2">不对……我绝没做错！</BattleDialog>
+      <BattleDialog ID="DEATH_3">……还希望这次别再失败的。</BattleDialog>
+      <BattleDialog ID="DEATH_4">我不想就这么结束……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">我看看……挥起来是不是有点沉？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">这里估计得找个别的零件……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">看出问题出在哪儿了吗？</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">武器本身好像没什么大问题。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">集中精力，速战速决吧～</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">真是暴殄天物，拿着这么好的武器不会用……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">好像能学到点东西？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">到底藏着什么天大的秘密啊！</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">把剩下的也收拾干净吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">我的选择果然没错！</BattleDialog>
+    </Type>
+  </Character>
+  
+</BattleDialogRoot>

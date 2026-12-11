@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Brotherhood of Iron</GroupName>
+  <Character ID="Mo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這、這票幹成了，咱們就能換更好的義體了吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">錢、錢、錢！你、你們有這麼多錢，真好啊。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">一、一群怪物，我、我要把你們全剁了！</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">這、這下，我、我們也能換上又帥又結實的身體了！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">辛、辛苦了，夥、夥計們。咱、咱們回去好好歇歇吧。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">到、到底是為了什麼……才把身體都換成機器的……</BattleDialog>
+      <BattleDialog ID="DEATH_1">早、早知道會這樣，還不如當初稍微享受一下人生……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">果、果然跟我想的一樣，也沒多厲害嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">沒、沒法一腳把這傢伙踹飛，還真有點可惜。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">我、我可不想散架啊。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">什、什麼破機器身體……不、不是應該更強一點嗎！</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">謝、謝謝你這段時間一直陪著我……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Arnold">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">這、這地方還挺寬敞的，真稀奇啊……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不、不過比起軟綿綿的肉體，還是鐵疙瘩更抗造吧？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">雖、雖然動起來吵得要命，但還算結實。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">終、終於能和這嘎吱亂響的動靜說再見了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">咱、咱們要不乾脆放個小假？</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">沒、沒法用人類的身軀死去，有點難過啊……</BattleDialog>
+      <BattleDialog ID="DEATH_1">冷、冷冰冰的……意、意外地有些孤單呢。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">絕、絕不會失手的。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">想、想要得到什麼，就得付出代價，這也是沒辦法的事。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">比、比起那種脆皮身子，還是廢鐵更中用吧。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……這、這段時間多謝了。現、現在……希望你能好好安息。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">雖、雖說是一起幹過活的朋友，但、但現在可沒時間回頭看他了。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Consta">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">我、我可是把燃料加滿了才來的！</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">比、比起書，我可能更想要新菜品的試吃券……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">肯、肯定比你們的身子結實吧？</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">咱、咱們真的贏了？！</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">咱、咱們慶祝慶祝，去館子裡吃頓好的吧！</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">早、早知道會這樣，當初就該把好吃的吃個夠……</BattleDialog>
+      <BattleDialog ID="DEATH_1">像、像條狗一樣摸爬滾打，到頭來就交代在這兒了啊。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">哈、哈哈！連、連一拳都扛不住嘛。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">雖、雖然看著像廉價的工坊貨，但力氣還是挺夠用的吧？</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">這、這跟咱們贏了沒什麼兩樣嘛～</BattleDialog>
+    </Type>
+    <Type ID="SPECIAL_EVENT">
+      <BattleDialog ID="SPECIAL_EVENT_0">……不、不敢相信。這、這傢伙突然砰的一聲炸開了……</BattleDialog>
+      <BattleDialog ID="SPECIAL_EVENT_1">……別、別這麼無情嘛，給點時間道個別啊。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleEffectTextRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <effectTextList>
+    <BattleEffectText ID="Oswald_Daze">
+      <Name>蛊惑</Name>
+      <Desc>持续2幕。无法控制，攻击友方。拼点失败时，受到相当于最大混乱抗性5%的混乱伤害。幕结束时若处于混乱状态，则解除效果，下一幕完全恢复混乱抗性。</Desc>
+    </BattleEffectText>
+  </effectTextList>
+</BattleEffectTextRoot>

@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<BattleDialogRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GroupName>The Thumb</GroupName>
+  <Character ID="Thumb_WithBoss">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Thumb_NoBoss">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">廢話到此為止。還有什麼好說的？</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">不必猶豫，直接動手吧。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_2">若是信口胡言，哪怕出於無心，也是失禮之罪。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_3">對方的級別在我們之上……注意禮數。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_4">只需把分內之事辦妥便是……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">差事已了，回去覆命吧。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">渾身痠痛啊……對手確實不好對付。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_2">有了這本書……應該就能壓制住那幫傢伙了。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_3">幾位都很難對付……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_4">其中記載的情報，應該能派上大用場。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……該死，居然就這麼結束了。</BattleDialog>
+      <BattleDialog ID="DEATH_1">……</BattleDialog>
+      <BattleDialog ID="DEATH_2">既是公平賭上的性命……死亦無怨……</BattleDialog>
+      <BattleDialog ID="DEATH_3">……我已盡了自己的本分。</BattleDialog>
+      <BattleDialog ID="DEATH_4">怨不得旁人……只怪我實力不濟。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">無論什麼情況，都該毫無怨言地將該做的事做完。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">盡責之人，無需憐憫。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">顧好自己即可。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_3">臨終之際若是失了體面，未免太過難看。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_4">目前尚無大礙。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">身上已經開始痠痛了……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">早些了斷，於你我都好……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">說到底，不過是各司其職。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_3">一味手下留情，可算不上禮數。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_4">心懷敬意卻不全力以赴，才是失禮。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Kalo">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">即便身處敵陣，對方也是都市之星……禮數還是要守。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">他們的邀約不容回絕。就當作是榮幸吧。</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">彼此恪守禮數，豈不美哉？</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">一筆乾淨利落、不留後患的報酬。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……直至最後，仍需恪守禮儀。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這也是迫不得已。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">勝負之事，我不會歸咎於個人。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">莫為瑣事動搖。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">畢竟，這是樁兩不相欠的交易。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">我們也只是在做好自己的事。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">既已看清勝機，便不該有半分遲疑。</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Katriel">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Denis">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">準備吧……別勞煩上頭親自出手……</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">操之過急可沒什麼好處……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">至少不像別處那般無禮……</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">正當的報酬嗎……倒也不壞……</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">……已無話可說。</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">哪怕是死，也別帶著怨恨走……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">集中精力，先把交給我們的差事辦妥……</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">暫無危險……</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">既是你們提出的公平邀約……還請別太過不甘……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">謹致最後的敬意……</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_2">望您已竭盡全力……</BattleDialog>
+    </Type>
+  </Character>
+  <Character ID="Boris">
+    <Type ID="START_BATTLE">
+      <BattleDialog ID="START_BATTLE_0">要不是那區區一介傳令員，我的心情倒還能好上幾分。</BattleDialog>
+      <BattleDialog ID="START_BATTLE_1">耍弄卑劣手段，可不是對待戰鬥應有的禮數……</BattleDialog>
+    </Type>
+    <Type ID="BATTLE_VICTORY">
+      <BattleDialog ID="BATTLE_VICTORY_0">若是無利可圖，我們一開始就不會動手。</BattleDialog>
+      <BattleDialog ID="BATTLE_VICTORY_1">所需的情報應該都收集齊了。</BattleDialog>
+    </Type>
+    <Type ID="DEATH">
+      <BattleDialog ID="DEATH_0">直到最後……也絕不能失態……</BattleDialog>
+    </Type>
+    <Type ID="COLLEAGUE_DEATH">
+      <BattleDialog ID="COLLEAGUE_DEATH_0">這便是膽敢接受邀約所應付出的代價吧。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_1">不過是雙方各自取走約好的東西。</BattleDialog>
+      <BattleDialog ID="COLLEAGUE_DEATH_2">安靜地默哀才合乎禮數吧。</BattleDialog>
+    </Type>
+    <Type ID="KILLS_OPPONENT">
+      <BattleDialog ID="KILLS_OPPONENT_0">氣勢雖險，也得講究個「節短」。</BattleDialog>
+      <BattleDialog ID="KILLS_OPPONENT_1">唯有全力以赴，才不算輕視對手。</BattleDialog>
+    </Type>
+  </Character>
+</BattleDialogRoot>
