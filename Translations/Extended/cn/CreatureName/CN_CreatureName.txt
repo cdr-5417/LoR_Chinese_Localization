@@ -97,16 +97,16 @@
   <Name ID="9030557">六哥</Name>
 
   <Name ID="9040401">爱娜温</Name>
-  <Name ID="9040402">生于尘土者</Name>
-  <Name ID="9040403">生于尘土者</Name>
+  <Name ID="9040402">生于泥土者</Name>
+  <Name ID="9040403">生于泥土者</Name>
 
   <Name ID="9040511">某处的碎片</Name>
   <Name ID="9040521">我们的银河</Name>
   <Name ID="9040522">银河的朋友</Name>
   <Name ID="9040531">欢愉</Name>
   <Name ID="9040541">残香</Name>
-  <Name ID="9040542">生于尘土者</Name>
-  <Name ID="9040543">生于尘土者</Name>
+  <Name ID="9040542">生于泥土者</Name>
+  <Name ID="9040543">生于泥土者</Name>
   <Name ID="9040551">Da Capo</Name>
   <Name ID="9040552">演奏者</Name>
   <Name ID="9040561">Da Capo</Name>

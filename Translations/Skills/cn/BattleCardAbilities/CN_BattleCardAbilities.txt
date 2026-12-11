@@ -271,7 +271,7 @@
   </BattleCardAbility>
   <!-- 토머리 패치 - 텍스트 변경됨 -->
   <BattleCardAbility ID="gyeongmi">
-    <Desc>[使用时] 移除所有骰子，替换为自身手牌中随机1张书页的骰子</Desc>
+    <Desc>[使用时] 移除本书页所有骰子，替换为手牌中随机1张初始费用不高于4的书页的骰子（反击骰子除外）</Desc>
   </BattleCardAbility>
 
   <BattleCardAbility ID="pinocchio">

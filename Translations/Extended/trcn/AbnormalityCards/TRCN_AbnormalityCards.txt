@@ -36,7 +36,7 @@
       <AbilityDesc>[1名友方]
 選擇異想體書頁後，對接下來使用的2張書頁施加「火柴之光」。（[出牌時立即觸發]書頁除外）
 每次使用帶有「火柴之光」的書頁時，此司書獲得1層「火種」。
-帶有「火柴之光」的書頁根據「火種」層數強化。但「火種」不少於4層時，使用該書頁有25%的概率受到傷害。</AbilityDesc>
+帶有「火柴之光」的書頁，第一顆骰子最大值按「火種」層數提升（每層+1），命中時施加相同層數的「燒傷」。但「火種」不少於4層時，投擲該骰子後有25%的概率受到等於其最大值的傷害。</AbilityDesc>
       <FlaborText>那就像顆不知何時會爆炸的定時炸彈。無論心情是好是壞，都很難從表面上看出來。</FlaborText>
       <Dialogues>
         <Dialogue ID="1">一步……一步……一點點燒成焦炭。</Dialogue>
@@ -51,7 +51,7 @@
       <CardName>懷念已久的擁抱</CardName>
       <AbilityDesc>[1名友方]
 拼點勝利時，有20%的概率對目標造成等於骰子點數的混亂傷害
-與同一目標拼點的次數越多，概率越高。</AbilityDesc>
+繼續與同一目標拼點時，每多拼點1次，觸發概率+10%（更換目標時重置為20%）。</AbilityDesc>
       <FlaborText>泰迪正緊緊地抱著某人。泰迪最喜歡擁抱了。可情況有些不對勁。</FlaborText>
       <Dialogues>
         <Dialogue ID="1">不來緊緊地抱抱我嗎？心裡會舒服很多的哦。</Dialogue>
@@ -65,7 +65,7 @@
       <Abnormality>快樂泰迪</Abnormality>
       <CardName>幸福回憶</CardName>
       <AbilityDesc>[1名友方]
-選中手牌中費用最高的1張書頁；每使用1張與其相同的書頁，這類書頁的費用均-1（[出牌時立即觸發]書頁除外）</AbilityDesc>
+選中手牌中費用最高的1張書頁（並列時隨機選擇）；每使用1張與其相同的書頁，這類書頁的費用均-1（[出牌時立即觸發]書頁除外）</AbilityDesc>
       <FlaborText>可是泰迪，再也不想和主人分開了。</FlaborText>
       <Dialogues>
         <Dialogue ID="1">為什麼要離開我？我們明明那麼要好……</Dialogue>
@@ -318,7 +318,7 @@
 		  <Abnormality>歌唱機</Abnormality>
 		  <CardName>節奏</CardName>
 		  <AbilityDesc>[1名友方]
-本次戰鬥中，每幕開始時獲得1層「節奏」。持有「節奏」的角色每次攻擊命中時，有25%的概率在下一幕對隨機1名角色施加1層「節奏」。（「節奏」：獲得1層「強壯」，受擊時受到的混亂傷害量增加，持續1幕）</AbilityDesc>
+本次戰鬥中，每幕開始時獲得1層「節奏」。持有「節奏」的角色每次攻擊命中時，有25%的概率在下一幕對隨機1名角色施加1層「節奏」。（「節奏」：獲得1層「強壯」，受擊時額外受到2-5點混亂傷害，持續1幕）</AbilityDesc>
 		  <FlaborText>可是，沒有什麼能像人那樣，化作如此美妙的音樂啊。</FlaborText>
 		  <Dialogues>
         <Dialogue ID="1">原來大家都想再聽一次我的歌聲啊。</Dialogue>
@@ -1406,7 +1406,7 @@
       <CardName>屍山</CardName>
       <AbilityDesc>[1名友方]
 除選定司書外，其他所有司書死亡
-根據死亡司書的人數，永久增加光芒上限和光芒恢復量，並獲得「強壯」、「守護」、「迅捷」。</AbilityDesc>
+每有1名司書因此死亡，永久使光芒上限和光芒恢復量各+1，並獲得「強壯」、「守護」、「迅捷」各1層。</AbilityDesc>
       <FlaborText>它越過的屍體越多，形體便越發完整。可它永遠不會滿足。</FlaborText>
       <Dialogues>
         <Dialogue ID="1">重新……得重新合為……一體……</Dialogue>
@@ -1764,7 +1764,7 @@
       <Abnormality>懲戒鳥</Abnormality>
       <CardName>懲罰之喙</CardName>
       <AbilityDesc>[1名友方]
-每有1幕未受到攻擊傷害，造成的傷害量便增加1點（最多10點）</AbilityDesc>
+每有1幕未受到攻擊傷害，造成的傷害量便增加1點（最多10點）；受到攻擊傷害時，此加成清零。</AbilityDesc>
       <FlaborText>人類自古以來便作惡不斷。明知錯誤卻仍執意為之，究竟是為什麼？</FlaborText>
       <Dialogues>
         <Dialogue ID="1">明知錯誤卻仍執意為之，究竟是為什麼？</Dialogue>

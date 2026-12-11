@@ -339,7 +339,7 @@
     </BattleEffectText>
     <BattleEffectText ID="BurningGirl_Ember">
       <Name>火种</Name>
-      <Desc>带有“火种”的书页第一颗骰子的最大值增加，数值等于“火种”层数。该骰子命中时，施加与“火种”层数等量的“烧伤”。“火种”不少于4层时，投掷该骰子后有25%的概率受到等于骰子最大值的伤害。</Desc>
+      <Desc>带有“火柴之光”的书页，第一颗骰子最大值按“火种”层数提升（每层+1），命中时施加相同层数的“烧伤”。“火种”不少于4层时，投掷该骰子后有25%的概率受到等于其最大值的伤害。</Desc>
     </BattleEffectText>
     <BattleEffectText ID="SingingMachine_Rhythm">
       <Name>节奏</Name>
@@ -1588,7 +1588,7 @@
     <!-- 황상체 책장: 그리웠던 옛날의 포옹-->
     <BattleEffectText ID="Teddy_Head">
       <Name>怀念已久的拥抱</Name>
-      <Desc>拼点胜利时，有20%的概率对目标造成等于骰子点数的混乱伤害。与同一目标拼点的次数越多，概率越高。</Desc>
+      <Desc>拼点胜利时，有20%的概率对目标造成等于骰子点数的混乱伤害。继续与同一目标拼点时，每多拼点1次，触发概率+10%（更换目标时重置为20%）。</Desc>
     </BattleEffectText>
 
     <BattleEffectText ID="ExhaustOnUse_Keyword">
