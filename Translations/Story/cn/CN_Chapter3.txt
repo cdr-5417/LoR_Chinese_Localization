@@ -367,7 +367,7 @@
           <Teller>伊莎多拉</Teller>
           <Title>Zwei南部6科</Title>
           <VoiceFile>ch3_Zwei_ep1_isadora4</VoiceFile>
-          <Content>就这么不管不顾地跑到协会总部来赖着不走，可不太合适吧。你也是个明白人，怎么还来这一套。</Content>
+          <Content>就这么不管不顾地跑到协会本部来赖着不走，可不太合适吧。你也是个明白人，怎么还来这一套。</Content>
         </Dialog>
         <Dialog ID="6" Model="茱莉亚">
           <Teller>茱莉亚</Teller>

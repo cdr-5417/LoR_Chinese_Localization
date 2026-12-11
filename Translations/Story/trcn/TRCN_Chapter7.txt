@@ -694,7 +694,7 @@
           <Teller>奧利維耶</Teller>
           <Title>하나南部3科</Title>
           <VoiceFile>ch7_Hana_ep1_Olivier_16</VoiceFile>
-          <Content>那麼，總部是判斷光靠我們3科就能妥善解決圖書館了？</Content>
+          <Content>那麼，本部是判斷光靠我們3科就能妥善解決圖書館了？</Content>
         </Dialog>
         <Dialog ID="66" Model="美里奈">
           <Teller>美里奈</Teller>

@@ -1017,7 +1017,7 @@
       </Place>
     </Episode>
     <Episode>
-      <EpisodeName>渴望之心</EpisodeName>
+      <EpisodeName>热望之心</EpisodeName>
       <Place>
         <PlaceName>地点：？？？</PlaceName>
         <Dialog ID="0" Model="???">
@@ -1071,7 +1071,7 @@
       </Place>
     </Episode>
     <Episode>
-      <EpisodeName>噤默处子</EpisodeName>
+      <EpisodeName>沉默少女</EpisodeName>
       <Place>
         <PlaceName>地点：？？？</PlaceName>
         <Dialog ID="0" Model="???">

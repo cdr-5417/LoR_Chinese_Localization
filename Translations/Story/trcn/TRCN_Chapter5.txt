@@ -73,7 +73,7 @@
           <Teller>？？？</Teller>
           <Title>？？？</Title>
           <VoiceFile>ch5_Prol_ep1_Mirinae6</VoiceFile>
-          <Content>即日起，하나協會總部正式指定圖書館為「都市夢魘」。</Content>
+          <Content>即日起，하나協會本部正式指定圖書館為「都市夢魘」。</Content>
         </Dialog>
       </Place>
       <Place>

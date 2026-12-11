@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <NormalInvitation xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <Version>1.1</Version>
+  <Version>1.2</Version>
   <Workshop>
     <ID>lor.chinese_localization@origin</ID>
     <Title>【简繁中文】全文本重译及字体UI修复</Title>

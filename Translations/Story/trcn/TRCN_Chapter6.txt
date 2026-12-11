@@ -5818,7 +5818,7 @@
           <Teller>邵</Teller>
           <Title>六協南部1科部長</Title>
           <VoiceFile>ch6_Liu_Sec1_ep1_Xiao_21</VoiceFile>
-          <Content>內容或許不盡周全……但我現在已無暇返回協會總部，還請理解。</Content>
+          <Content>內容或許不盡周全……但我現在已無暇返回協會本部，還請理解。</Content>
         </Dialog>
         <Dialog ID="44" Model="邵">
           <Teller>邵</Teller>

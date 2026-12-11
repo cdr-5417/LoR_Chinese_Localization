@@ -8,7 +8,7 @@
     <Episode>
       <EpisodeName>情節1</EpisodeName>
       <Place>
-        <PlaceName>地點：하나協會中央總部</PlaceName>
+        <PlaceName>地點：하나協會中央本部</PlaceName>
         <Dialog ID="0" Model="하나协会本部长">
           <Teller>하나協會本部長</Teller>
           <Title/>

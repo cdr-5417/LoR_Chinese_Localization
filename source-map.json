@@ -1,5 +1,5 @@
 {
-  "releaseArchiveSHA256": "be3235f693804e32595e84a9e8f20f33f5d6a99a430cf79fc38feb5ec2ea5a00",
+  "releaseArchiveSHA256": "f247c9d791a0e495e8545b170e073242aa4b287100cb2a38f9d5fb2cad1e6d66",
   "modules": {
     "LorTextOverrideTest": [
       "src/StoryOverrideLoader.cs",
