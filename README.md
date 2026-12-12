@@ -2,7 +2,9 @@
 
 是 B站@杂鱼哇 制作的重译 Mod
 
-发布视频链接：https://www.bilibili.com/video/BV1fuC4zAEkE
+发布视频：https://www.bilibili.com/video/BV1fuC4zAEkE
+
+更新笔记：https://www.bilibili.com/opus/1280811156690173960
 
 ## 全文本重译
 
