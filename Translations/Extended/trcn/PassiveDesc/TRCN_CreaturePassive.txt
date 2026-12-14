@@ -30,11 +30,11 @@
   </PassiveDesc>-->
   <PassiveDesc ID="1003014">
     <Name>敗露的謊言</Name>
-    <Desc>與「謊言」中的「說謊不好！」拼點時，骰子的威力-4</Desc>
+    <Desc>使用「謊言」書頁時，若與「說謊不好！」拼點，則骰子的威力-4</Desc>
   </PassiveDesc>
   <PassiveDesc ID="1003015">
     <Name>愉快的謊言</Name>
-    <Desc>未與「謊言」中的「說謊不好！」拼點時，骰子的威力+4</Desc>
+    <Desc>使用「謊言」書頁時，若未與「說謊不好！」拼點，則骰子的威力+4</Desc>
   </PassiveDesc>
   <PassiveDesc ID="1003016">
     <Name>為什麼說這不好呢？</Name>
