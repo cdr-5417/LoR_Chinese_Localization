@@ -44,6 +44,7 @@ namespace LorTextOverrideTest
             Run("story layout", () => harmony.Patch(
                 AccessTools.Method(typeof(StoryScene.StoryManager), "DisplayDialog", new[] { typeof(WorkParser.Dialog) }),
                 prefix: new HarmonyMethod(typeof(DialogueLayoutPatch), "Prefix")));
+            Run("battle dialogue trigger fixes", () => BattleDialogueTriggerFixes.Install(harmony));
             Run("voice timing", () => harmony.Patch(
                 AccessTools.Method(typeof(StoryScene.StoryManager), "AudioClipOver", new[] { typeof(float) }),
                 prefix: new HarmonyMethod(typeof(StoryTimingPatch), "AudioClipOverPrefix")));

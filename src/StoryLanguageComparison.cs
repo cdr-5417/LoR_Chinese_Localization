@@ -5,7 +5,6 @@ using System.IO;
 using System.Reflection;
 using System.Xml.Serialization;
 using HarmonyLib;
-using LoROptionLocalization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;

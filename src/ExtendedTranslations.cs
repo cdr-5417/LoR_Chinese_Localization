@@ -17,7 +17,7 @@ namespace LorTextOverrideTest
         private static readonly DictionaryOverlay<int, string> Names = new DictionaryOverlay<int, string>();
         private static readonly DictionaryOverlay<int, string> Librarians = new DictionaryOverlay<int, string>();
         private static readonly DictionaryOverlay<int, string> Stages = new DictionaryOverlay<int, string>();
-        private static readonly DictionaryOverlay<string, BattleDialogRoot> Dialogs = new DictionaryOverlay<string, BattleDialogRoot>();
+        private static readonly BattleDialogOverlay Dialogs = new BattleDialogOverlay();
 
         internal static void Discard()
         {
@@ -74,8 +74,7 @@ namespace LorTextOverrideTest
                     if (string.IsNullOrEmpty(dialogs.groupName) || dialogs.characterList == null)
                         throw new InvalidDataException("Missing battle-dialogue group.");
                     Dialogs.Merge(LocalizationLayers.Table<string, BattleDialogRoot>(
-                        Singleton<BattleDialogXmlList>.Instance, "_dictionary"),
-                        new Dictionary<string, BattleDialogRoot> { { dialogs.groupName, dialogs } });
+                        Singleton<BattleDialogXmlList>.Instance, "_dictionary"), dialogs);
                     break;
                 case "PassiveDesc":
                     Merge(Singleton<PassiveDescXmlList>.Instance,
@@ -100,6 +99,146 @@ namespace LorTextOverrideTest
                     break;
                 default: throw new InvalidDataException("Unknown translation category: " + category);
             }
+        }
+    }
+
+    // Merges battle dialogues per character inside each group so third-party
+    // characters appended to shared groups (such as "Workshop") or any vanilla
+    // group are preserved across startup order and live Mod-translation toggles.
+    internal sealed class BattleDialogOverlay
+    {
+        private sealed class Entry
+        {
+            internal string GroupName;
+            internal bool Existed;
+            internal BattleDialogCharacter Original;
+            internal BattleDialogCharacter Applied;
+        }
+
+        private readonly List<Entry> _entries = new List<Entry>();
+        private readonly Dictionary<string, BattleDialogRoot> _createdGroups =
+            new Dictionary<string, BattleDialogRoot>(StringComparer.Ordinal);
+
+        internal void Discard()
+        {
+            _entries.Clear();
+            _createdGroups.Clear();
+        }
+
+        internal void Restore(IDictionary<string, BattleDialogRoot> target)
+        {
+            if (target == null) { Discard(); return; }
+            for (int i = _entries.Count - 1; i >= 0; i--)
+            {
+                var entry = _entries[i];
+                BattleDialogRoot root;
+                if (!target.TryGetValue(entry.GroupName, out root) || root == null || root.characterList == null)
+                    continue;
+                int index = IndexOfReference(root.characterList, entry.Applied);
+                if (index < 0) continue; // Another mod replaced this character; preserve it.
+                if (entry.Existed) root.characterList[index] = entry.Original;
+                else root.characterList.RemoveAt(index);
+            }
+            foreach (var pair in _createdGroups)
+            {
+                BattleDialogRoot live;
+                if (target.TryGetValue(pair.Key, out live) && ReferenceEquals(live, pair.Value) &&
+                    (live.characterList == null || live.characterList.Count == 0))
+                {
+                    target.Remove(pair.Key);
+                }
+            }
+            Discard();
+        }
+
+        internal void Merge(IDictionary<string, BattleDialogRoot> target, BattleDialogRoot incoming)
+        {
+            if (target == null || incoming == null || string.IsNullOrEmpty(incoming.groupName) || incoming.characterList == null)
+                return;
+            BattleDialogRoot live;
+            if (!target.TryGetValue(incoming.groupName, out live) || live == null)
+            {
+                live = new BattleDialogRoot
+                {
+                    groupName = incoming.groupName,
+                    characterList = new List<BattleDialogCharacter>()
+                };
+                target[incoming.groupName] = live;
+                _createdGroups[incoming.groupName] = live;
+            }
+            else if (live.characterList == null)
+            {
+                live.characterList = new List<BattleDialogCharacter>();
+            }
+
+            foreach (var character in incoming.characterList)
+            {
+                if (character == null) continue;
+                int index = FindMatchingIndex(live.characterList, character);
+                if (index >= 0)
+                {
+                    var existing = live.characterList[index];
+                    var owned = FindOwnedEntry(incoming.groupName, existing);
+                    if (owned != null) owned.Applied = character;
+                    else _entries.Add(new Entry
+                    {
+                        GroupName = incoming.groupName,
+                        Existed = true,
+                        Original = existing,
+                        Applied = character
+                    });
+                    live.characterList[index] = character;
+                }
+                else
+                {
+                    _entries.Add(new Entry
+                    {
+                        GroupName = incoming.groupName,
+                        Existed = false,
+                        Original = null,
+                        Applied = character
+                    });
+                    live.characterList.Add(character);
+                }
+            }
+        }
+
+        private Entry FindOwnedEntry(string groupName, BattleDialogCharacter current)
+        {
+            for (int i = 0; i < _entries.Count; i++)
+                if (string.Equals(_entries[i].GroupName, groupName, StringComparison.Ordinal) &&
+                    ReferenceEquals(_entries[i].Applied, current))
+                    return _entries[i];
+            return null;
+        }
+
+        private static int IndexOfReference(List<BattleDialogCharacter> list, BattleDialogCharacter target)
+        {
+            for (int i = 0; i < list.Count; i++)
+                if (ReferenceEquals(list[i], target)) return i;
+            return -1;
+        }
+
+        private static int FindMatchingIndex(List<BattleDialogCharacter> list, BattleDialogCharacter incoming)
+        {
+            bool incomingIsMod = !string.IsNullOrEmpty(incoming.workshopId);
+            for (int i = 0; i < list.Count; i++)
+            {
+                var item = list[i];
+                if (item == null) continue;
+                if (incomingIsMod)
+                {
+                    if (string.Equals(item.workshopId, incoming.workshopId, StringComparison.Ordinal) &&
+                        item.bookId == incoming.bookId)
+                        return i;
+                }
+                else if (string.IsNullOrEmpty(item.workshopId) &&
+                    string.Equals(item.characterID, incoming.characterID, StringComparison.Ordinal))
+                {
+                    return i;
+                }
+            }
+            return -1;
         }
     }
 }

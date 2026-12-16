@@ -1,5 +1,5 @@
 {
-  "releaseArchiveSHA256": "f59de8159edc580649632b347c59cf1788511a939fafb6e775d6205de17b1c48",
+  "releaseArchiveSHA256": "764c8aff2903fb25f399f16b4d622a87d331faca3850342d9c95cf6220f67e8f",
   "modules": {
     "LorTextOverrideTest": [
       "src/StoryOverrideLoader.cs",
@@ -47,7 +47,9 @@
       "src/PassiveViewportMargins.cs",
       "src/PassiveCostCompatibility.cs",
       "src/ChineseFontRoles.cs",
-      "src/SettingTextTemplateCache.cs"
+      "src/SettingTextTemplateCache.cs",
+      "src/BattleDialogueTriggerFixes.cs",
+      "src/LanguageSwitchModPreservation.cs"
     ],
     "LorNativeFallbackMaterialBridge": [
       "src/NativeFallbackMaterialBridge.cs",
@@ -64,18 +66,11 @@
     "LorStoryLanguageComparison": [
       "src/StoryLanguageComparison.cs",
       "src/StoryIdentity.cs",
-      "src/f6/OptionUiLocalization.cs",
       "src/LoadedTypeLookup.cs",
       "src/ChineseLocale.cs"
     ],
     "LorCreatureDialogPrefabCompatibility": [
       "src/CreatureDialogPrefabCompatibility.cs"
-    ],
-    "LorLanguageLayerRefreshCompatibility": [
-      "src/LanguageLayerRefreshCompatibility.cs"
-    ],
-    "LorOptionBattleUnlockCompatibility": [
-      "src/OptionBattleUnlockCompatibility.cs"
     ],
     "LorStandaloneBootstrap": [
       "src/StandaloneBootstrap.cs"

@@ -200,10 +200,13 @@ namespace LorTextOverrideTest
         private static readonly DictionaryOverlay<int, string> OpeningOverlay = new DictionaryOverlay<int, string>();
         private static readonly DictionaryOverlay<int, string> EndingOverlay = new DictionaryOverlay<int, string>();
 
-        // Actual language changes rebuild native tables. Forget the old language's
-        // ownership before Clear() can reuse a table (and interned string values).
+        // Actual language changes rebuild native tables. Restore our own overlays first
+        // so the pre-reload snapshot preserves third-party mod entries cleanly without
+        // leaking our previous-language overrides across language switches.
         private static void BeforeLanguageLoad()
         {
+            RestoreOverlaysBeforeLanguageLoad();
+            LanguageSwitchModPreservation.Capture();
             SettingTextTemplateCache.Reset();
             DeferredLayerRefresh.ClearPendingBattle();
             UiOverlay.Discard(); BookOverlay.Discard();
@@ -212,9 +215,30 @@ namespace LorTextOverrideTest
             ExtendedTranslations.Discard();
         }
 
+        private static void RestoreOverlaysBeforeLanguageLoad()
+        {
+            TryRestore(() => { if (TextDataModel.textDic != null) UiOverlay.Restore(TextDataModel.textDic); });
+            TryRestore(() => BookOverlay.Restore(Table<int, LOR_XML.BookDesc>(Singleton<BookDescXmlList>.Instance, "_dictionaryOrigin")));
+            TryRestore(() => BirdOverlay.Restore(Table<int, string>(Singleton<BossBirdTextXmlList>.Instance, "_dictionary")));
+            TryRestore(() => NightOverlay.Restore(Table<int, string>(Singleton<WhiteNightTextXmlList>.Instance, "_dictionary")));
+            TryRestore(() => OpeningOverlay.Restore(Table<int, string>(Singleton<Opening.OpeningLyricsXmlList>.Instance, "_dictionary")));
+            TryRestore(() => EndingOverlay.Restore(Table<int, string>(Singleton<Ending.EndingLyricsXmlList>.Instance, "_dictionary")));
+            TryRestore(() => CardOverlay.Restore(Table<LorId, LOR_XML.BattleCardDesc>(Singleton<BattleCardDescXmlList>.Instance, "_dictionary")));
+            TryRestore(() => AbilityOverlay.Restore(Table<string, LOR_XML.BattleCardAbilityDesc>(Singleton<BattleCardAbilityDescXmlList>.Instance, "_dictionary")));
+            TryRestore(ExtendedTranslations.RestoreText);
+            TryRestore(ExtendedTranslations.RestoreSkills);
+        }
+
+        private static void TryRestore(Action restore)
+        {
+            try { restore(); }
+            catch (Exception) { }
+        }
+
         private static void LanguageLoaded()
         {
             if (_reloading) return;
+            LanguageSwitchModPreservation.RestoreMissing();
             ModSettings.OnLanguageChanged();
             ApplyInitialLayers();
             DeferredLayerRefresh.Schedule();

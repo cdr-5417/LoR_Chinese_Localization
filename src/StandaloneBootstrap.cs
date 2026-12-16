@@ -29,11 +29,11 @@ namespace LorStandaloneBootstrap
 
     internal static class Bootstrap
     {
-        internal const string Version = "2026.11.23-standalone2";
+        internal const string Version = "2026.12.16-standalone3";
         private const string StateKey = "codex.lor_text_override_test.bootstrap.state";
         internal static readonly string[] Modules = {
-            "LorCreatureDialogPrefabCompatibility", "LorLanguageLayerRefreshCompatibility",
-            "LorNativeFallbackMaterialBridge", "LorOptionBattleUnlockCompatibility",
+            "LorCreatureDialogPrefabCompatibility",
+            "LorNativeFallbackMaterialBridge",
             "LorOriginalFontFallbackBridge", "LorStoryLanguageComparison", "LorTextOverrideTest"
         };
         // Private files retain exact identities. Shared libraries are checked by API
