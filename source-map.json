@@ -1,5 +1,5 @@
 {
-  "releaseArchiveSHA256": "f247c9d791a0e495e8545b170e073242aa4b287100cb2a38f9d5fb2cad1e6d66",
+  "releaseArchiveSHA256": "f59de8159edc580649632b347c59cf1788511a939fafb6e775d6205de17b1c48",
   "modules": {
     "LorTextOverrideTest": [
       "src/StoryOverrideLoader.cs",
@@ -9,7 +9,10 @@
       "src/ReadableTextPanels.cs",
       "src/LatinWordWrap.cs",
       "src/ModFramework.cs",
-      "src/ModOptionUi.cs",
+      "src/ModOptionUiPatches.cs",
+      "src/ModOptionPlacement.cs",
+      "src/ModOptionRows.cs",
+      "src/ModOptionPopup.cs",
       "src/OptionUiLocalization.cs",
       "src/ChineseLocale.cs",
       "src/TranslationFiles.cs",
@@ -43,7 +46,8 @@
       "src/EnhancedCardTextColumns.cs",
       "src/PassiveViewportMargins.cs",
       "src/PassiveCostCompatibility.cs",
-      "src/ChineseFontRoles.cs"
+      "src/ChineseFontRoles.cs",
+      "src/SettingTextTemplateCache.cs"
     ],
     "LorNativeFallbackMaterialBridge": [
       "src/NativeFallbackMaterialBridge.cs",
@@ -60,7 +64,7 @@
     "LorStoryLanguageComparison": [
       "src/StoryLanguageComparison.cs",
       "src/StoryIdentity.cs",
-      "src/OptionUiLocalization.cs",
+      "src/f6/OptionUiLocalization.cs",
       "src/LoadedTypeLookup.cs",
       "src/ChineseLocale.cs"
     ],
@@ -84,8 +88,8 @@
     "Runtime/LorNativeFallbackMaterialBridge.dll": "4c2cd23373e29d4ca8db25998487a3fb2df201ba57439986f3b532dc72e77bef",
     "Runtime/LorOptionBattleUnlockCompatibility.dll": "5d376b52c14fab6139b797dbe8516631161d52f8532b1f4b3236bca167a03aac",
     "Runtime/LorOriginalFontFallbackBridge.dll": "a5829938cfe6cf5867071da8dbf48532c69c1b8e427ef3cab3723e593cb6dcb3",
-    "Runtime/LorStoryLanguageComparison.dll": "e94982047c1211a548b4ee132845e72a00c4eb272361dcdd804fe65e655a54fc",
-    "Runtime/LorTextOverrideTest.dll": "3a3856df3c160f8614f2697bf54e1bfdfcb7e0c9b09d958fbb1ebb34978cae55"
+    "Runtime/LorStoryLanguageComparison.dll": "5d77f398113da4b666657ac8d705eb8b614572dfac22ac9ed14879f0410fedb6",
+    "Runtime/LorTextOverrideTest.dll": "46b48daff804122a5c2b7921d288fc9ee9f407ef7bb3c52c7b76a38c4204013f"
   },
   "verification": "Runtime source snapshot for review. Source matches build inputs where available; not a standalone reproducible build. Stock game assemblies and binary font assets omitted."
 }

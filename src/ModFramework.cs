@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -28,6 +28,7 @@ namespace LorTextOverrideTest
     {
         private static ModSettingsData _data = new ModSettingsData();
         private static string _path;
+        private static bool _saveBlocked;
 
         internal static ModSettingsData Data { get { return _data; } }
 
@@ -56,6 +57,7 @@ namespace LorTextOverrideTest
                 "ModConfigs",
                 "LoRTextOverride");
             _path = Path.Combine(directory, "settings.xml");
+            _saveBlocked = false;
 
             try
             {
@@ -66,6 +68,7 @@ namespace LorTextOverrideTest
                     using (var reader = new StreamReader(_path, Encoding.UTF8, true))
                     {
                         _data = (ModSettingsData)serializer.Deserialize(reader);
+                        if (_data == null) throw new InvalidOperationException("Empty settings.");
                     }
                 }
                 else
@@ -78,8 +81,23 @@ namespace LorTextOverrideTest
             catch (Exception ex)
             {
                 _data = new ModSettingsData();
-                Debug.LogError("[LoRSettings] Failed to load settings; defaults restored: " + ex);
-                Save();
+                // Never overwrite a file we could not read. Only malformed XML is recoverable here.
+                _saveBlocked = true;
+                Debug.LogError("[LoRSettings] Failed to load settings; using defaults: " + ex);
+                if (!(ex is InvalidOperationException) || ex.InnerException is IOException ||
+                    ex.InnerException is UnauthorizedAccessException) return;
+                try
+                {
+                    string backup = _path + ".corrupt-" + Guid.NewGuid().ToString("N") + ".bak";
+                    File.Copy(_path, backup, false);
+                    Debug.LogWarning("[LoRSettings] Preserved damaged settings at " + backup);
+                    _saveBlocked = false;
+                    Save();
+                }
+                catch (Exception backupError)
+                {
+                    Debug.LogError("[LoRSettings] Backup failed; saving disabled: " + backupError);
+                }
             }
         }
 
@@ -119,18 +137,26 @@ namespace LorTextOverrideTest
 
         private static void Save()
         {
-            if (string.IsNullOrEmpty(_path)) return;
+            if (_saveBlocked || string.IsNullOrEmpty(_path)) return;
+            string temp = _path + "." + Guid.NewGuid().ToString("N") + ".tmp";
             try
             {
                 var serializer = new XmlSerializer(typeof(ModSettingsData));
-                using (var writer = new StreamWriter(_path, false, new UTF8Encoding(false)))
+                using (var stream = new FileStream(temp, FileMode.CreateNew, FileAccess.Write, FileShare.None))
+                using (var writer = new StreamWriter(stream, new UTF8Encoding(false)))
                 {
                     serializer.Serialize(writer, _data);
+                    writer.Flush();
+                    stream.Flush(true);
                 }
+                if (File.Exists(_path)) File.Replace(temp, _path, null);
+                else File.Move(temp, _path);
             }
             catch (Exception ex)
             {
                 Debug.LogError("[LoRSettings] Failed to save settings: " + ex);
+                try { File.Delete(temp); }
+                catch (Exception cleanup) { Debug.LogWarning("[LoRSettings] " + cleanup.Message); }
             }
         }
     }
@@ -159,6 +185,7 @@ namespace LorTextOverrideTest
 
         internal static void Install(Harmony harmony)
         {
+            SettingTextTemplateCache.InstallReadback(harmony);
             harmony.Patch(AccessTools.Method(typeof(TextDataModel), "InitTextData",
                 new[] { typeof(string) }), prefix: new HarmonyMethod(
                     typeof(LocalizationLayers), "BeforeLanguageLoad") { priority = Priority.First },
@@ -177,6 +204,8 @@ namespace LorTextOverrideTest
         // ownership before Clear() can reuse a table (and interned string values).
         private static void BeforeLanguageLoad()
         {
+            SettingTextTemplateCache.Reset();
+            DeferredLayerRefresh.ClearPendingBattle();
             UiOverlay.Discard(); BookOverlay.Discard();
             BirdOverlay.Discard(); NightOverlay.Discard(); OpeningOverlay.Discard(); EndingOverlay.Discard();
             CardOverlay.Discard(); AbilityOverlay.Discard();
@@ -201,7 +230,7 @@ namespace LorTextOverrideTest
                 // Toggle only our overlays: native reinitialization drops third-party
                 // text registered at startup. Leave every skill table untouched in battle.
                 bool battle = IsBattleActive;
-                ApplyCoreLayer();
+                ApplyCoreLayer(true);
                 ApplyExtendedLayer();
                 ApplySpecialLayer();
                 if (!battle) ApplySkillLayer();
@@ -322,7 +351,7 @@ namespace LorTextOverrideTest
 
         internal static void ApplyInitialLayers()
         {
-            ApplyCoreLayer();
+            ApplyCoreLayer(false);
             ApplyExtendedLayer();
             ApplySpecialLayer();
             ApplySkillLayer();
@@ -492,7 +521,35 @@ namespace LorTextOverrideTest
             }
         }
 
-        private static void ApplyCoreLayer()
+        private static void ApplyCoreLayer(bool trackReadback)
+        {
+            var textDic = TextDataModel.textDic;
+            if (textDic == null)
+            {
+                SettingTextTemplateCache.Reset();
+                Debug.LogWarning("[LoRLayers] Core text table not ready; waiting for language initialization.");
+                return;
+            }
+            var affected = new HashSet<string>(StringComparer.Ordinal);
+            UiOverlay.CollectOwnedKeys(affected);
+            var before = trackReadback
+                ? new Dictionary<string, string>(textDic, StringComparer.Ordinal)
+                : NativeOptionTextRefresh.CaptureSettings(textDic);
+            try { ApplyCoreLayerContents(); }
+            finally
+            {
+                UiOverlay.CollectOwnedKeys(affected);
+                SettingTextTemplateCache.InvalidateLoaded(TextDataModel.CurrentLanguage, affected);
+                if (trackReadback)
+                    SettingTextTemplateCache.TrackChanges(TextDataModel.CurrentLanguage, affected,
+                        before, TextDataModel.textDic);
+                else
+                    SettingTextTemplateCache.ProbeInitial(TextDataModel.CurrentLanguage, affected,
+                        before, TextDataModel.textDic);
+            }
+        }
+
+        private static void ApplyCoreLayerContents()
         {
             UiOverlay.Restore(TextDataModel.textDic);
             BookOverlay.Restore(Table<int, LOR_XML.BookDesc>(Singleton<BookDescXmlList>.Instance, "_dictionaryOrigin"));
@@ -614,6 +671,11 @@ namespace LorTextOverrideTest
         }
 
         internal static void AfterBattle() { Ensure().PendingBattle = true; }
+
+        internal static void ClearPendingBattle()
+        {
+            if (_behaviour != null) _behaviour.PendingBattle = false;
+        }
 
         internal static void ScheduleCards()
         {

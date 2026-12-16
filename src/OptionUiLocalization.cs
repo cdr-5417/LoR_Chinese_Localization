@@ -8,6 +8,33 @@ namespace LoROptionLocalization
     {
         internal readonly string Mod, Skills, Cards, On, Off, ChineseOnly, AfterBattle, Shortcut;
         internal readonly string[] Languages;
+        internal string SettingsTitle
+        {
+            get
+            {
+                if (this == Chinese) return "重译设置";
+                if (this == Traditional) return "重譯設定";
+                if (this == Japanese) return "再翻訳設定";
+                if (this == Korean) return "번역 설정";
+                return "Translation settings";
+            }
+        }
+        internal string SettingsEntry
+        {
+            get { return (this == English ? "Mod settings" : SettingsTitle) + "\u2026"; }
+        }
+
+        internal string Back
+        {
+            get
+            {
+                if (this == Chinese) return "返回";
+                if (this == Traditional) return "返回";
+                if (this == Japanese) return "戻る";
+                if (this == Korean) return "뒤로";
+                return "Back";
+            }
+        }
 
         private OptionUiStrings(string mod, string skills, string cards, string on, string off,
             string chineseOnly, string afterBattle, string shortcut, params string[] languages)

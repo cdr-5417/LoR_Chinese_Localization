@@ -2140,7 +2140,7 @@
         </Dialog>
         <Dialog ID="6" Model="艾莉">
           <Teller>艾莉</Teller>
-          <Title>潤事務所代表</Title>
+          <Title>潤事務所</Title>
           <VoiceFile>ch1_Yun_ep3_eri3</VoiceFile>          <Content>是呀！所以你可得小心了。要是報酬不夠豐厚，我可是會跳槽到更好的事務所去的哦。</Content>
         </Dialog>
         <Dialog ID="7" Model="艾莉">

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -30,16 +30,6 @@ namespace LorStoryLanguageComparison
                 harmony.Patch(showLog, postfix: new HarmonyMethod(
                     typeof(StoryComparisonController), "OnDialogLogShown")
                     { priority = Priority.Last });
-
-            Type optionType = typeof(UI.UIOptionWindow);
-            MethodInfo init = AccessTools.Method(optionType, "Init");
-            MethodInfo open = AccessTools.Method(optionType, "Open");
-            if (init != null)
-                harmony.Patch(init, postfix: new HarmonyMethod(
-                    typeof(ShortcutOptionLine), "EnsurePostfix"));
-            if (open != null)
-                harmony.Patch(open, postfix: new HarmonyMethod(
-                    typeof(ShortcutOptionLine), "EnsurePostfix"));
 
             StoryComparisonController.Ensure();
             Debug.Log("[LoRStoryCompare] F6 story-language comparison installed.");
@@ -665,92 +655,4 @@ namespace LorStoryLanguageComparison
         }
     }
 
-    internal static class ShortcutOptionLine
-    {
-        private const string ObjectName = "LoRStoryCompareShortcutLabel";
-
-        private static void EnsurePostfix(UI.UIOptionWindow __instance)
-        {
-            if (__instance == null || HasExistingLabel(__instance.transform)) return;
-            TMP_Dropdown language = GetLanguageDropdown(__instance);
-            if (language == null || language.transform.parent == null) return;
-            TextMeshProUGUI template = FindLanguageLabel(language);
-            if (template == null) return;
-
-            GameObject clone = UnityEngine.Object.Instantiate(
-                template.gameObject, template.transform.parent, false);
-            clone.name = ObjectName;
-            TextMeshProUGUI label = clone.GetComponent<TextMeshProUGUI>();
-            OptionUiStrings.OwnLabel(label);
-            string shortcutText = OptionUiStrings.Current.Shortcut;
-            label.text = shortcutText;
-            
-            // Match the exact style and properties of the native option labels
-            label.font = template.font;
-            label.fontSize = template.fontSize;
-            label.color = template.color;
-            label.fontStyle = template.fontStyle;
-            label.alignment = TextAlignmentOptions.MidlineLeft;
-            label.enableWordWrapping = false;
-            label.overflowMode = TextOverflowModes.Overflow;
-
-            label.rectTransform.anchoredPosition =
-                template.rectTransform.anchoredPosition + new Vector2(0f, -253f);
-            Vector2 size = label.rectTransform.sizeDelta;
-            size.x = Mathf.Max(size.x, 720f);
-            label.rectTransform.sizeDelta = size;
-            ShortcutLabelKeeper keeper = clone.AddComponent<ShortcutLabelKeeper>();
-            keeper.Label = label;
-        }
-
-        private static bool HasExistingLabel(Transform root)
-        {
-            Transform[] transforms = root.GetComponentsInChildren<Transform>(true);
-            foreach (Transform transform in transforms)
-                if (transform != null && string.Equals(
-                    transform.gameObject.name, ObjectName,
-                    StringComparison.Ordinal))
-                    return true;
-            return false;
-        }
-
-        private static TMP_Dropdown GetLanguageDropdown(UI.UIOptionWindow window)
-        {
-            FieldInfo field = AccessTools.Field(
-                typeof(UI.UIOptionWindow), "languageDropdown");
-            return field == null ? null : field.GetValue(window) as TMP_Dropdown;
-        }
-
-        private static TextMeshProUGUI FindLanguageLabel(TMP_Dropdown dropdown)
-        {
-            TextMeshProUGUI[] texts = dropdown.transform.parent
-                .GetComponentsInChildren<TextMeshProUGUI>(true);
-            foreach (TextMeshProUGUI text in texts)
-            {
-                if (text == null || text.transform.IsChildOf(dropdown.transform)) continue;
-                string value = text.text ?? string.Empty;
-                if (value.IndexOf("语言", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                    value.IndexOf("語言", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                    value.IndexOf("Language", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                    value.IndexOf("言語", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                    value.IndexOf("언어", StringComparison.OrdinalIgnoreCase) >= 0)
-                    return text;
-            }
-            return null;
-        }
-    }
-
-    public sealed class ShortcutLabelKeeper : MonoBehaviour
-    {
-        internal TextMeshProUGUI Label;
-
-        private OptionUiStrings lastStrings;
-        private void OnEnable() { lastStrings = null; Update(); }
-        private void Update()
-        {
-            var strings = OptionUiStrings.Current;
-            if (Label != null && strings != lastStrings)
-            { Label.text = strings.Shortcut; lastStrings = strings; }
-        }
-    }
 }

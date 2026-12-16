@@ -422,7 +422,7 @@
         </Dialog>
         <Dialog ID="20" Model="哈罗德">
           <Teller>哈罗德</Teller>
-          <Title>하나南部3科部长</Title>
+          <Title>하나南部3科</Title>
           <VoiceFile>ch7_Hana_ep1_Harold_4</VoiceFile>
           <Content>最终，留在L公司巢里的……</Content>
         </Dialog>

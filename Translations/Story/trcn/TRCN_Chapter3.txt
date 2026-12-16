@@ -781,7 +781,7 @@
         </Dialog>
         <Dialog ID="7" Model="衫">
           <Teller>衫</Teller>
-          <Title>Zwei南部6科</Title>
+          <Title>街燈事務所</Title>
           <VoiceFile>ch3_Zwei_ep2_san3</VoiceFile>
           <Content>那是……因為除了這裡，我沒有別的地方可以求助了。</Content>
         </Dialog>

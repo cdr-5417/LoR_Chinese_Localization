@@ -123,6 +123,11 @@ namespace LorTextOverrideTest
 
         internal void Discard() { _entries.Clear(); }
 
+        internal void CollectOwnedKeys(ISet<TKey> keys)
+        {
+            foreach (var key in _entries.Keys) keys.Add(key);
+        }
+
         internal void Restore(IDictionary<TKey, TValue> target)
         {
             foreach (var pair in _entries)
